@@ -25,3 +25,42 @@ export const VIDEO = {
     ["Studie je návrh ke konzultaci a ještě se bude měnit.", "Přečtěte si ji a napište nám, co je špatně, přímo k odstavci.", "Na zdraviblizlidem.cz"],
   ],
 } as const;
+
+/**
+ * Video na stránce Čísla: jak plán hlídají ukazatele. Kniha studie, 20 ukazatelů plánu
+ * a 190 indikátorů HSPA Monitoru, detail ukazatele H5. Vyrobeno mimo tento repozitář
+ * (canvas render, hlas ElevenLabs Bedřich); titulky jsou z časů vět komentáře.
+ */
+export const VIDEO_STRATEGIE = {
+  src: "/video/strategie-indikatory.mp4",
+  captions: "/video/strategie-indikatory.vtt",
+  poster: "/video/strategie-indikatory.jpg",
+  seconds: 60,
+  voice: "Komentář namluvil syntetický hlas Bedřich (ElevenLabs).",
+  paragraphs: [
+    ["Většina strategií skončí po vydání v šuplíku.", "Tuhle budeme průběžně kontrolovat podle dat."],
+    [
+      "Každý cíl plánu Zdraví blíž lidem má svá čísla.",
+      "20 ukazatelů plánu se opírá o 190 indikátorů v šesti oblastech: zdraví, dostupnost, kvalita, bezpečnost, efektivita a spravedlnost.",
+    ],
+    [
+      "Třeba odvratitelné hospitalizace.",
+      "Lidé, kteří skončí v nemocnici kvůli cukrovce, astmatu nebo srdečnímu selhání, i když se tomu dalo předejít u praktika.",
+      "U nás je to 592 na 100 tisíc obyvatel, průměr OECD je 473.",
+    ],
+    [
+      "Jakmile přijdou nová data z ÚZIS, OECD nebo Eurostatu, indikátory se přepočítají.",
+      "Když se některý zhorší, uvidíme to hned a víme, kterou část plánu upravit.",
+    ],
+    ["Strategie, která ví, jak na tom je.", "Zdraví blíž lidem."],
+  ],
+} as const;
+
+export type VideoData = {
+  src: string;
+  captions: string;
+  poster: string;
+  seconds: number;
+  voice: string;
+  paragraphs: readonly (readonly string[])[];
+};

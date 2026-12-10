@@ -2453,6 +2453,10 @@
  "acsc": {
   "web": [
    {
+    "file": "src/app/(web)/cisla/page.tsx",
+    "line": 105
+   },
+   {
     "file": "src/content/figures/charts.ts",
     "line": 48
    },
@@ -2463,6 +2467,10 @@
    {
     "file": "src/content/reforma.ts",
     "line": 297
+   },
+   {
+    "file": "src/content/video.ts",
+    "line": 49
    }
   ],
   "studie": [
