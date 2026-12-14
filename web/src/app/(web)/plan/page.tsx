@@ -12,7 +12,8 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta("/plan");
 
-const LAYER_LABEL = { jadro: "nosná část plánu", doprovod: "doplňkové opatření" } as const;
+/** Kde studie oblast rozpracovává. Neříká nic o tom, která oblast je důležitější. */
+const WHERE_LABEL = { pilire: "v pilířích studie", podklad: "stručný podklad ve studii" } as const;
 
 function FiveNumbers() {
   return (
@@ -54,7 +55,7 @@ function AreaSection({ area, tone }: { area: ManifestArea; tone: "sand" | "paper
   return (
     <Section
       id={`oblast-${area.n}`}
-      eyebrow={`Oblast ${area.n} · ${LAYER_LABEL[area.layer]}`}
+      eyebrow={`Oblast ${area.n}`}
       title={area.title}
       lead={area.promise}
       tone={tone}
@@ -63,7 +64,7 @@ function AreaSection({ area, tone }: { area: ManifestArea; tone: "sand" | "paper
       <div className="flex flex-col gap-8 sm:gap-10">
         {area.studyArea && (
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-            <Chip variant="topic">{area.layer === "jadro" ? "Nosná část plánu" : "Doplňkové opatření"}</Chip>
+            <Chip variant="topic">{area.where === "pilire" ? "V pilířích studie" : "Stručný podklad"}</Chip>
             <span className="text-base text-muted">Ve studii: {area.studyArea}</span>
           </div>
         )}
@@ -143,21 +144,21 @@ export default function PlanPage() {
       <Section
         tone="paper"
         eyebrow="Jak Manifest čteme"
-        title="Nosná část, doplňková opatření a roky od nástupu vlády"
+        title="Kde oblast ve studii najdete a jak počítáme roky"
         lead={MANIFEST_NOTE}
       >
         <div className="grid gap-4 md:grid-cols-2">
           <div className="rounded-card border border-line bg-sand p-5 sm:p-6">
-            <Chip variant="topic">Nosná část plánu</Chip>
+            <Chip variant="topic">V pilířích studie</Chip>
             <p className="mt-3 text-base text-ink-2 sm:text-[17px]">
-              Nosná část plánu jsou opatření, bez kterých reforma nefunguje: mají zákon, termín a peníze. Patří sem tři oblasti Manifestu (6, 8 a 10): pomezí zdravotní a sociální péče, prevence a data ve službách pacienta. Jejich opatření nesou kódy{" "}
+              Tři oblasti Manifestu (6, 8 a 10) rozpracovává studie přímo v pěti pilířích: pomezí zdravotní a sociální péče, prevenci a data ve službách pacienta. Jejich opatření nesou kódy{" "}
               <CodeRef code="J" link={false} />, <CodeRef code="P" link={false} /> a <CodeRef code="Pil" link={false} />.
             </p>
           </div>
           <div className="rounded-card border border-line bg-sand p-5 sm:p-6">
-            <Chip variant="topic">Doplňková opatření</Chip>
+            <Chip variant="topic">Stručný podklad</Chip>
             <p className="mt-3 text-base text-ink-2 sm:text-[17px]">
-              Doplňková opatření jsou zbylých deset oblastí. Každá má ve studii stručný podklad s vlastním tempem a kódy <CodeRef code="M" link={false} /> (od M1.1 do M10.5). Když se jedno zdrží, nosná část jede dál, a naopak.
+              Zbylých deset oblastí má ve studii stručný podklad s vlastním tempem a kódy <CodeRef code="M" link={false} /> (od M1.1 do M10.5). Všech třináct oblastí běží souběžně: když se jedna zdrží, ostatní jedou dál.
             </p>
           </div>
           <div className="rounded-card border border-line bg-sand p-5 sm:p-6">
@@ -188,22 +189,20 @@ export default function PlanPage() {
         tone="sand"
         eyebrow="Rozcestník"
         title="Třináct oblastí na jednom místě"
-        lead="Kliknutím přeskočíte na oblast. Zeleně podbarvené jsou tři oblasti, které tvoří nosnou část plánu (mají zákon, termín a peníze)."
+        lead="Kliknutím přeskočíte na oblast."
       >
         <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {MANIFEST_AREAS.map((a) => (
             <li key={a.n}>
               <a
                 href={`#oblast-${a.n}`}
-                className={`flex h-full min-h-11 items-start gap-4 rounded-card border border-line p-4 text-ink no-underline transition-colors hover:border-line-strong hover:bg-sage-soft sm:p-5 ${
-                  a.layer === "jadro" ? "bg-sage-soft" : "bg-paper"
-                }`}
+                className="flex h-full min-h-11 items-start gap-4 rounded-card border border-line bg-paper p-4 text-ink no-underline transition-colors hover:border-line-strong hover:bg-sage-soft sm:p-5"
               >
                 <span className="w-9 shrink-0 font-serif text-4xl font-semibold leading-none text-forest tabular-nums">{a.n}</span>
                 <span className="flex min-w-0 flex-col gap-2">
                   <span className="font-serif text-xl font-semibold leading-snug">{a.title}</span>
                   <span className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-                    <Chip variant="topic">{LAYER_LABEL[a.layer]}</Chip>
+                    <Chip variant="topic">{WHERE_LABEL[a.where]}</Chip>
                     <span className="text-sm text-muted sm:text-base">{a.measures.length} opatření</span>
                   </span>
                 </span>

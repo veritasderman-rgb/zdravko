@@ -11,7 +11,7 @@
 /** Druh uzlu určuje jen vzhled (viz study-figures/diagrams/shared.tsx). */
 export type NodeKind =
   | "base" // běžný krok nebo instituce
-  | "core" // opatření jádra J1–J10
+  | "core" // výchozí opatření J1–J10
   | "cond" // podmínka P1–P5
   | "gate" // brána
   | "result" // výsledek, souhrn
@@ -157,15 +157,15 @@ export const THEORY_OF_CHANGE = {
 };
 
 // ---------------------------------------------------------------------------
-// 3. Tři vrstvy opatření · 10 jádro, 5 podmínek, 10 oblastí doprovodu
+// 3. Pořadí opatření · 10 výchozích, 5 podmínek, 10 oblastí Manifestu
 //    (ř. 406–431; kódy a názvy z registru web/src/content/registr.json; oblasti ř. 2147–2158)
 // ---------------------------------------------------------------------------
 
 export const LAYERS = {
   source: { lines: "ř. 406–431; registr opatření (registr.json); oblasti Manifestu ř. 2147–2158" } as DiagramSource,
-  title: "Bez deseti opatření jádra reforma není; pět podmínek ho drží",
-  subtitle: "Tři vrstvy opatření; doprovod má vlastní harmonogram a jádro nezdržuje",
-  /** Krátké popisky jádra a podmínek; plné názvy bere textová verze z registru. */
+  title: "Začínáme deseti opatřeními, pět podmínek je umožňuje a deset oblastí běží souběžně",
+  subtitle: "Pořadí opatření: co musí přijít dřív a co má vlastní harmonogram",
+  /** Krátké popisky výchozích opatření a podmínek; plné názvy bere textová verze z registru. */
   short: {
     J1: "standard týmu a pětiletá smlouva",
     J2: "sesterská složka a kompetence sester",
@@ -619,13 +619,13 @@ export const GOVERNANCE = {
 
 /**
  * Umístění je pracovní odhad resortního týmu z interaktivní verze mapy (ř. 1852–1854):
- * `stance` 0 = odmítavý, 1 = podporující postoj k jádru; `influence` 0 = nízký, 1 = vysoký vliv.
+ * `stance` 0 = odmítavý, 1 = podporující postoj k výchozím opatřením; `influence` 0 = nízký, 1 = vysoký vliv.
  * `first`/`when` = první krok a termín z tabulky ř. 1858–1873.
  */
 export const ACTOR_MAP = {
   source: { lines: "ř. 1846–1873 (mapa ř. 1852–1854, tabulka aktérů ř. 1856–1873)" } as DiagramSource,
   title: "Nejvíc vyjednávání čeká u nemocnic, ČLK a ministerstva financí",
-  subtitle: "Vliv na prosazení reformy × dnešní postoj k jádru reformy",
+  subtitle: "Vliv na prosazení reformy × dnešní postoj k výchozím opatřením",
   quadrants: {
     tl: "Vyjednávat: velký vliv, výhrady",
     tr: "Získat závazek: velký vliv, podpora",

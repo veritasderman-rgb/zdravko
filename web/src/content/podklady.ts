@@ -1,7 +1,7 @@
 /**
  * Podklady pro média: handout na dvě strany, prezentace a shrnutí na stránce /pro-media.
  * Jedna linka pro všechny tři: máme problém, nabízíme řešení, detaily jsou ve studii, zapojte se.
- * Čísla jsou stejná jako na webu a ve studii v3.2 (hlídá je `pnpm check:cisla`).
+ * Čísla jsou stejná jako na webu a ve studii v3.3 (hlídá je `pnpm check:cisla`).
  */
 import { FIVE_CHANGES, META, NOT_DOING } from "@/content/reforma";
 

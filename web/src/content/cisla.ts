@@ -55,9 +55,9 @@ export const SOURCES = {
   precechtel: { title: "Přecechtěl a Hlávka", detail: "Studie efektivního zdravotnictví (2025)" },
   deloitte: { title: "Deloitte pro APSS ČR", detail: "Studie dlouhodobé sociální péče v ČR (6/2026); studie na zakázku poskytovatelů" },
   peer: { title: "Hospodářská strategie PEER", detail: "kap. 1.4, schválený programový dokument", url: "https://majak.pirati.cz/documents/647/Piratska_Hospodarska_strategie.pdf" },
-  model: { title: "Studie v3.2, Část V", detail: "ekonomický model studie (model_v3.py), ceny 2026; model zatím není zveřejněný" },
-  studie: { title: "Studie v3.2", detail: "návrh reformy" },
-  hspa: { title: "HSPA Monitor a studie v3.2", detail: "propočet výnosu daní za zdraví (8/2026); nástroj autorů studie" },
+  model: { title: "Studie v3.3, Část V", detail: "ekonomický model studie (model_v3.py), ceny 2026; model zatím není zveřejněný" },
+  studie: { title: "Studie v3.3", detail: "návrh reformy" },
+  hspa: { title: "HSPA Monitor a studie v3.3", detail: "propočet výnosu daní za zdraví (8/2026); nástroj autorů studie" },
   uzisDeti: { title: "ÚZIS ČR", detail: "registrovaní u praktického lékaře pro děti a dorost, 2022" },
   uzisPraxe: { title: "ÚZIS ČR", detail: "vznik a zánik ordinací praktiků v obcích do 2 000 obyvatel, 2018–2022" },
   uzisHistorie: { title: "ÚZIS ČR", detail: "lůžkový fond 2010–2013" },
@@ -268,7 +268,7 @@ export const CISLA = c({
   },
   acuteShare: {
     value: 29.7, unit: "% úhrad pojišťoven", year: "2024", topic: "luzka", kind: "udaj", source: "uzisUhrady",
-    definition: "Podíl vlastní akutní lůžkové péče na úhradách zdravotních pojišťoven (hlavní ukazatel H6; cíl 26 % kolem 2038).", forms: ["29,7 %"],
+    definition: "Podíl vlastní akutní lůžkové péče na úhradách zdravotních pojišťoven (ukazatel H6; cíl 26 % kolem 2038).", forms: ["29,7 %"],
   },
   gpShare: {
     value: 4.3, unit: "% úhrad pojišťoven", year: "2024", topic: "luzka", kind: "udaj", source: "uzisUhrady",

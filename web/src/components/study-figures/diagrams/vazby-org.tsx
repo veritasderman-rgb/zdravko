@@ -29,7 +29,7 @@ function waveText(w: string) {
   return `vlna ${w.replace(/\s*\(.*\)\s*/g, "")}`;
 }
 
-/** Ukazatele z registru: hlavní část = měří účinek, závorka „… sledují“ = jen sleduje. */
+/** Ukazatele z registru: část před závorkou = měří účinek, závorka „… sledují“ = jen sleduje. */
 export function indicatorsOf(code: string) {
   const raw = REG.get(code)?.indicator ?? "";
   const [main, paren = ""] = raw.split("(");
@@ -88,11 +88,11 @@ function Branch({ items }: { items: OrgItem[] }) {
 }
 
 const ORG_LEGEND: LegendItem[] = [
-  { swatch: <SwatchBox kind="core" />, label: "jádro (J1–J10)" },
+  { swatch: <SwatchBox kind="core" />, label: "výchozí opatření (J1–J10)" },
   { swatch: <SwatchBox kind="cond" />, label: "podmínka (P1–P5)" },
-  { swatch: <span aria-hidden className="inline-block h-3.5 w-5 shrink-0 rounded-[3px] border border-forest/50 bg-paper" />, label: "doplňkové opatření pilíře" },
+  { swatch: <span aria-hidden className="inline-block h-3.5 w-5 shrink-0 rounded-[3px] border border-forest/50 bg-paper" />, label: "další opatření pilíře" },
   { swatch: <span aria-hidden className="inline-block h-3.5 w-5 shrink-0 rounded-[3px] border border-line-strong bg-sand" />, label: "opatření z Manifestu" },
-  { swatch: <span aria-hidden className="inline-block rounded-full bg-forest px-1.5 text-[12px] font-semibold leading-5 text-white">H5</span>, label: "hlavní ukazatel, kterým se měří účinek" },
+  { swatch: <span aria-hidden className="inline-block rounded-full bg-forest px-1.5 text-[12px] font-semibold leading-5 text-white">H5</span>, label: "ukazatel, kterým se měří účinek" },
 ];
 
 export function VazbyOrgFigure() {
@@ -113,7 +113,7 @@ export function VazbyOrgFigure() {
         </div>
       ))}
       <div>
-        <p className="font-semibold text-ink">Doprovod Manifestu bez přímé vazby na jádro</p>
+        <p className="font-semibold text-ink">Oblasti Manifestu s vlastním harmonogramem</p>
         <ul className="list-disc pl-5">
           {ORG_MANIFEST.map((a) => (
             <li key={a.area}>
@@ -126,8 +126,8 @@ export function VazbyOrgFigure() {
   );
   return (
     <DiagramFrame
-      title="Každé opatření visí na opatření jádra, na kterém stojí"
-      subtitle={`Organigramy pěti pilířů a doprovodu Manifestu · všech ${total} opatření z registru · klikněte na opatření a najdete ho ve studii`}
+      title="Každé opatření navazuje na výchozí opatření, na kterém stojí"
+      subtitle={`Organigramy pěti pilířů a oblastí Manifestu · všech ${total} opatření z registru · klikněte na opatření a najdete ho ve studii`}
       legend={ORG_LEGEND}
       textVersion={textVersion}
     >
@@ -152,10 +152,10 @@ export function VazbyOrgFigure() {
             </div>
           </section>
         ))}
-        <section aria-label="Doprovod Manifestu" className="org-group">
+        <section aria-label="Oblasti Manifestu" className="org-group">
           <div className="flex flex-col items-center pb-4">
-            <p className="rounded-full border-2 border-forest px-4 py-1.5 text-center text-[15px] font-bold text-forest">Doprovod Manifestu bez přímé vazby na jádro</p>
-            <p className="mt-2 max-w-[60ch] text-center text-[14px] leading-snug text-ink-2">Tato opatření mají vlastní harmonogram a jádro reformy nezdržují ani nepodmiňují.</p>
+            <p className="rounded-full border-2 border-forest px-4 py-1.5 text-center text-[15px] font-bold text-forest">Oblasti Manifestu s vlastním harmonogramem</p>
+            <p className="mt-2 max-w-[60ch] text-center text-[14px] leading-snug text-ink-2">Tato opatření běží souběžně: výchozí opatření nezdržují a sama na ně nečekají.</p>
           </div>
           <div className="grid gap-4 [grid-template-columns:repeat(auto-fit,minmax(230px,1fr))]">
             {ORG_MANIFEST.map((a) => (
@@ -219,17 +219,17 @@ export function VazbyMatrixFigure() {
           ? `Nejvíc opatření míří na ${top[0].short.toLowerCase()} (${top[0].code}); ${weakest.short.toLowerCase()} (${weakest.code}) přímo neměří žádné`
           : `Nejvíc opatření míří na ${top[0].short.toLowerCase()} (${top[0].code}); ${weakest.short.toLowerCase()} (${weakest.code}) měří nejméně`
       }
-      subtitle={`Co se kde ovlivňuje · ${shown.length} opatření s vlastním ukazatelem × osm hlavních ukazatelů H1–H8 · všechny míří k cíli +5 let života ve zdraví`}
+      subtitle={`Co se kde ovlivňuje · ${shown.length} opatření s vlastním ukazatelem × osm ukazatelů H1–H8 · všechny míří k cíli +5 let života ve zdraví`}
       legend={[
         { swatch: <Dot />, label: "ukazatel měří účinek opatření" },
         { swatch: <Dot hollow />, label: "ukazatel opatření jen sleduje" },
-        { swatch: <span aria-hidden className="rounded-full bg-stone px-1.5 text-[12px] font-semibold leading-5 text-ink-2">D3</span>, label: "doplňkový ukazatel D1–D12" },
+        { swatch: <span aria-hidden className="rounded-full bg-stone px-1.5 text-[12px] font-semibold leading-5 text-ink-2">D3</span>, label: "ukazatel D1–D12" },
       ]}
       textVersion={textVersion}
     >
       <div className="vazby-scroll -mx-1 overflow-x-auto px-1" tabIndex={0} role="region" aria-label="Matice vlivů, na úzké obrazovce se posouvá do stran">
         <table className="vazby-matrix w-full min-w-[860px] table-fixed border-collapse text-[14px]">
-          {/* Pevné šířky: název opatření 34 %, osm ukazatelů po 7 %, doplňkové 10 %; drží se i v tisku. */}
+          {/* Pevné šířky: název opatření 34 %, osm ukazatelů H po 7 %, ukazatele D 10 %; drží se i v tisku. */}
           <colgroup>
             <col style={{ width: "34%" }} />
             {MAIN_INDICATORS.map((h) => (
@@ -304,7 +304,7 @@ export function VazbyMatrixFigure() {
         </table>
       </div>
       <p className="mt-2 text-[14px] leading-snug text-muted">
-        Zbylých {without} opatření z registru nemá vlastní ukazatel; jejich plnění se sleduje v registru a ve zprávě nezávislého hodnotitele. Všech osm hlavních ukazatelů míří k nadřazenému cíli prodloužit život ve zdraví o pět let.
+        Zbylých {without} opatření z registru nemá vlastní ukazatel; jejich plnění se sleduje v registru a ve zprávě nezávislého hodnotitele. Všech osm ukazatelů H1–H8 míří k nadřazenému cíli prodloužit život ve zdraví o pět let.
       </p>
     </DiagramFrame>
   );

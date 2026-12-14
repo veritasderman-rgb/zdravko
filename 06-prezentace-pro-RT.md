@@ -71,7 +71,7 @@ Zdraví blíž lidem v3 · resortní tým zdravotnictví · interní
 | **7** · Cíle ukazatelů bez mechanismu | 20 ukazatelů, cíle odvozené a označené jako návrh |
 | **8** · Lůžka stojí na dvou základech | Základ NZIP/ÚZIS, 8 000 lůžek, pojistka obložnosti 85 % |
 | **9** · Legislativní mapa je neúplná | Část VII: vlny 0–4, rozsah S/M/L, tři řízení u Komise |
-| **10** · Sto opatření bez pořadí, střet zájmů | Jádro J1–J10, registr opatření, prohlášení v úvodu |
+| **10** · Sto opatření bez pořadí, střet zájmů | Výchozí opatření J1–J10, registr opatření, prohlášení v úvodu |
 
 Zdraví blíž lidem v3 · resortní tým zdravotnictví · interní
 
@@ -129,7 +129,7 @@ Představujeme plán a hledáme pro něj podporu.
 
 Dohoda s odborníky
 
-Brána B1, 6/2028: jádro podporuje aspoň 6 z 10 klíčových subjektů.
+Brána B1, 6/2028: výchozí opatření podporuje aspoň 6 z 10 klíčových subjektů.
 
 Hotové věcné záměry
 
@@ -143,7 +143,7 @@ Zdraví blíž lidem v3, Část VIII · konzultační fáze 2026–2029
 
 5 / 18
 
-> **Poznámky řečníka:** Tohle je věta, kterou chceme říkat všude, kde o verzi 3 mluvíme: představujeme plán a hledáme pro něj podporu. Do voleb chceme mít dohodu s odborníky, hotové věcné záměry a běžící pilot. Každé z těch tří má svou kontrolu. Dohodu s odborníky měří brána B1 v červnu 2028: aspoň šest z deseti klíčových subjektů musí jádro podpořit, a to jsou SPL ČR, SPLDD ČR, ČAS, ČLK, VZP, SZP ČR, Asociace krajů, SMO ČR, pacientské organizace a odbory. Věcné záměry měří brána B2 na přelomu 2029 a 2030. A pilot musí být podepsaný a běžící do B1, jinak nastupuje náhradní smluvní model u jedné pojišťovny. Je to důležité i pro tón: nejsme strana, která rozhoduje, jsme tým, který se ptá a opravuje.
+> **Poznámky řečníka:** Tohle je věta, kterou chceme říkat všude, kde o verzi 3 mluvíme: představujeme plán a hledáme pro něj podporu. Do voleb chceme mít dohodu s odborníky, hotové věcné záměry a běžící pilot. Každé z těch tří má svou kontrolu. Dohodu s odborníky měří brána B1 v červnu 2028: aspoň šest z deseti klíčových subjektů musí výchozí opatření podpořit, a to jsou SPL ČR, SPLDD ČR, ČAS, ČLK, VZP, SZP ČR, Asociace krajů, SMO ČR, pacientské organizace a odbory. Věcné záměry měří brána B2 na přelomu 2029 a 2030. A pilot musí být podepsaný a běžící do B1, jinak nastupuje náhradní smluvní model u jedné pojišťovny. Je to důležité i pro tón: nejsme strana, která rozhoduje, jsme tým, který se ptá a opravuje.
 
 ---
 
@@ -370,7 +370,7 @@ Zdraví blíž lidem v3, Část XI · Deset oblastí Manifestu
 
 11 / 18
 
-> **Poznámky řečníka:** Pátý proud, E: deset policy briefů Manifestu. Je to doprovod, ne jádro, a má vlastní tempo. Neúspěch jednoho briefu zastaví jen ten brief, nikdy jádro reformy. Dohromady je v nich 44 opatření. Každý brief končí otevřenými otázkami pro RT, je jich 21, a tady vidíte tu hlavní z každého. Několik příkladů: u prvního briefu rozhodnout, zda bude institut pro hodnocení technologií nový, nebo jen rozšířený mandát SÚKL a ÚZIS. U třetího vyčíslit náklady přímé volby do správních rad a říct, co se stane při účasti pod pět procent. U pátého doplnit, kdo financuje FRP, protože posudek vytýká, že zdroj chybí. U osmého zjistit roční potřebu rezidenčních míst. U devátého ověřit, zda Veřejný ochránce práv zvládne novou působnost. Tabulka je zkrácená, celé znění je v Části XI. Garanty rozdělíme 9. listopadu, každý brief potřebuje jednoho člověka. Střet zájmů se týká briefu tři a čtyři a vrátíme se k němu.
+> **Poznámky řečníka:** Pátý proud, E: deset policy briefů Manifestu. Běží souběžně s výchozími opatřeními a mají vlastní tempo. Neúspěch jednoho briefu zastaví jen ten brief, nikdy ostatní opatření. Dohromady je v nich 44 opatření. Každý brief končí otevřenými otázkami pro RT, je jich 21, a tady vidíte tu hlavní z každého. Několik příkladů: u prvního briefu rozhodnout, zda bude institut pro hodnocení technologií nový, nebo jen rozšířený mandát SÚKL a ÚZIS. U třetího vyčíslit náklady přímé volby do správních rad a říct, co se stane při účasti pod pět procent. U pátého doplnit, kdo financuje FRP, protože posudek vytýká, že zdroj chybí. U osmého zjistit roční potřebu rezidenčních míst. U devátého ověřit, zda Veřejný ochránce práv zvládne novou působnost. Tabulka je zkrácená, celé znění je v Části XI. Garanty rozdělíme 9. listopadu, každý brief potřebuje jednoho člověka. Střet zájmů se týká briefu tři a čtyři a vrátíme se k němu.
 
 ---
 
@@ -452,7 +452,7 @@ Zdraví blíž lidem v3, Stav dokumentu · Jak připomínkovat
 
 Cíle ukazatelů jsou návrh
 
-Osm hlavních ukazatelů H1–H8, cíle pro 2033 a 2038. Například H5 550 a 530, H6 28 % a 26 %. Prahy brány B4 jsou návrh.
+Osm ukazatelů H1–H8, cíle pro 2033 a 2038. Například H5 550 a 530, H6 28 % a 26 %. Prahy brány B4 jsou návrh.
 
 Body „Ověřit:“
 
@@ -466,7 +466,7 @@ Zdraví blíž lidem v3, Části V, VII, IX a XI
 
 14 / 18
 
-> **Poznámky řečníka:** Na co se při čtení zaměřit. První: čísla v Části V, protože na nich stojí celý finanční příběh. Čistý náklad v plném náběhu kolem roku 2038 je 21,5 miliardy korun ročně s rozpětím 15 až 25, platby týmům asi šest miliard, asi 4 000 sester navíc, v průměru 440 sester ročně. Model je zveřejněný a posudek chtěl přesnou citaci tabulky D.1 z NRR, tu je potřeba ještě ověřit u hodnot příjmů. Druhé: cíle ukazatelů. Osm hlavních ukazatelů je ve verzi 3 odvozených z mechanismů opatření, ale všechny číselné cíle jsou návrh k diskusi, upřesní je pilot a protokol nezávislého hodnotitele. Třetí: místa označená Ověřit. Jsou to věci, které jsme nemohli ověřit v primárním zdroji, například čísla paragrafů po novele 38/2025 Sb. nebo rozsah nálezu Pl. ÚS 36/11. A čtvrté: otevřené otázky pro RT u každého briefu Manifestu, celkem 21. Když přečtete jen jednu část, přečtěte tu, ke které si vyberete téma.
+> **Poznámky řečníka:** Na co se při čtení zaměřit. První: čísla v Části V, protože na nich stojí celý finanční příběh. Čistý náklad v plném náběhu kolem roku 2038 je 21,5 miliardy korun ročně s rozpětím 15 až 25, platby týmům asi šest miliard, asi 4 000 sester navíc, v průměru 440 sester ročně. Model je zveřejněný a posudek chtěl přesnou citaci tabulky D.1 z NRR, tu je potřeba ještě ověřit u hodnot příjmů. Druhé: cíle ukazatelů. Osm ukazatelů H1–H8 je ve verzi 3 odvozených z mechanismů opatření, ale všechny číselné cíle jsou návrh k diskusi, upřesní je pilot a protokol nezávislého hodnotitele. Třetí: místa označená Ověřit. Jsou to věci, které jsme nemohli ověřit v primárním zdroji, například čísla paragrafů po novele 38/2025 Sb. nebo rozsah nálezu Pl. ÚS 36/11. A čtvrté: otevřené otázky pro RT u každého briefu Manifestu, celkem 21. Když přečtete jen jednu část, přečtěte tu, ke které si vyberete téma.
 
 ---
 

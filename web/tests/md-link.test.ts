@@ -98,7 +98,7 @@ describe("renderInline: odkazy", () => {
 
 describe("odkazy ve zdrojovém textu studie", () => {
   const dir = path.resolve(__dirname, "..", "..");
-  for (const file of ["01-studie-zdravi-bliz-lidem-v3.2.md"]) {
+  for (const file of ["01-studie-zdravi-bliz-lidem-v3.3.md"]) {
     it(`${file}: každý odkaz má čistý cíl`, () => {
       const src = readFileSync(path.join(dir, file), "utf8");
       const bad: string[] = [];

@@ -2,7 +2,7 @@
  * Manifest reformy českého zdravotnictví (7. 5. 2026) a jeho rozpracování ve studii „Zdraví blíž lidem“ v3.
  *
  * Zdroje: Manifest (07-manifest-reformy-2026-05-07.md, Příloha B), registr opatření studie
- * (registr.json), Část XI studie (deset stručných podkladů doprovodu) a Část III (jádro J1–J10, podmínky P1–P5).
+ * (registr.json), Část XI studie (deset stručných podkladů) a Část III (výchozí opatření J1–J10, podmínky P1–P5).
  *
  * Jazyk: píšeme „my“, krátké věty, bez žargonu. Kódy opatření (J, P, Pil, M) odpovídají registru.
  * Termíny „Rok N“ jsou roky od nástupu vlády; ve studii je Rok 1 = 2030 (základní scénář „Vláda 2030“).
@@ -26,7 +26,7 @@ export const MANIFEST = {
 };
 
 export const MANIFEST_NOTE =
-  "Manifest je politický dokument autorů z 7. 5. 2026 a říká, co se má změnit a proč. Studie „Zdraví blíž lidem“ z něj vychází a rozpracovává ho do opatření, nástrojů, termínů a peněz. Tři oblasti (pomezí zdravotní a sociální péče, prevence a data) tvoří nosnou část plánu, deset dalších jsou doplňková opatření s vlastním stručným podkladem. Co z Manifestu ještě není rozpracované do kroků, uvádíme u každé oblasti.";
+  "Manifest je politický dokument autorů z 7. 5. 2026 a říká, co se má změnit a proč. Studie „Zdraví blíž lidem“ z něj vychází a rozpracovává ho do opatření, nástrojů, termínů a peněz. Tři oblasti (pomezí zdravotní a sociální péče, prevenci a data) rozpracovává přímo v pilířích, deset dalších má vlastní stručný podklad. Co z Manifestu ještě není rozpracované do kroků, uvádíme u každé oblasti.";
 
 /** Zkrácená verze pro perex stránky. */
 export const MANIFEST_NOTE_SHORT = "Studie z Manifestu vychází; co ještě není rozpracované do kroků, uvádíme u každé oblasti.";
@@ -36,7 +36,7 @@ export type ManifestArea = {
   slug: string;
   title: string; // název z Manifestu, zkrácený max. 4 slova
   promise: string; // co Manifest slibuje, 1–2 věty srozumitelně
-  layer: "jadro" | "doprovod"; // jádro = studie to rozpracovala do jádra (oblasti 6, 8, 10), doprovod = stručný podklad v Části XI
+  where: "pilire" | "podklad"; // kde ji studie rozpracovává: v pilířích (oblasti 6, 8, 10), nebo ve stručném podkladu v Části XI; o váze oblasti to nic neříká
   studyArea?: string;
   measures: { code: string; label: string; when: string }[];
   manifestSteps: { year: string; text: string }[];
@@ -67,7 +67,7 @@ export function manifestYear(label: string): string {
 // ---------------------------------------------------------------------------
 
 const SHORT: Record<string, { label: string; when: string }> = {
-  // Jádro a podmínky
+  // Výchozí opatření a podmínky
   J1: { label: "Standard týmu primární péče a pětiletá smlouva s pojišťovnou", when: "pilot 2028–2029, platí od 1. 1. 2032" },
   J2: { label: "Sestry v týmu: vlastní složka platby a rozšířené kompetence", when: "podnět 2027, pilot 2028, rozšířená praxe od 2033" },
   J4: { label: "Návštěvní služba a odvoz seniorů k lékaři (senior taxi)", when: "pilot 2028, platí od 1. 1. 2032" },
@@ -105,7 +105,7 @@ const SHORT: Record<string, { label: string; when: string }> = {
   "Pil5.5": { label: "Paliativní tým v nemocnicích s 200 a více akutními lůžky", when: "termín zatím není" },
   "Pil5.6": { label: "Nabídka plánu péče při hospitalizaci křehkého seniora", when: "termín zatím není" },
   "Pil5.7": { label: "Dříve vyslovené přání: jednodušší ověření, registr, povinnost respektovat", when: "poslanecký návrh 2028–2029" },
-  // Doprovod: oblasti 1 až 10 studie
+  // Oblasti 1 až 10 studie (Část XI)
   "M1.1": { label: "Metodika hodnocení organizačních modelů péče pod ÚZIS, poprvé na pilotu", when: "2027" },
   "M1.2": { label: "Nezávislá instituce pro hodnocení léků, výkonů a modelů péče", when: "podoba 2028–2029, zákon od 2033" },
   "M1.3": { label: "Standard hrazené péče jako výstup hodnocení, soutěž pojišťoven nad standardem", when: "2033 a později" },
@@ -172,7 +172,7 @@ export const MANIFEST_AREAS: ManifestArea[] = [
     title: "Více muziky za peníze",
     promise:
       "Každá nová úhrada a každý nový model péče projde nezávislým hodnocením přínosu a nákladů. Z výsledku vznikne standard péče, který platí pro všechny pojištěnce, a část úhrady se naváže na zlepšení výsledků.",
-    layer: "doprovod",
+    where: "podklad",
     studyArea: "Oblast 1 (podklad v Části XI), J1, Pilíř 2",
     measures: pick(["M1.1", "M1.2", "M1.3", "M1.4", "J1", "Pil2.2"]),
     manifestSteps: [
@@ -196,7 +196,7 @@ export const MANIFEST_AREAS: ManifestArea[] = [
     title: "Volba bez úplatků",
     promise:
       "Kdo chce péči nad rámec standardu, nemusí nic řešit pod stolem: rozdíl mezi standardem a nadstandardem se platí otevřeně. Pacient před zákrokem ví, jak dlouho se kde čeká, a má jistotu, že se ke specialistovi dostane včas.",
-    layer: "doprovod",
+    where: "podklad",
     studyArea: "Oblast 2 (podklad v Části XI), J5",
     measures: pick(["M2.1", "M2.2", "M2.3", "M2.4", "J5", "M3.1", "M4.2"]),
     manifestSteps: [
@@ -220,7 +220,7 @@ export const MANIFEST_AREAS: ManifestArea[] = [
     title: "Zdravotnictví pro pojištěnce",
     promise:
       "Pojištěnec má hlas ve správě své pojišťovny a pojišťovna eviduje, zda se mu péče skutečně poskytla. Pacient dostane navigátora pro vážné nemoci a přístup ke svým zdravotním datům.",
-    layer: "doprovod",
+    where: "podklad",
     studyArea: "Oblast 3 (podklad v Části XI), J5, Pilíř 3",
     measures: pick(["M3.1", "M3.2", "M3.3", "M3.4", "J5", "Pil3.3", "Pil4.8", "Pil5.3"]),
     manifestSteps: [
@@ -244,7 +244,7 @@ export const MANIFEST_AREAS: ManifestArea[] = [
     title: "Transparence",
     promise:
       "Anonymizovaná data o nemocnicích a ordinacích budou otevřená, aktuální a použitelná pro každého. Pacient před zákrokem uvidí čekací dobu, kvalitu péče i vzdálenost, lékař volné kapacity. Komise, které ministerstvu radí o úhradách, přístrojích a dotacích, budou bez střetu zájmů, nebo aspoň zcela průhledné (doplněno do Manifestu 23. 10. 2026).",
-    layer: "doprovod",
+    where: "podklad",
     studyArea: "Oblast 4 (podklad v Části XI), P5",
     measures: pick(["M4.1", "M4.2", "M4.3", "M4.4", "M4.5", "P5", "Pil3.3"]),
     manifestSteps: [
@@ -267,7 +267,7 @@ export const MANIFEST_AREAS: ManifestArea[] = [
     title: "Dostupné léky",
     promise:
       "Pacient předem ví doplatek, lék je dostupný i při výpadcích a lékárník dělá víc než výdej. Drahé léky na vzácné nemoci mají vlastní pravidla a fond.",
-    layer: "doprovod",
+    where: "podklad",
     studyArea: "Oblast 5 (podklad v Části XI)",
     measures: pick(["M5.1", "M5.2", "M5.3", "M5.4"]),
     manifestSteps: [
@@ -293,7 +293,7 @@ export const MANIFEST_AREAS: ManifestArea[] = [
     title: "Zdravotně sociální pomezí",
     promise:
       "Zdravotní a sociální péče se propojí tam, kde pacient skutečně žije: po mrtvici, s demencí nebo na konci života. Pojišťovna smí platit sociální službu, která ušetří léčbu, a rodina může být u pacienta v nemocnici.",
-    layer: "jadro",
+    where: "pilire",
     studyArea: "Pilíř 5 (stáří a konec života doma), P3, J4, J7",
     measures: pick(["J4", "J7", "P3", "Pil5.1", "Pil5.2", "Pil5.3", "Pil5.4", "Pil5.5", "Pil5.6", "Pil5.7", "M9.4"]),
     manifestSteps: [
@@ -317,7 +317,7 @@ export const MANIFEST_AREAS: ManifestArea[] = [
     title: "Světový klinický výzkum",
     promise:
       "Chceme víc akademických klinických studií, které chrání pacienty a nechávají přidanou hodnotu v Česku. Pomoct má program Agentury pro zdravotnický výzkum, rychlé mikrogranty a veřejné vyhodnocování dopadů.",
-    layer: "doprovod",
+    where: "podklad",
     studyArea: "Oblast 6 (podklad v Části XI), J1 (pilot jako studie)",
     measures: pick(["M6.1", "M6.2", "M6.3", "M6.4"]),
     manifestSteps: [
@@ -342,7 +342,7 @@ export const MANIFEST_AREAS: ManifestArea[] = [
     title: "Prevence jako standard",
     promise:
       "Prevence dostane stálé peníze, aktivní zvaní na screening a bonus pro praktiky za zlepšení zdraví jejich pacientů. Zdaníme alkohol a tabák, děti dostanou hrazenou zubní prevenci.",
-    layer: "jadro",
+    where: "pilire",
     studyArea: "Pilíř 4 (prevence), J8, J9, P4, J1",
     measures: pick(["J8", "J9", "P4", "Pil4.11", "Pil4.12", "Pil4.1", "Pil4.2", "Pil4.3", "Pil4.4", "Pil4.5", "Pil4.6", "Pil4.7", "Pil4.8", "Pil4.9", "Pil4.10", "J1"]),
     manifestSteps: [
@@ -369,7 +369,7 @@ export const MANIFEST_AREAS: ManifestArea[] = [
     title: "Reforma stomatologie",
     promise:
       "Základní zubní péče bude plně hrazená a zubaři budou mít důvod zůstat ve veřejném systému i mimo velká města. Děti dostanou hrazenou prevenci a větší roli dostanou dentální hygienistky.",
-    layer: "doprovod",
+    where: "podklad",
     studyArea: "Oblast 7 (podklad v Části XI), Pilíř 4",
     measures: pick(["M7.1", "M7.2", "M7.3", "M7.4", "M7.5", "Pil4.6"]),
     manifestSteps: [
@@ -394,7 +394,7 @@ export const MANIFEST_AREAS: ManifestArea[] = [
     title: "Data ve službách pacienta",
     promise:
       "Elektronizace má lékařům a pacientům ulehčit práci a ubrat papírování. Lékař uvidí aktuální záznam a volné kapacity, pacient se přihlásí bankovní identitou a uvidí, kdo se na jeho data díval.",
-    layer: "jadro",
+    where: "pilire",
     studyArea: "Pilíř 3 (digitální nástroje), J5",
     measures: pick(["J5", "Pil3.1", "Pil3.2", "Pil3.3", "M4.1", "M4.2"]),
     manifestSteps: [
@@ -418,7 +418,7 @@ export const MANIFEST_AREAS: ManifestArea[] = [
     title: "Vzdělání a podmínky personálu",
     promise:
       "Lékaři se budou vzdělávat rychleji a s jasnými pravidly, sestry dostanou víc kompetencí a lepší podmínky. Chceme víc lidí, kteří zůstanou v oboru a v regionech.",
-    layer: "doprovod",
+    where: "podklad",
     studyArea: "Oblast 8 (podklad v Části XI), J2, P1, P2",
     measures: pick(["M8.1", "M8.2", "M8.3", "M8.4", "M8.5", "J2", "P1", "P2", "Pil5.1"]),
     manifestSteps: [
@@ -443,7 +443,7 @@ export const MANIFEST_AREAS: ManifestArea[] = [
     title: "Práva pacientů",
     promise:
       "Stížnost pacienta se vyřídí rychle a má váhu. Chceme zdravotnického ombudsmana, který vyšetřuje a jehož doporučení nezůstane bez odpovědi, a porodnice i nemocnice, které respektují práva pacientů. Než se porodnice zavře, musí být v okolí porodní asistentky, které se o ženu postarají doma i v porodnici (doplněno do Manifestu 23. 10. 2026).",
-    layer: "doprovod",
+    where: "podklad",
     studyArea: "Oblast 9 (podklad v Části XI)",
     measures: pick(["M9.1", "M9.2", "M9.3", "M9.4", "M9.5", "Pil2.6"]),
     manifestSteps: [
@@ -470,7 +470,7 @@ export const MANIFEST_AREAS: ManifestArea[] = [
     title: "Péče o duševní zdraví",
     promise:
       "Psychoterapie bude zdravotní služba s jasnou kvalifikací a úhradou. Centra duševního zdraví dostanou širší týmy a stabilní peníze a péče se přesune z lůžek blíž k lidem.",
-    layer: "doprovod",
+    where: "podklad",
     studyArea: "Oblast 10 (podklad v Části XI), J1, P3",
     measures: pick(["M10.1", "M10.2", "M10.3", "M10.4", "M10.5", "J1"]),
     manifestSteps: [

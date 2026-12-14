@@ -174,7 +174,7 @@ export default function JakPage() {
       >
         <div className="rounded-card border border-line bg-paper p-2 md:p-4">
           <DataTable
-            caption="Osm hlavních ukazatelů reformy: dnešní stav a cíle"
+            caption="Osm ukazatelů, podle kterých rozhodne hodnocení v roce 2033: dnešní stav a cíle"
             header={["Co měříme", "Dnes", "Cíl 2033", "Cíl kolem 2038"]}
             numeric={false}
             rows={INDICATORS.map((i) => [

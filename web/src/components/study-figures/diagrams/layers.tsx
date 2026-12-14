@@ -4,14 +4,14 @@ import { LAYERS as D } from "@/content/figures/diagrams";
 import { CodeRef } from "@/components/web/ui";
 import { DiagramFrame, SourceNote, SwatchBox, vi } from "./shared";
 
-/** Tři vrstvy opatření: jádro J1–J10, podmínky P1–P5, doprovod v deseti oblastech Manifestu (ř. 406–431). */
+/** Pořadí opatření: výchozí J1–J10, podmínky P1–P5 a deset oblastí Manifestu, které běží souběžně. */
 
 type Entry = { code: string; label: string; layer: string; area: string };
 const REG = registr as Entry[];
-const CORE = REG.filter((r) => r.layer === "Jádro");
+const CORE = REG.filter((r) => r.layer === "Výchozí");
 const COND = REG.filter((r) => r.layer === "Podmínka");
 const AREAS = D.areas.map((name, k) => {
-  const items = REG.filter((r) => r.layer === "Doprovod" && r.area === `Oblast ${k + 1}`);
+  const items = REG.filter((r) => r.layer === "Manifest" && r.area === `Oblast ${k + 1}`);
   return { n: k + 1, name, items };
 });
 const ACC_TOTAL = AREAS.reduce((a, x) => a + x.items.length, 0);
@@ -59,14 +59,14 @@ export function LayersFigure() {
       title={D.title}
       subtitle={D.subtitle}
       legend={[
-        { swatch: <SwatchBox kind="core" />, label: `jádro: ${CORE.length} opatření` },
+        { swatch: <SwatchBox kind="core" />, label: `výchozí opatření: ${CORE.length}` },
         { swatch: <SwatchBox kind="cond" />, label: `podmínky: ${COND.length}` },
-        { swatch: <SwatchBox kind="same" />, label: `doprovod: ${AREAS.length} oblastí, ${ACC_TOTAL} opatření` },
+        { swatch: <SwatchBox kind="same" />, label: `oblasti Manifestu: ${AREAS.length}, ${ACC_TOTAL} opatření` },
       ]}
       textVersion={
         <>
           <div>
-            <p className="font-semibold text-ink">Jádro: bez čeho reforma není</p>
+            <p className="font-semibold text-ink">Výchozí opatření: čím se začíná</p>
             <ul className="list-disc pl-5">
               {CORE.map((r) => (
                 <li key={r.code}>
@@ -76,7 +76,7 @@ export function LayersFigure() {
             </ul>
           </div>
           <div>
-            <p className="font-semibold text-ink">Podmínky: bez čeho jádro nefunguje (umožňují jádro)</p>
+            <p className="font-semibold text-ink">Podmínky: bez čeho výchozí opatření nefungují</p>
             <ul className="list-disc pl-5">
               {COND.map((r) => (
                 <li key={r.code}>
@@ -86,7 +86,7 @@ export function LayersFigure() {
             </ul>
           </div>
           <div>
-            <p className="font-semibold text-ink">Doprovod: deset oblastí Manifestu jako stručné podklady (souběžně, nezávisle na jádru)</p>
+            <p className="font-semibold text-ink">Deset oblastí Manifestu: stručné podklady s vlastním harmonogramem (běží souběžně)</p>
             <ol className="list-decimal pl-5">
               {AREAS.map((a) => (
                 <li key={a.n}>
@@ -100,19 +100,19 @@ export function LayersFigure() {
       }
     >
       <div className="flex flex-col">
-        <Band title="Jádro: bez čeho reforma není" note="splňuje tři podmínky zároveň" cls="border-2 border-forest bg-sage-soft">
+        <Band title="Výchozí opatření: čím se začíná" note="ostatní na ně navazují" cls="border-2 border-forest bg-sage-soft">
           {CORE.map((r, k) => (
             <Card key={r.code} code={r.code} text={D.short[r.code] ?? r.label} sub={r.area} kind="core" i={k} />
           ))}
         </Band>
-        <Connector text="podmínky umožňují jádro" />
-        <Band title="Podmínky: bez čeho jádro nefunguje" note="plnění sledují brány B1–B4" cls="border-2 border-dashed border-forest bg-paper">
+        <Connector text="podmínky umožňují výchozí opatření" />
+        <Band title="Podmínky: bez čeho výchozí opatření nefungují" note="plnění sledují brány B1–B4" cls="border-2 border-dashed border-forest bg-paper">
           {COND.map((r, k) => (
             <Card key={r.code} code={r.code} text={D.short[r.code] ?? r.label} kind="cond" i={10 + k} />
           ))}
         </Band>
-        <Connector text="souběžně, nezávisle na jádru" dashed />
-        <Band title="Doprovod: deset oblastí Manifestu" note={`stručné podklady, ${ACC_TOTAL} opatření (Část XI)`} cls="border border-line-strong bg-sand">
+        <Connector text="souběžně, s vlastním harmonogramem" dashed />
+        <Band title="Deset oblastí Manifestu" note={`stručné podklady, ${ACC_TOTAL} opatření (Část XI)`} cls="border-2 border-forest bg-sand">
           {AREAS.map((a, k) => (
             <Card key={a.n} code={`Oblast ${a.n}`} text={a.name} sub={`${a.items.length} opatření`} kind="acc" i={15 + k} />
           ))}

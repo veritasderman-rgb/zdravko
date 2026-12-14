@@ -11,7 +11,7 @@ const BW = 188;
 const BH = 76;
 
 const LEGEND: LegendItem[] = [
-  { swatch: <SwatchBox kind="core" />, label: "jádro (J1–J10)" },
+  { swatch: <SwatchBox kind="core" />, label: "výchozí opatření (J1–J10)" },
   { swatch: <SwatchBox kind="cond" />, label: "podmínka (P1–P5)" },
   { swatch: <SwatchBox kind="base" />, label: "zákon, krok nebo souhrn" },
   { swatch: <SwatchBox kind="result" />, label: "výsledek" },

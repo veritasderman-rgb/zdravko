@@ -29,7 +29,7 @@ export const STRANKY = {
   },
   "/plan": {
     title: "13 oblastí Manifestu zdravotnictví",
-    description: "Třináct oblastí Manifestu zdravotnictví a jak je plán řeší: nosná a doplňková opatření, sporné body a co ještě zbývá rozpracovat.",
+    description: "Třináct oblastí Manifestu zdravotnictví a jak je plán řeší: opatření, sporné body a co ještě zbývá rozpracovat.",
   },
   "/souvislosti": {
     title: "Jak to do sebe zapadá",

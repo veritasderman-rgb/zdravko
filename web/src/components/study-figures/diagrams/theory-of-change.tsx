@@ -44,7 +44,7 @@ export function TheoryOfChangeFigure() {
       title={D.title}
       subtitle={D.subtitle}
       legend={[
-        { swatch: <SwatchBox kind="core" />, label: "činnost s opatřeními jádra (J)" },
+        { swatch: <SwatchBox kind="core" />, label: "činnost s výchozími opatřeními (J)" },
         { swatch: <SwatchBox kind="base" />, label: "vstup, výstup, výsledek" },
         { swatch: <SwatchBox kind="result" />, label: "dopad na populaci" },
         { swatch: <SwatchBox kind="warn" />, label: "předpoklad" },

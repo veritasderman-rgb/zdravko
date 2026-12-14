@@ -428,7 +428,7 @@ export const PLAN_ROWS: TwoTrackRow[] = [
     ],
     steps: [
       { when: "7/2028–12/2029", text: "Věcné záměry zákonů o primární péči, o síti, finanční novely a daňových zákonů." },
-      { when: "do voleb 10/2029", text: "Volební program 2029 s jádrem J1–J10." },
+      { when: "do voleb 10/2029", text: "Volební program 2029 s výchozími opatřeními J1–J10." },
     ],
   },
 ];
@@ -527,13 +527,13 @@ export const LANES: Lane[] = [
         row: 1, step: "12",
         items: [{ t: "mark", at: 2029.8, kind: "step", label: "volební program 2029", pos: "l" }],
         when: "do voleb 10/2029",
-        text: "Volební program 2029 s jádrem J1–J10, ohlášením daně ze slazených nápojů, personální bilancí po krajích a otevřeným modelem nákladů.",
+        text: "Volební program 2029 s výchozími opatřeními J1–J10, ohlášením daně ze slazených nápojů, personální bilancí po krajích a otevřeným modelem nákladů.",
       },
       {
         row: 1, step: "13",
         items: [{ t: "bar", from: 2029.92, to: 2030.08, kind: "law", label: "koaliční smlouva (B2)", pos: "r" }],
         when: "12/2029–1/2030",
-        text: "Brána B2: jádro v koaliční smlouvě a programovém prohlášení; předlohy vln 1–3 v legislativním plánu vlády 2030.",
+        text: "Brána B2: výchozí opatření J1–J10 v koaliční smlouvě a programovém prohlášení; předlohy vln 1–3 v legislativním plánu vlády 2030.",
       },
       {
         row: 2, step: "14",

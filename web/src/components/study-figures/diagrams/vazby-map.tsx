@@ -6,7 +6,7 @@ import { COLUMNS, LANES, MAP_EDGES, MAP_NODES, OPPOSITION_COLS, type MapEdge, ty
 import { DiagramFrame, SwatchBox, type LegendItem } from "./shared";
 
 /**
- * Mapa vazeb: opatření jádra, podmínky, brány a klíčové kroky na časové ose po pásech.
+ * Mapa vazeb: výchozí opatření, podmínky, brány a klíčové kroky na časové ose po pásech.
  * Klik (nebo Enter) na uzel ukáže, co musí přijít dřív a co opatření umožní; vysvětlení
  * každé vazby je v panelu pod mapou. Široké plátno má pevnou šířku a na úzkém displeji
  * se posouvá do stran; v tisku se zmenší na šířku stránky (print.css).
@@ -101,9 +101,9 @@ const nodeName = (n: MapNode) => (n.code ? `${n.code} ${n.title}` : n.title);
 const byId = new Map(MAP_NODES.map((n) => [n.id, n]));
 
 const LEGEND: LegendItem[] = [
-  { swatch: <SwatchBox kind="core" />, label: "jádro (J1–J10)" },
+  { swatch: <SwatchBox kind="core" />, label: "výchozí opatření (J1–J10)" },
   { swatch: <SwatchBox kind="cond" />, label: "podmínka (P1–P5)" },
-  { swatch: <span aria-hidden className={`inline-block h-3.5 w-5 shrink-0 rounded-[3px] ${KIND_CLASS.extra}`} />, label: "doplňkové opatření" },
+  { swatch: <span aria-hidden className={`inline-block h-3.5 w-5 shrink-0 rounded-[3px] ${KIND_CLASS.extra}`} />, label: "další opatření" },
   { swatch: <SwatchBox kind="base" />, label: "zákon nebo krok" },
   { swatch: <SwatchBox kind="gate" />, label: "brána" },
   { swatch: <SwatchBox kind="result" />, label: "výsledek" },
