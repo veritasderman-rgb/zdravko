@@ -34,7 +34,7 @@ import {
 export const DIAGRAM_FIGURES: StudyFigure[] = [
   { id: "kriticka-cesta", match: ["kritická cesta reformy"], title: CRITICAL_PATH.title, Component: CriticalPathFigure }, // ř. 111
   { id: "teorie-zmeny", match: ["teorie změny"], title: THEORY_OF_CHANGE.title, Component: TheoryOfChangeFigure }, // ř. 390
-  { id: "tri-vrstvy", match: ["tři vrstvy opatření"], title: LAYERS.title, Component: LayersFigure }, // ř. 410
+  { id: "tri-vrstvy", match: ["tři vrstvy opatření", "pořadí opatření"], title: LAYERS.title, Component: LayersFigure }, // ř. 410
   { id: "cesta-pacienta", match: ["cesta pacienta"], title: PATIENT_PATH.title, Component: PatientPathFigure }, // ř. 492
   { id: "organigram-tymu", match: ["organigram týmu sdružené péče"], title: TEAM_ORG.title, Component: TeamOrgFigure }, // ř. 584
   { id: "krajsky-plan", match: ["proces krajského plánu sítě"], title: NETWORK_PLAN.title, Component: NetworkPlanFigure }, // ř. 896

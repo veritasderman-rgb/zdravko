@@ -16,7 +16,7 @@
 2. **Do 30. 6. 2027:** podpora jednání o pilotu s krajem, který se přihlásí, a s VZP.
 3. **Do 6/2028:** jedno číslo daní za zdraví pro program: 5 mld. Kč.
 4. **Od 7/2028:** kapacita Institutu Pi na věcné záměry zákonů.
-5. **Volební program 2029:** jádro reformy včetně daně ze slazených nápojů.
+5. **Volební program 2029:** výchozí opatření reformy (J1–J10) včetně daně ze slazených nápojů.
 
 ## Peníze a termíny
 

@@ -1,5 +1,5 @@
 /**
- * Obsah veřejného webu. Čísla pocházejí ze studie „Zdraví blíž lidem“ v3.2 (26. 10. 2026),
+ * Obsah veřejného webu. Čísla pocházejí ze studie „Zdraví blíž lidem“ v3.3 (14. 12. 2026; čísla beze změny proti v3.2 z 26. 10. 2026),
  * z politické verze 3 a z prezentace „Co chceme a proč“. Částky jsou v mld. Kč ročně,
  * ceny roku 2026, pokud není uvedeno jinak.
  *
@@ -246,9 +246,9 @@ export const PHASES = [
 
 export const GATES = [
   { id: "B1", name: "Mandát", at: 2028.45, when: "červen 2028", must: "Připomínky jsou vypořádané a zveřejněné. Plán je projednaný se všemi 10 klíčovými organizacemi (praktici, sestry, lékařská komora, pojišťovny, kraje, obce, pacienti, odbory) a jejich výhrady jsou zapracované. Zkouška ve třech regionech je podepsaná. Strana potvrdila, s jakým výnosem daní za zdraví rozpočet reformy počítá.", ifNot: "Co s některou organizací projednané není nebo zůstalo bez dohody, do volebního programu nejde. Místo zkoušky s krajem náhradní smlouva s jednou pojišťovnou." },
-  { id: "B2", name: "Koaliční smlouva", at: 2030, when: "přelom let 2029 a 2030", must: "Jádro plánu je v koaliční smlouvě a v programu vlády. Zákony jsou v plánu vlády na rok 2030.", ifNot: "Do plánu vlády jde jen dohodnuté jádro. Zbytek zůstává programem pro další období." },
+  { id: "B2", name: "Koaliční smlouva", at: 2030, when: "přelom let 2029 a 2030", must: "Opatření, kterými plán začíná, jsou v koaliční smlouvě a v programu vlády. Zákony jsou v plánu vlády na rok 2030.", ifNot: "Do plánu vlády jdou jen dohodnutá opatření. Zbytek zůstává programem pro další období." },
   { id: "B3", name: "Lidé a data", at: 2032, when: "prosinec 2031", must: "V prvních týmech je obsazená aspoň polovina míst pro sestry. Zákon o primární péči je schválený. Kraje pracují na plánech sítě.", ifNot: "Reforma pokračuje bez nových budov zdravotních center (varianta B). Všechno, co na budovách nezávisí, běží dál." },
-  { id: "B4", name: "Nezávislé hodnocení", at: 2033.5, when: "rok 2033, před volbami", must: "Nezávislý hodnotitel (statistický ústav ÚZIS s univerzitou) vyhodnotí osm hlavních ukazatelů.", ifNot: "Hodnotitel doporučí pokračovat, upravit, nebo zmenšit. Rozhodnutí i důvody se zveřejní." },
+  { id: "B4", name: "Nezávislé hodnocení", at: 2033.5, when: "rok 2033, před volbami", must: "Nezávislý hodnotitel (statistický ústav ÚZIS s univerzitou) vyhodnotí osm ukazatelů.", ifNot: "Hodnotitel doporučí pokračovat, upravit, nebo zmenšit. Rozhodnutí i důvody se zveřejní." },
 ];
 
 export const MILESTONES = [
@@ -400,7 +400,7 @@ export const STAKEHOLDERS = [
   { who: "Pacienti", org: "pacientské organizace", offer: "Zaručený termín podle naléhavosti, jmenovitého lékaře, zdravotnického ombudsmana a žádné poplatky.", need: "Připomínky k cestě pacienta a k tomu, co měříme.", step: "Veřejná konzultace verze 3, od prosince 2026" },
   { who: "Vinaři a výrobci nápojů", org: "", offer: "Poloviční sazbu pro malé vinaře, postupný náběh během dvou let, pravidelné zvyšování s inflací bez skoků a daň ze slazených nápojů ohlášenou dva roky předem.", need: "Přijetí postupného náběhu a snížení cukru v nápojích.", step: "Konzultace 2028" },
   { who: "Ministerstvo financí a Národní rozpočtová rada", org: "", offer: "Veřejný ekonomický model, náklady v rozpětí a otevřeně přiznaný fakt, že vyšší platba státu je jen přesun peněz ze státního rozpočtu.", need: "Odborné posouzení nové platby státu a fondu prevence.", step: "Předání modelu, 2028" },
-  { who: "Možní koaliční partneři", org: "", offer: "Společné autorství, společný harmonogram a tři varianty podle toho, co se podaří.", need: "Jádro plánu v koaliční smlouvě.", step: "Setkání zdravotních expertů stran, 2028 až 2029" },
+  { who: "Možní koaliční partneři", org: "", offer: "Společné autorství, společný harmonogram a tři varianty podle toho, co se podaří.", need: "Opatření, kterými plán začíná, v koaliční smlouvě.", step: "Setkání zdravotních expertů stran, 2028 až 2029" },
 ];
 
 export const ROUND_TABLES = [
@@ -456,7 +456,7 @@ export const GLOSSARY = [
   { term: "Akutní lůžko", text: "Lůžko pro nemocné, kteří potřebují operaci nebo intenzivní léčbu. Česko jich má 48 036, obsazená jsou z 56 %." },
   { term: "Následná péče", text: "Doléčení a rehabilitace po nemoci nebo operaci, dlouhodobá péče a péče na konci života. Těchto lůžek je málo a jsou obsazená z 85 %." },
   { term: "Obložnost", text: "Jak velká část lůžek je obsazená. Obsazenost nad 85 % je podle výzkumů spojena s vyšší úmrtností, proto se při této obsazenosti akutních lůžek přeměna v kraji zastaví." },
-  { term: "Zbytečná (odvratitelná) hospitalizace", text: "Pobyt v nemocnici, kterému by předešla dobrá péče mimo nemocnici: včasná kontrola, sestra, která zavolá, návštěva doma. Hlavní ukazatel reformy." },
+  { term: "Zbytečná (odvratitelná) hospitalizace", text: "Pobyt v nemocnici, kterému by předešla dobrá péče mimo nemocnici: včasná kontrola, sestra, která zavolá, návštěva doma. Jeden z ukazatelů reformy." },
   { term: "Platba státu za státní pojištěnce", text: "Stát platí zdravotní pojištění za děti, důchodce, studenty a další, asi 6 milionů lidí. Dnes je to 2 188 Kč měsíčně na osobu. Navrhujeme nový vzorec, který sleduje skutečné náklady na jejich péči." },
   { term: "Daně za zdraví", text: "Daň z tichého vína, daň ze slazených nápojů a každoroční zvyšování daně z lihu a piva s inflací. Výnos 5 mld. Kč ročně jde na prevenci a do zdravotního pojištění." },
   { term: "Fond prevence", text: "Fond prevence zdravotních pojišťoven podle programu strany: dostane nejméně 40 % výnosu daní za zdraví, vždy aspoň 2 mld. Kč ročně, na screening, očkování, navigaci pacientů po pozitivním testu, zubní prevenci u dětí a komunitní programy." },

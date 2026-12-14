@@ -102,7 +102,7 @@ export default function CislaPage() {
         id="video"
         eyebrow="Video"
         title="Jak plán hlídají čísla"
-        lead="Plán hodnotí 20 ukazatelů ze Části IX studie, osm hlavních a dvanáct doplňkových. Vyhodnocuje je ÚZIS v oficiálním rámci HSPA. Kolem nich ukazuje video 190 indikátorů HSPA Monitoru, podle kterých čísla studie ověřujeme. Detail ukazuje ukazatel H5, odvratitelné hospitalizace: dnes 592 na 100 tisíc obyvatel, průměr OECD 473, cíl pro rok 2033 je 550."
+        lead="Plán hodnotí 20 ukazatelů ze Části IX studie. Vyhodnocuje je ÚZIS v oficiálním rámci HSPA. Kolem nich ukazuje video 190 indikátorů HSPA Monitoru, podle kterých čísla studie ověřujeme. Detail ukazuje ukazatel H5, odvratitelné hospitalizace: dnes 592 na 100 tisíc obyvatel, průměr OECD 473, cíl pro rok 2033 je 550."
       >
         <ExplainerVideo video={VIDEO_STRATEGIE} textId="video-strategie-text" />
       </Section>

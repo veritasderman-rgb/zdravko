@@ -1,14 +1,14 @@
 /**
- * Vazby mezi opatřeními studie v3.2 (01-studie-zdravi-bliz-lidem-v3.2.md).
+ * Vazby mezi opatřeními studie v3.3 (01-studie-zdravi-bliz-lidem-v3.3.md).
  *
  * Tři pohledy na totéž:
- *  1. MAPA: opatření jádra, podmínky, brány a klíčové zákony na časové ose po pásech.
+ *  1. MAPA: výchozí opatření, podmínky, brány a klíčové zákony na časové ose po pásech.
  *     Vazba „needs“ znamená „bez A nejde B“ (tabulka 29 kroků, karty „Na čem závisí“,
  *     Část IV); vazba „boost“ znamená „A posiluje B“ (efekt, ne podmínka).
  *     Pravidlo: vazba „needs“ nikdy nemíří proti času (kontroluje scripts/check-vazby.ts).
- *  2. ORGANIGRAMY: každé opatření z registru (Příloha A) pod opatřením jádra nebo
- *     podmínkou, na které stojí; doprovod Manifestu bez vazby na jádro podle oblastí.
- *  3. MATICE: které opatření hýbe kterým hlavním ukazatelem H1–H8 (sloupec „ukazatel“
+ *  2. ORGANIGRAMY: každé opatření z registru (Příloha A) pod výchozím opatřením nebo
+ *     podmínkou, na které stojí; oblasti Manifestu s vlastním harmonogramem podle oblastí.
+ *  3. MATICE: které opatření hýbe kterým z ukazatelů H1–H8 (sloupec „ukazatel“
  *     registru).
  *
  * Názvy a termíny jsou zkrácené ze studie; nic, co ve studii není, sem nepatří.
@@ -194,7 +194,7 @@ export const ORG_GROUPS: OrgGroup[] = [
   {
     id: "pilir-1",
     title: "Pilíř 1 · Primární péče a lidé",
-    lead: "Tým sdružené péče stojí na sestrách, praktikách a penězích; doplňková opatření z něj dělají službu pro děti, večery i místa bez lékaře.",
+    lead: "Tým sdružené péče stojí na sestrách, praktikách a penězích; další opatření z něj dělají službu pro děti, večery i místa bez lékaře.",
     roots: [
       { code: "J1", children: leaf("Pil1.1", "Pil1.2", "Pil1.3", "Pil1.5", "M10.1") },
       { code: "J2", children: leaf("M8.3", "M8.4") },
@@ -245,7 +245,7 @@ export const ORG_GROUPS: OrgGroup[] = [
   },
 ];
 
-/** Doprovod Manifestu, který na jádro přímo nenavazuje: podle oblastí (Část XI). */
+/** Opatření z oblastí Manifestu, která na výchozí opatření přímo nenavazují: podle oblastí (Část XI). */
 export const ORG_MANIFEST: { area: string; codes: string[] }[] = [
   { area: "1. Hodnocení účelnosti a standard péče", codes: ["M1.2", "M1.3", "M1.4"] },
   { area: "2. Rozšířená péče bez úplatků", codes: ["M2.1", "M2.2", "M2.4"] },
@@ -279,5 +279,5 @@ export const MATRIX_GROUPS: { title: string; prefixes: string[] }[] = [
   { title: "Pilíř 3 · Digitální nástroje a data", prefixes: ["J5", "Pil3."] },
   { title: "Pilíř 4 · Prevence a daně za zdraví", prefixes: ["J8", "J9", "P4", "Pil4."] },
   { title: "Pilíř 5 · Péče doma a závěr života", prefixes: ["J4", "P3", "Pil5."] },
-  { title: "Doprovod Manifestu", prefixes: ["M"] },
+  { title: "Oblasti Manifestu", prefixes: ["M"] },
 ];

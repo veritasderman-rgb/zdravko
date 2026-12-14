@@ -27,8 +27,8 @@ export default function SouvislostiPage() {
       <Section
         id="organigramy"
         eyebrow="Organigramy pilířů"
-        title="Každé opatření patří k opatření jádra, na kterém stojí"
-        lead="Pět pilířů a doprovod Manifestu. Nahoře opatření jádra a podmínky, pod nimi doplňková opatření a opatření z Manifestu. Kliknutím otevřete opatření ve studii."
+        title="Každé opatření navazuje na to, čím se začíná"
+        lead="Pět pilířů a oblasti Manifestu. Nahoře výchozí opatření a podmínky, pod nimi opatření, která na ně navazují. Kliknutím otevřete opatření ve studii."
       >
         <VazbyOrgFigure />
       </Section>
@@ -38,7 +38,7 @@ export default function SouvislostiPage() {
         tone="paper"
         eyebrow="Co se kde ovlivňuje"
         title="Kterým ukazatelem poznáme, že opatření funguje"
-        lead="Řádky jsou opatření, sloupce osm hlavních ukazatelů. Plná tečka znamená, že ukazatel měří účinek opatření."
+        lead="Řádky jsou opatření, sloupce ukazatele H1 až H8. Plná tečka znamená, že ukazatel měří účinek opatření."
       >
         <VazbyMatrixFigure />
       </Section>

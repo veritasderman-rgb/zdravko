@@ -70,9 +70,9 @@ Navrhujeme, aby program měřil přesun z nemocnic jediným ukazatelem: podílem
 | Číslo | Co měří | Zdroj | Použití |
 | --- | --- | --- | --- |
 | 46,5 % → 36,4 % | nemocniční (lůžková) péče na celkových výdajích na zdravotnictví; 36,4 % je průměr EU27 | Akční plán HS; NERV 2024 podle Eurostatu (Ověřit: stránka a klasifikace) | jen mezinárodní srovnání |
-| 56,3 % | lůžková zařízení celkem na úhradách v. z. p.: akutní péče 29,7, ambulance nemocnic 12,8, centrová léčiva 6,8, následná a dlouhodobá péče 6,4 | ÚZIS OIS-11-24 | doplňkový |
+| 56,3 % | lůžková zařízení celkem na úhradách v. z. p.: akutní péče 29,7, ambulance nemocnic 12,8, centrová léčiva 6,8, následná a dlouhodobá péče 6,4 | ÚZIS OIS-11-24 | pro souvislost |
 | asi 40 % | poskytovatel nemocnice (HP.1) na celkových výdajích, OECD asi 36 % | ČSÚ, zdravotnické účty 2024 | mezinárodní srovnání |
-| **29,7 % → 26 %** | **vlastní akutní lůžková péče (podsegment 2.1.2) na úhradách v. z. p.** | **ÚZIS OIS-11-24** | **hlavní ukazatel programu (H6)** |
+| **29,7 % → 26 %** | **vlastní akutní lůžková péče (podsegment 2.1.2) na úhradách v. z. p.** | **ÚZIS OIS-11-24** | **ukazatel programu (H6)** |
 
 Celý lůžkový segment je pro cíl nevhodný ze tří důvodů. Centrová léčiva rostou z jiných příčin a následná péče má podle reformy růst. Podíl nemocnic se navíc dá splnit přeúčtováním, například vyčleněním nemocničních ambulancí do samostatných subjektů.
 

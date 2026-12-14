@@ -1,6 +1,7 @@
 // Kódy, kterými studie označuje opatření, ukazatele, rizika a brány.
-// J1–J10 jádro, P1–P5 podmínky, Pil1.1–Pil5.7 doplňková opatření pilířů,
-// M1.1–M10.5 doprovod (Manifest), H1–H8 hlavní a D1–D12 doplňkové ukazatele,
+// J1–J10 výchozí opatření, P1–P5 podmínky, Pil1.1–Pil5.7 další opatření pilířů,
+// M1.1–M10.5 oblasti Manifestu, H1–H8 a D1–D12 ukazatele (jedna sada; podle H1–H8 rozhoduje brána B4),
+// Písmena kódů jsou převzatá z verze 3 a o váze opatření nic neříkají.
 // R1–R19 rizika, B1–B4 brány.
 export const CODE_RE =
   /(?<![A-Za-z0-9ÁČĎÉĚÍŇÓŘŠŤÚŮÝŽáčďéěíňóřšťúůýž])(J(?:10|[1-9])|P[1-5]|Pil[1-5]\.\d{1,2}|M(?:10|[1-9])\.\d{1,2}|H[1-8]|D(?:1[0-2]|[1-9])|R(?:1[0-9]|[1-9])|B[1-4])(?![0-9A-Za-z.])/g;
@@ -19,12 +20,12 @@ export function familyOf(code: string): CodeFamily {
 }
 
 export const FAMILY_LABEL: Record<CodeFamily, string> = {
-  J: "Jádro",
+  J: "Výchozí opatření",
   P: "Podmínka",
   Pil: "Pilíř",
   M: "Manifest",
-  H: "Hlavní ukazatel",
-  D: "Doplňkový ukazatel",
+  H: "Ukazatel",
+  D: "Ukazatel",
   R: "Riziko",
   B: "Brána",
 };

@@ -2,7 +2,7 @@ import { ACTOR_MAP as D } from "@/content/figures/diagrams";
 import { MUTED_MARK } from "@/components/charts/theme";
 import { DiagramFrame, Narrow, SourceNote, vi } from "./shared";
 
-/** Mapa aktérů: vliv na prosazení × dnešní postoj k jádru reformy; pracovní odhad RT k ověření (ř. 1846–1873). */
+/** Mapa aktérů: vliv na prosazení × dnešní postoj k výchozím opatřením; pracovní odhad RT k ověření (ř. 1846–1873). */
 
 type Q = "tl" | "tr" | "bl" | "br";
 const quadrant = (a: { stance: number; influence: number }): Q => (`${a.influence >= 0.5 ? "t" : "b"}${a.stance >= 0.5 ? "r" : "l"}`) as Q;
@@ -72,7 +72,7 @@ export function ActorMapFigure() {
             </div>
             <div className="mt-1.5 flex justify-between text-[13px] text-muted">
               <span>odmítavý</span>
-              <span>dnešní postoj k jádru reformy</span>
+              <span>dnešní postoj k výchozím opatřením</span>
               <span>podporující</span>
             </div>
           </div>
@@ -95,7 +95,7 @@ export function ActorMapFigure() {
           </section>
         ))}
       </Narrow>
-      <p className="mt-3 text-[13px] leading-snug text-muted">Nejdřív jednáme s aktéry vlevo nahoře, protože bez nich se jádro neprosadí ani s vládní většinou.</p>
+      <p className="mt-3 text-[13px] leading-snug text-muted">Nejdřív jednáme s aktéry vlevo nahoře, protože bez nich se výchozí opatření neprosadí ani s vládní většinou.</p>
     </DiagramFrame>
   );
 }

@@ -10,7 +10,7 @@ import { chapterDescription, chapterSlug, splitStudy } from "@/lib/study";
 import { studyEntries, webEntries } from "@/lib/search-index";
 import { STRANKY } from "@/content/stranky";
 
-const src = readFileSync(path.resolve(__dirname, "../../01-studie-zdravi-bliz-lidem-v3.2.md"), "utf8");
+const src = readFileSync(path.resolve(__dirname, "../../01-studie-zdravi-bliz-lidem-v3.3.md"), "utf8");
 // Bloky z parseru mají stejná pole jako řádky tabulky blocks (kromě id a verze).
 const blocks = parseDocument(src).blocks.map((b, i) => ({ ...b, id: i, versionId: 1, documentId: 1, anchorId: `a${i}` })) as unknown as Parameters<typeof splitStudy>[0];
 const { chapters, prelude } = splitStudy(blocks);
@@ -34,6 +34,8 @@ describe("kapitoly studie", () => {
     expect(chapterSlug("zdravi-bliz-lidem/cast-i-vychozi-stav-proc-menit")).toBe("cast-i-vychozi-stav");
     expect(chapterSlug("zdravi-bliz-lidem/cast-ii-logika-reformy")).toBe("cast-ii-logika-reformy");
     expect(chapterSlug("zdravi-bliz-lidem/cast-iii-jadro-reformy-sit-luzkove-pece-pilir-2")).toBe("cast-iii-sit-luzkove-pece");
+    expect(chapterSlug("zdravi-bliz-lidem/cast-iii-sit-luzkove-pece-pilir-2")).toBe("cast-iii-sit-luzkove-pece");
+    expect(chapters.map((c) => c.slug)).toEqual(expect.arrayContaining(["cast-iii-primarni-pece", "cast-iii-sit-luzkove-pece", "cast-iii-prevence-a-pece-doma"]));
     expect(chapterSlug("zdravi-bliz-lidem/nova-kapitola-")).toBe("nova-kapitola");
   });
 

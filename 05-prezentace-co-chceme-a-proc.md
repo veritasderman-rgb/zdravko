@@ -258,7 +258,7 @@ Cílové hodnoty jsou návrh k diskusi; počítány pro základní scénář „
 
 CO CHCEME · 7
 
-> **Poznámky řečníka:** Cíl reformy zní: kolem roku 2038 má každý obyvatel svůj tým primární péče, ke specialistovi se dostane podle naléhavosti a na akutním lůžku leží jen tehdy, když ho skutečně potřebuje. Pět změn odpovídá pěti pilířům; jádro tvoří jen deset opatření J1 až J10, k nim pět podmínek, například personální bilance a Národní fond prevence. Každý pilíř má jeden hlavní ukazatel a cíle jsou návrh, který chceme s vámi doladit.
+> **Poznámky řečníka:** Cíl reformy zní: kolem roku 2038 má každý obyvatel svůj tým primární péče, ke specialistovi se dostane podle naléhavosti a na akutním lůžku leží jen tehdy, když ho skutečně potřebuje. Pět změn odpovídá pěti pilířům; začínáme deseti opatřeními J1 až J10, k nim patří pět podmínek, například personální bilance a Národní fond prevence. Každý pilíř má jeden ukazatel a cíle jsou návrh, který chceme s vámi doladit.
 
 ---
 
@@ -274,7 +274,7 @@ CO CHCEME · 7
 
 **Vstup do týmu je dobrovolný.** Kdo nevstoupí, zůstává u dnešní úhrady. Dětské praktiky a dětské týmy zachováváme.
 
-Opatření jádra J1–J4; standard týmu ověří pilot ve třech ORP 2028–2029
+Výchozí opatření J1–J4; standard týmu ověří pilot ve třech ORP 2028–2029
 
 CO CHCEME · 8
 
@@ -672,7 +672,7 @@ Kolem 2038
 
 KDY · 17
 
-> **Poznámky řečníka:** Reforma má pět fází a čtyři brány; přes každou bránu se jde jen s daty v ruce a výsledek je pokračovat, upravit, nebo zmenšit. B1 v červnu 2028 měří, zda plán podporuje aspoň 6 z 10 klíčových subjektů a zda je podepsaný pilot; B2 zda se jádro dostalo do koaliční smlouvy. B3 v prosinci 2031 měří, zda je obsazena aspoň polovina míst sester v týmech první vlny; když ne, pokračujeme variantou B bez center. B4 v roce 2033 je zpráva nezávislého hodnotitele, ÚZIS s univerzitou, před volbami.
+> **Poznámky řečníka:** Reforma má pět fází a čtyři brány; přes každou bránu se jde jen s daty v ruce a výsledek je pokračovat, upravit, nebo zmenšit. B1 v červnu 2028 měří, zda plán podporuje aspoň 6 z 10 klíčových subjektů a zda je podepsaný pilot; B2 zda se výchozí opatření dostala do koaliční smlouvy. B3 v prosinci 2031 měří, zda je obsazena aspoň polovina míst sester v týmech první vlny; když ne, pokračujeme variantou B bez center. B4 v roce 2033 je zpráva nezávislého hodnotitele, ÚZIS s univerzitou, před volbami.
 
 ---
 
@@ -710,7 +710,7 @@ start pilotu ve třech ORP
 
 6/2028 · brána B1
 
-podpora jádra aspoň od 6 z 10 klíčových subjektů
+podpora výchozích opatření aspoň od 6 z 10 klíčových subjektů
 
 od 7/2028
 
@@ -724,7 +724,7 @@ průběžné vyhodnocení pilotu
 
 volební program
 
-jádro reformy a ohlášení daně ze slazených nápojů
+výchozí opatření reformy a ohlášení daně ze slazených nápojů
 
 10/2029
 
@@ -753,11 +753,11 @@ KDY · 18
 | Nemocnice (AČMN, Asociace krajských nemocnic) | spolupráci na pravidlech plánu sítě a přeměny lůžek | investiční fond přeměny 5–10 mld. Kč, garanci příjmu, pojistku obsazenosti 85 % |
 | Pacienti a odbory | připomínky k cestě pacienta, triáži a ukazatelům; podporu přeměny lůžek | garanci termínu podle naléhavosti, jmenovitého lékaře, přeměnu místo rušení |
 
-Cíl brány B1 (6/2028): podpora jádra aspoň od 6 z 10 klíčových subjektů; mapa aktérů je pracovní odhad RT
+Cíl brány B1 (6/2028): podpora výchozích opatření aspoň od 6 z 10 klíčových subjektů; mapa aktérů je pracovní odhad RT
 
 ZAPOJTE SE · 19
 
-> **Poznámky řečníka:** Do června 2028 potřebujeme podporu jádra aspoň od 6 z 10 klíčových subjektů: SPL ČR, SPLDD ČR, ČAS, ČLK, VZP, SZP ČR, Asociace krajů ČR, SMO ČR, pacientských organizací a odborů. Od každého potřebujeme něco jiného a každému něco nabízíme; tabulka je náš pracovní odhad a první jednání v roce 2027 ho opraví. Od ČLK žádáme aspoň neutralitu ke kompetencím sester a k triážnímu údaji, výměnou za jmenovitého lékaře v týmu a méně administrativy. Ministerstvo financí a NRR požádáme o technickou oponenturu modelu nákladů.
+> **Poznámky řečníka:** Do června 2028 potřebujeme podporu výchozích opatření aspoň od 6 z 10 klíčových subjektů: SPL ČR, SPLDD ČR, ČAS, ČLK, VZP, SZP ČR, Asociace krajů ČR, SMO ČR, pacientských organizací a odborů. Od každého potřebujeme něco jiného a každému něco nabízíme; tabulka je náš pracovní odhad a první jednání v roce 2027 ho opraví. Od ČLK žádáme aspoň neutralitu ke kompetencím sester a k triážnímu údaji, výměnou za jmenovitého lékaře v týmu a méně administrativy. Ministerstvo financí a NRR požádáme o technickou oponenturu modelu nákladů.
 
 ---
 

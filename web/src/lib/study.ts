@@ -26,6 +26,10 @@ const SHORT: [prefix: string, slug: string][] = [
   ["zdravi-bliz-lidem/cast-iii-jadro-reformy-primarni-pece", "cast-iii-primarni-pece"],
   ["zdravi-bliz-lidem/cast-iii-jadro-reformy-sit-luzkove-pece", "cast-iii-sit-luzkove-pece"],
   ["zdravi-bliz-lidem/cast-iii-jadro-reformy-prevence", "cast-iii-prevence-a-pece-doma"],
+  // Od verze 3.3 nadpisy Části III slova „Jádro reformy“ nemají; adresy kapitol zůstávají.
+  ["zdravi-bliz-lidem/cast-iii-primarni-pece", "cast-iii-primarni-pece"],
+  ["zdravi-bliz-lidem/cast-iii-sit-luzkove-pece", "cast-iii-sit-luzkove-pece"],
+  ["zdravi-bliz-lidem/cast-iii-prevence", "cast-iii-prevence-a-pece-doma"],
   ["zdravi-bliz-lidem/cast-iv-", "cast-iv-co-na-co-navazuje"],
   ["zdravi-bliz-lidem/cast-v-", "cast-v-penize-a-lide"],
   ["zdravi-bliz-lidem/cast-vi-", "cast-vi-vladni-reformy"],

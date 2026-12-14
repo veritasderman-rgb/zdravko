@@ -66,7 +66,7 @@ Největší změnu pocítí chronik, křehký senior a člověk bez praktika; pr
 | Nedojdu k lékaři | Záchranka a chodba urgentu, nebo nic | Lékař nebo sestra týmu přijedou; senior taxi objednává obec a sladí odvoz s termínem vyšetření |
 | Po propuštění z nemocnice | Domácí péči indikuje praktik na tři měsíce, jiný lékař na 14 dnů; plán nikdo nekoordinuje | Domácí péče s delší indikací, i sestrou se specializací; koordinátor péče v týmu; jedno šetření pro příspěvek na péči i plán péče |
 | Závěr života | Rozhovor o přáních nikdo nehradí; dříve vyslovené přání je těžké platně vyslovit a nikdo ho nenajde | Hrazený rozhovor o plánu péče; plán vidí i záchranka; mobilní paliativní tým v okrese; dříve vyslovené přání bez úředně ověřeného podpisu, v registru. Domov je možnost, ne povinnost |
-| Platím | Doplatky na léky a zubař způsobují katastrofické výdaje u 21 % nejchudší pětiny domácností | Nic nového u lékaře neplatím: žádné poplatky, žádné příplatky za pořadí. Podíl domácností s katastrofickými výdaji se nesmí zhoršit a hlídáme ho jako hlavní ukazatel |
+| Platím | Doplatky na léky a zubař způsobují katastrofické výdaje u 21 % nejchudší pětiny domácností | Nic nového u lékaře neplatím: žádné poplatky, žádné příplatky za pořadí. Podíl domácností s katastrofickými výdaji se nesmí zhoršit a hlídáme ho jako jeden z ukazatelů reformy |
 
 Co se změní, i když se vám to nebude líbit. Ordinace ve vsi po odchodu lékaře nevznikne; nahradí ji služba týmu, detašované pracoviště jeden nebo dva dny v týdnu a senior taxi. K některým náročným zákrokům se pojede dál. Tiché víno zdraží o 23,40 Kč na litr a slazené nápoje nad hranicí cukru asi o 6 až 8 Kč na litr, pokud je výrobce neodsladí.
 
@@ -119,8 +119,8 @@ Každá brána má měřitelné kritérium a tři možné výsledky: pokračovat
 
 | Brána | Kdy | Co musí platit | Když neplatí |
 | --- | --- | --- | --- |
-| B1 Mandát | červen 2028 | Připomínky vypořádané a zveřejněné; jádro podporuje aspoň 6 z 10 klíčových subjektů; pilot podepsán; strana přijala jedno číslo daní za zdraví | Volební program nese jen ty části, které podporu mají; místo pilotu náhradní smluvní model u jedné pojišťovny |
-| B2 Koaliční smlouva | prosinec 2029 až leden 2030 | Jádro v koaliční smlouvě a programovém prohlášení; předlohy v legislativním plánu vlády 2030 | Do plánu jde jen dohodnuté jádro; zbytek zůstává programem pro další období |
+| B1 Mandát | červen 2028 | Připomínky vypořádané a zveřejněné; výchozí opatření podporuje aspoň 6 z 10 klíčových subjektů; pilot podepsán; strana přijala jedno číslo daní za zdraví | Volební program nese jen ty části, které podporu mají; místo pilotu náhradní smluvní model u jedné pojišťovny |
+| B2 Koaliční smlouva | prosinec 2029 až leden 2030 | Výchozí opatření v koaliční smlouvě a programovém prohlášení; předlohy v legislativním plánu vlády 2030 | Do plánu jdou jen dohodnutá opatření; zbytek zůstává programem pro další období |
 | B3 Lidé a data | prosinec 2031 | Obsazena aspoň polovina míst sester v týmech první vlny (z registrů pojišťoven); zákon o primární péči schválen; krajské plány rozpracované | Varianta B: týmy bez center; vše, co na centrech nezávisí, běží dál |
 | B4 Nezávislé hodnocení | 2033, před volbami | Zpráva nezávislého hodnotitele (ÚZIS s univerzitou) | Hodnotitel doporučí pokračovat, upravit, nebo zmenšit; rozhodnutí i důvody se zveřejní |
 
@@ -144,7 +144,7 @@ Všechno výše nese resortní tým s Institutem Pi a poslaneckým klubem. Co se
 
 ## S kým to chceme udělat
 
-Do června 2028 chceme písemnou podporu jádra plánu od aspoň 6 z 10 klíčových subjektů: Sdružení praktických lékařů ČR, Sdružení praktických lékařů pro děti a dorost ČR, České asociace sester, České lékařské komory, VZP, Svazu zdravotních pojišťoven ČR, Asociace krajů ČR, Svazu měst a obcí ČR, pacientských organizací a odborů. Bez nich se jádro neprosadí ani s vládní většinou. Reforma, která má vydržet tři volební období, nemůže být reformou jedné strany.
+Do června 2028 chceme písemnou podporu výchozích opatření plánu od aspoň 6 z 10 klíčových subjektů: Sdružení praktických lékařů ČR, Sdružení praktických lékařů pro děti a dorost ČR, České asociace sester, České lékařské komory, VZP, Svazu zdravotních pojišťoven ČR, Asociace krajů ČR, Svazu měst a obcí ČR, pacientských organizací a odborů. Bez nich se výchozí opatření neprosadí ani s vládní většinou. Reforma, která má vydržet tři volební období, nemůže být reformou jedné strany.
 
 | Komu | Co nabízíme | Co potřebujeme | První krok |
 | --- | --- | --- | --- |
@@ -159,7 +159,7 @@ Do června 2028 chceme písemnou podporu jádra plánu od aspoň 6 z 10 klíčov
 | Pacientské organizace | Garanci termínu podle naléhavosti, jmenovitého lékaře, zdravotnického ombudsmana, žádné poplatky | Připomínky k cestě pacienta a k ukazatelům | Veřejná konzultace verze 3, od prosince 2026 |
 | Vinaři, pivovary, výrobci nápojů | Poloviční sazbu pro malé vinaře, dvouletý náběh, valorizaci místo skoků, ohlášení daně ze slazených nápojů dva roky předem | Přijatelnost náběhu, reformulaci nápojů | Konzultace 2028 |
 | Ministerstvo financí a Národní rozpočtová rada | Otevřený model, rozpětí nákladu místo jednoho čísla, přiznání, že platba státu je přesun | Technickou oponenturu vzorce platby státu a fondu prevence | Předání modelu, 2028 |
-| Potenciální koaliční partneři | Společné autorství, sdílený harmonogram, varianty A, B a C | Jádro v koaliční smlouvě | Setkání zdravotních expertů stran, 2028 až 2029 |
+| Potenciální koaliční partneři | Společné autorství, sdílený harmonogram, varianty A, B a C | Výchozí opatření v koaliční smlouvě | Setkání zdravotních expertů stran, 2028 až 2029 |
 
 **Kalendář kulatých stolů.** Únor 2027: standard týmu a pětiletá smlouva. Duben 2027: sestry v primární péči. Květen 2027: pilot ve třech ORP. Září 2027: cesta pacienta a eŽádanka. Listopad 2027: financování, platba státu a daně za zdraví. Únor 2028: síť lůžkové péče a přeměna. Duben 2028: dlouhodobá a sociálně-zdravotní péče. Květen 2028: prevence a daně za zdraví. Červen 2028: bilanční konference a memoranda. Každý stůl má jeden výstup, který zveřejníme.
 
@@ -167,7 +167,7 @@ Do června 2028 chceme písemnou podporu jádra plánu od aspoň 6 z 10 klíčov
 
 ## Jak poznáte, že to funguje
 
-Reformu měří dvacet ukazatelů, osm hlavních a dvanáct doplňkových; tady uvádíme osm hlavních, podle kterých nezávislý hodnotitel rozhodne v roce 2033. Měří ÚZIS s univerzitou v oficiálním rámci hodnocení, ne nástroj autorů; výsledky vycházejí každý rok po krajích a spádových územích. Cílové hodnoty jsou návrh k diskusi; verze 2 měla cíle, které model neunesl, a verze 3 je snížila nebo škrtla.
+Reformu měří dvacet ukazatelů; tady uvádíme osm, podle kterých nezávislý hodnotitel rozhodne v roce 2033. Měří ÚZIS s univerzitou v oficiálním rámci hodnocení, ne nástroj autorů; výsledky vycházejí každý rok po krajích a spádových územích. Cílové hodnoty jsou návrh k diskusi; verze 2 měla cíle, které model neunesl, a verze 3 je snížila nebo škrtla.
 
 | Ukazatel | Dnes | 2033 (data za rok 2032) | Kolem roku 2038 |
 | --- | --- | --- | --- |
@@ -184,7 +184,7 @@ Tři poznámky k číslům. Index UPC říká, jaký podíl kontaktů má pacien
 
 Co z toho uvidíte dřív než v ročence. Celostátní data ÚZIS a OECD vycházejí se zpožděním jednoho až tří let, a brány se proto rozhodují z dat, která existují hned: registry pojišťoven (registrace, úvazky sester, kontakty), eŽádanka (čekání) a Národní registr zdravotnických pracovníků. Údaje za týmy a spádová území se zveřejňují čtvrtletně. Pravidlo zní: žádná brána bez dat; chybí-li data, brána se odkládá a důvod se zveřejní.
 
-Dvanáct doplňkových ukazatelů hlídá přeměnu lůžek a vysvětluje, proč se hlavní čísla hýbou: počet akutních lůžek, obložnost, kapacitu následné péče, dojezd záchranky, čekání na kolonoskopii, screening, očkování seniorů, spotřebu alkoholu, cukr v nápojích, úmrtnost na nemoci jater, výdaje na prevenci a podíl úhrad praktikům. Tři z nich mohou přeměnu lůžek v kraji zastavit.
+Dalších dvanáct ukazatelů hlídá přeměnu lůžek a vysvětluje, proč se těch osm čísel hýbe: počet akutních lůžek, obložnost, kapacitu následné péče, dojezd záchranky, čekání na kolonoskopii, screening, očkování seniorů, spotřebu alkoholu, cukr v nápojích, úmrtnost na nemoci jater, výdaje na prevenci a podíl úhrad praktikům. Tři z nich mohou přeměnu lůžek v kraji zastavit.
 
 ## Na co si dáváme pozor
 
@@ -203,7 +203,7 @@ Reformu nejvíc ohrožují tři věci: nedostatek sester, podhodnocené náklady
 | Praktiků ubývá rychleji, než počítáme | Roční úbytek nad 180; počet lidí bez praktika | Širší kompetence praktiků a sester, rezidence, ochrana hodnoty praxe při vstupu do týmu, děti na venkově registrované u praktika pro dospělé v týmu |
 | Náklady jsou vyšší | Skutečné platby týmům v pilotu mimo rozpětí; čistý náklad mimo 15 až 25 mld. Kč | Plánujeme rozpětím, ne bodem; otevřený model; přepočet z nákladů pilotu před koaliční smlouvou |
 | Ministerstvo nestihne zákony | Věcné záměry nehotové k 12/2029; v plánu vlády víc než dvě velké předlohy | Jen dvě velké předlohy za období; záměry psát už v opozici; začínat smlouvou a vyhláškou; posilit legislativní odbor o tým pro primární péči a tým pro síť |
-| Koaliční partner jádro nepodpoří | Jádro chybí v návrhu koaliční smlouvy | Memoranda s odborníky a partnery už 2026 až 2029; navazování na vládní reformy místo protinávrhu; varianty B a C |
+| Koaliční partner výchozí opatření nepodpoří | Výchozí opatření chybějí v návrhu koaliční smlouvy | Memoranda s odborníky a partnery už 2026 až 2029; navazování na vládní reformy místo protinávrhu; varianty B a C |
 | Ministerstvo financí odmítne vzorec platby státu | Záporné stanovisko v připomínkovém řízení; zmrazení platby se opakuje | Výpočet v jedné tabulce včetně automatického růstu; jednání s MF a NRR od roku 2028; při odmítnutí zůstávají daně za zdraví a reforma se zmenšuje |
 | Zákon o síti neobstojí u Ústavního soudu | Ústavní rozbor před předložením najde zásah do samosprávy nebo vlastnictví bez náhrady | Přeměna místo rušení; garance příjmu jako náhrada; stejná pravidla pro krajské i soukromé nemocnice; nejdřív nástroje bez zákona, jak ukazuje centralizace onkochirurgie |
 | Řetězce ovládnou primární péči | Podíl praxí pod jedním skutečným vlastníkem v ORP roste | Veřejní skuteční vlastníci; posouzení koncentrace ve spádu s vyjádřením obce; pravidla plateb mezi propojenými firmami; klinická nezávislost lékaře; strop 20 % spádových území kraje pro jednoho vlastníka; dotace na budovu jen obci nebo kraji |
@@ -223,7 +223,7 @@ Dvacet závazků, každý s termínem ve scénáři Vláda 2030 a s tím, podle 
 | Závazek | Kdy | Jak to poznáte |
 | --- | --- | --- |
 | Verze 3 ke konzultaci a vypořádání připomínek | 7. 12. 2026 schválení; připomínky do 31. 3. 2027; vypořádání do 6/2028 | Zveřejněné vypořádání každé připomínky |
-| Podpora jádra od aspoň 6 z 10 klíčových subjektů | červen 2028 (brána B1) | Zveřejněná memoranda nebo písemná stanoviska |
+| Podpora výchozích opatření od aspoň 6 z 10 klíčových subjektů | červen 2028 (brána B1) | Zveřejněná memoranda nebo písemná stanoviska |
 | Pilot ve třech ORP (30 až 50 mil. Kč ročně) | dohoda do 30. 6. 2027; provoz 2028 a 2029; hodnocení 2029 a 2030 | Podepsaná smlouva kraje, VZP a obcí; protokol hodnotitele zveřejněný před startem; zpráva po roce a závěrečná 2030 |
 | Podněty do úhrad 2028: sestry u týmových praxí, nové výkony | do 30. 6. 2027 | Podané podněty; v červnu 2028 veřejný seznam, co bylo přijato |
 | Pozměňovací návrhy: triážní údaj v eŽádance, víceleté smlouvy pro týmy, zpráva o zdraví | 2027 a 2028 podle vládních předloh | Podané návrhy ve Sněmovně a výsledek hlasování |
@@ -243,7 +243,7 @@ Dvacet závazků, každý s termínem ve scénáři Vláda 2030 a s tím, podle 
 | Zákon o síti lůžkové péče a přeměna 8 000 akutních lůžek; fond přeměny 5 až 10 mld. Kč investic a asi 1 mld. Kč ročně | předložení 2031; přijetí 2032; účinnost nejpozději 1. 1. 2033; první krajské plány 2033; přeměna 2033 až 2038 | Schválené krajské plány; počet akutních lůžek 48 036 na asi 40 000; podíl akutní lůžkové péče 29,7 % na 26 % |
 | Nezávislé hodnocení a projektová kancelář reformy (0,4 mld. Kč) | hodnotitel do 12/2027; řídicí výbor do tří měsíců od jmenování vlády; zpráva B4 v roce 2033 | Roční zpráva do 31. května; rozhodnutí každé brány i jeho důvody veřejně |
 
-Co v registru není, neslibujeme. Deset dalších oblastí Manifestu reformy (hodnocení účelnosti, léky, stomatologie, duševní zdraví, práva pacientů, výzkum, data, personál, pojišťovny, rozšířená péče) má ve studii vlastní krátké briefy s vlastním harmonogramem; jejich zpoždění jádro nezastaví a žádný z nich nespustíme bez vyčíslení a krytí.
+Co v registru není, neslibujeme. Deset dalších oblastí Manifestu reformy (hodnocení účelnosti, léky, stomatologie, duševní zdraví, práva pacientů, výzkum, data, personál, pojišťovny, rozšířená péče) má ve studii vlastní krátké briefy s vlastním harmonogramem; jejich zpoždění ostatní opatření nezastaví a žádný z nich nespustíme bez vyčíslení a krytí.
 
 ## Odpovědi na časté námitky
 

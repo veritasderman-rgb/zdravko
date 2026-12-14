@@ -121,7 +121,7 @@ export const codes = pgTable("codes", {
   code: text("code").primaryKey(),
   family: text("family").notNull(), // J | P | Pil | M | H | D | R | B
   label: text("label"),
-  layer: text("layer"), // Jádro | Podmínka | Pilíř | Doprovod | Ukazatel | Riziko | Brána
+  layer: text("layer"), // Výchozí | Podmínka | Pilíř | Manifest | Ukazatel | Riziko | Brána (do v3.2: Jádro, Pilíř (dopl.), Doprovod)
   pillar: text("pillar"),
   meta: jsonb("meta"),
 });

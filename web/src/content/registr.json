@@ -2,7 +2,7 @@
  {
   "code": "J1",
   "label": "Standard týmu sdružené péče a pětiletá smlouva",
-  "layer": "Jádro",
+  "layer": "Výchozí",
   "area": "Pilíř 1",
   "tool": "Zákon: Smlouva podle § 15 a § 17 zák. 48/1997 Sb. (pilot, náhradní cesta); standard ve Věstníku MZ; vlna 2: nová hlava zák. 372/2011 Sb. (L, 30–40 §§) a § 17, § 46 zák. 48/1997 Sb.",
   "wave": "0 → 2",
@@ -12,12 +12,12 @@
   "termAlt": "Pilot stejně; standard ve Věstníku 2028; víceleté smlouvy formou PN, účinnost 2028",
   "indicator": "H1, H2, H4, H5, D12",
   "evidence": "střední (E1, E2, E4)",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "J2",
   "label": "Sesterská složka úhrady a rozšířené kompetence sester",
-  "layer": "Jádro",
+  "layer": "Výchozí",
   "area": "Pilíř 1",
   "tool": "Vyhláška: Úhradová vyhláška (§ 17 odst. 5 zák. 48/1997 Sb.); novela vyhl. 55/2011 Sb. (S); vlna 2: § 17, § 18 zák. 48/1997 Sb.; vlna 4: zák. 96/2004 Sb., § 80 zák. 378/2007 Sb.",
   "wave": "0 → 2 → 4",
@@ -27,12 +27,12 @@
   "termAlt": "Úhr. vyhláška 2029–2030 (nejdříve 2028); vyhl. 55/2011 Sb. 2029",
   "indicator": "H2, H4, H5, D6, D7, D12",
   "evidence": "silná pro bezpečnost, slabá pro úspory (E5)",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "J3",
   "label": "Kompetence praktiků (preskripční omezení, nové výkony, USG)",
-  "layer": "Jádro",
+  "layer": "Výchozí",
   "area": "Pilíř 1",
   "tool": "Vyhláška: Správní řízení SÚKL o podmínkách úhrady (část šestá zák. 48/1997 Sb.); novela vyhl. 134/1998 Sb. (S–M) a úhr. vyhláška; kurzy podle zák. 95/2004 Sb.",
   "wave": "0",
@@ -42,12 +42,12 @@
   "termAlt": "První výkon nejdříve 1. 1. 2028",
   "indicator": "H1, H3, H5",
   "evidence": "není (organizační; doplní pilot)",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "J4",
   "label": "Návštěvní služba a doprava k lékaři (senior taxi)",
-  "layer": "Jádro",
+  "layer": "Výchozí",
   "area": "Pilíř 5",
   "tool": "Vyhláška: Příplatek za návštěvu nejprve smlouvou v pilotu, pak v úhr. vyhlášce; výkon návštěvy sestry (vyhl. 134/1998 Sb.); senior taxi: zák. 128/2000 Sb. nebo krajská dotace; vlna 2: NV 307/2012 Sb.",
   "wave": "0 → 2",
@@ -57,12 +57,12 @@
   "termAlt": "Příplatek 2029–2030 (nejdříve 2028)",
   "indicator": "— (sleduje se v registru)",
   "evidence": "není†",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "J5",
   "label": "eŽádanka s triážním údajem, měření čekání a lidí bez praktika",
-  "layer": "Jádro",
+  "layer": "Výchozí",
   "area": "Pilíř 3",
   "tool": "Zákon: PN k vládní novele zák. 325/2021 Sb.; bonus za dostupnost v úhr. vyhlášce; vlna 2: § 17, § 46 zák. 48/1997 Sb., NV 307/2012 Sb., záložně novela zák. 325/2021 Sb. (S)",
   "wave": "0 → 2",
@@ -72,12 +72,12 @@
   "termAlt": "PN přijat 2028",
   "indicator": "H1, H3, D5",
   "evidence": "není (nástroj měření)",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "J6",
   "label": "Krajský plán sítě lůžkové péče (10 let, čtyři skupiny lůžek, fond přeměny)",
-  "layer": "Jádro",
+  "layer": "Výchozí",
   "area": "Pilíř 2",
   "tool": "Zákon: Nový zákon o síti lůžkové péče (L, 40–70 §§); novela § 46–52 zák. 48/1997 Sb.; zák. 374/2011, 129/2000, 372/2011 Sb.; pověřovací akt SGEI",
   "wave": "3",
@@ -87,12 +87,12 @@
   "termAlt": "— (minimální objemy ve Věstníku viz Pil2.1)",
   "indicator": "H6, D1, D2, D4",
   "evidence": "slabá (E11, E13, E14)",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "J7",
   "label": "Kapacita následné a dlouhodobé péče jako podmínka každé přeměny",
-  "layer": "Jádro",
+  "layer": "Výchozí",
   "area": "Pilíř 2",
   "tool": "Zákon: Kontrolní bod v zákoně o síti; standard a vyšší sazba v úhr. vyhlášce; vlna 4: § 36 zák. 108/2006 Sb., § 22b zák. 48/1997 Sb.",
   "wave": "3 (+ 4)",
@@ -102,12 +102,12 @@
   "termAlt": "—",
   "indicator": "H6, D1, D3",
   "evidence": "není (pojistka obložnosti 85 %: střední, E15)",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "J8",
   "label": "Daň z tichého vína (poloviční sazba pro malé vinaře) a valorizace daní z lihu a piva",
-  "layer": "Jádro",
+  "layer": "Výchozí",
   "area": "Pilíř 4",
   "tool": "Zákon: Novela zák. 353/2003 Sb. (M): sazby, § 70, režim malých vinařů; unijní opora k ověření",
   "wave": "1",
@@ -117,12 +117,12 @@
   "termAlt": "— (beze změny)",
   "indicator": "D8, D10 (H7, H8 sledují)",
   "evidence": "střední†",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "J9",
   "label": "Pásmová daň ze slazených nápojů",
-  "layer": "Jádro",
+  "layer": "Výchozí",
   "area": "Pilíř 4",
   "tool": "Zákon: Nový zákon (M, 25–35 §§); TRIS a veřejná podpora k ověření",
   "wave": "1",
@@ -132,12 +132,12 @@
   "termAlt": "— (beze změny)",
   "indicator": "D9 (H7, H8 sledují)",
   "evidence": "silná (E19)",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "J10",
   "label": "Nový vzorec platby státu za státní pojištěnce",
-  "layer": "Jádro",
+  "layer": "Výchozí",
   "area": "všechny pilíře",
   "tool": "Zákon: Novela zák. 592/1992 Sb., § 3c a § 2 (S)",
   "wave": "1",
@@ -147,7 +147,7 @@
   "termAlt": "— (beze změny)",
   "indicator": "—",
   "evidence": "není (fiskální pravidlo)",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "P1",
@@ -162,7 +162,7 @@
   "termAlt": "—",
   "indicator": "H1, H2",
   "evidence": "není",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "P2",
@@ -177,7 +177,7 @@
   "termAlt": "Podnět do rozpočtu 2028 (rozhoduje dnešní vláda)",
   "indicator": "H1",
   "evidence": "není (předpoklad modelu)",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "P3",
@@ -192,7 +192,7 @@
   "termAlt": "—",
   "indicator": "D3",
   "evidence": "není (studie na zakázku APSS)",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "P4",
@@ -207,7 +207,7 @@
   "termAlt": "— (beze změny)",
   "indicator": "D5, D6, D7, D11",
   "evidence": "není",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "P5",
@@ -222,12 +222,12 @@
   "termAlt": "—",
   "indicator": "— (rámec všech 20 ukazatelů)",
   "evidence": "není",
-  "section": "Jádro a podmínky (J1–J10, P1–P5)"
+  "section": "Výchozí opatření a podmínky (J1–J10, P1–P5)"
  },
  {
   "code": "Pil1.1",
   "label": "Dětské týmy a PLDD (dětská sestra v týmu, děti na venkově u praktika pro dospělé v týmu, přednost pediatrie v pilotu)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 1",
   "tool": "Smlouva/úhrada: Smlouva s pojišťovnou a úhr. složky podle J1–J3; plošně zákon o primární péči",
   "wave": "0 → 2",
@@ -237,12 +237,12 @@
   "termAlt": "Pilot stejně",
   "indicator": "H1",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil1.2",
   "label": "Večery, víkendy a pohotovost (ordinace do 19 h a v sobotu dopoledne, krajská telefonická triáž, pohotovost v centrech s více než 10 lékaři)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 1",
   "tool": "Smlouva/úhrada: Prodloužená ordinační doba jako úkol týmu (J1); pohotovost v zákoně o primární péči; navazuje na zák. 290/2025 Sb., vyhl. 380/2025 Sb.",
   "wave": "2",
@@ -252,12 +252,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil1.3",
   "label": "Výkup praxí odcházejících lékařů (vzorová smlouva, nezávislé ocenění, splátky, příspěvek 250–500 tis. Kč na převzetí praxe, státní záruka)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 1",
   "tool": "Smlouva/úhrada: Zák. 89/2012 Sb. (občanský zákoník) a vzorová společenská smlouva; státní záruka: rozpočtové rozhodnutí vlády",
   "wave": "0",
@@ -267,12 +267,12 @@
   "termAlt": "Vzorová smlouva 2027 (stejně)",
   "indicator": "H1",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil1.4",
   "label": "Konzultace lékař–lékař, zpětná zpráva, přímé objednání",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 1",
   "tool": "Vyhláška: Novela vyhl. 134/1998 Sb. (S–M) a cena v úhr. vyhlášce",
   "wave": "0",
@@ -282,12 +282,12 @@
   "termAlt": "Nejdříve 1. 1. 2028",
   "indicator": "H3",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil1.5",
   "label": "Centra primární péče: dotace na budovy (150 nových, 150 rekonstrukcí, 220 úprav praxí)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 1",
   "tool": "Rozpočet: Národní dotační program; podíl obcí a krajů; EU fondy po 2027; smlouva o budoucím nájmu s týmem na 10 let; § 39 zák. 128/2000 Sb.",
   "wave": "0 → 2",
@@ -297,12 +297,12 @@
   "termAlt": "—",
   "indicator": "H2",
   "evidence": "slabá (E8)",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil2.1",
   "label": "Minimální objemy a personální standard (porodnictví, kardiologie, traumatologie, dětská lůžka) a platba za připravenost",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 2",
   "tool": "Metodika/Věstník: Věstník MZ (precedent 6/2026, 10/2026); úhr. vyhláška a smlouvy podle § 17 zák. 48/1997 Sb.",
   "wave": "0",
@@ -312,12 +312,12 @@
   "termAlt": "Od 2028 (dnešní ministerstvo)",
   "indicator": "H6",
   "evidence": "slabá (E11)",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil2.2",
   "label": "Indikační omezení místo objemových limitů",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 2",
   "tool": "Vyhláška: Úhr. vyhláška (§ 17 odst. 5 zák. 48/1997 Sb.); indikační omezení v SZV (vyhl. 134/1998 Sb.); pravidla DRG v zákoně viz M3.3",
   "wave": "0",
@@ -327,12 +327,12 @@
   "termAlt": "2029–2030",
   "indicator": "H6",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil2.3",
   "label": "Pediatrická lůžka: minimální standard dětských lůžkových oddělení",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 2",
   "tool": "Metodika/Věstník: Standard (Česká pediatrická společnost, ÚZIS) vydaný Věstníkem MZ; uplatní ho krajské plány",
   "wave": "0 → 3",
@@ -342,12 +342,12 @@
   "termAlt": "—",
   "indicator": "D1",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil2.4",
   "label": "Dojezd záchranné služby a garance dostupnosti (95 % obyvatel kraje do 30 minut k urgentnímu příjmu)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 2",
   "tool": "Zákon: Kontrolní bod v zákoně o síti; NV 307/2012 Sb. (vlna 2); novela zák. 374/2011 Sb. (vlna 3)",
   "wave": "2 → 3",
@@ -357,12 +357,12 @@
   "termAlt": "—",
   "indicator": "D4",
   "evidence": "střední (E12)",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil2.5",
   "label": "Pandemická rezerva (15 % lůžek intenzivní péče, asi 860 z 5 727)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 2",
   "tool": "Zákon: Součást krajského plánu v zákoně o síti; koncepce intenzivní péče MZ (Věstník 4/2026)",
   "wave": "3",
@@ -372,12 +372,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil2.6",
   "label": "Komunitní porodní asistence: hrazená péče porodní asistentky v těhotenství, u fyziologického porodu a v šestinedělí; podmínka každé změny v síti porodnic",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 2",
   "tool": "Vyhláška: Seznam výkonů (vyhl. 134/1998 Sb.) a úhr. vyhláška; smlouvy podle § 17 zák. 48/1997 Sb.; metodika centra porodní asistence ve Věstníku MZ; podmínka v zákoně o síti (J6)",
   "wave": "0 → 2",
@@ -387,12 +387,12 @@
   "termAlt": "Výkony od 1. 1. 2028",
   "indicator": "—",
   "evidence": "silná až střední (E21, E22)",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil3.1",
   "label": "Dálkové sledování (srdeční selhání jako první, hypertenze s měřením doma, CHOPN a diabetes jen v pilotu)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 3",
   "tool": "Vyhláška: § 11c zák. 372/2011 Sb. a vyhl. 30/2025 Sb. (platí); výkony v SZV (vyhl. 134/1998 Sb.); kompetence sestry vyhl. 55/2011 Sb.",
   "wave": "0",
@@ -402,12 +402,12 @@
   "termAlt": "Hrazený výkon 1. 1. 2028",
   "indicator": "H5",
   "evidence": "silná pro srdeční selhání (E17)",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil3.2",
   "label": "AI zapisovatel (jen pilot)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 3",
   "tool": "Metodika/Věstník: Zakázky s požadavky MDR, EHDS, NIS2 a AI Act; stanovisko SÚKL a metodika MZ ke klasifikaci; změna zákona se nepředpokládá",
   "wave": "0",
@@ -417,12 +417,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "střední (E16)",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil3.3",
   "label": "Portál pacienta a pravidla pro digitální nástroje",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 3",
   "tool": "Metodika/Věstník: Navazuje na Portál lékaře a pacienta (MZ, od 1/2026); pravidla: data v EU, zdravotnický prostředek IIa, AI Act, NIS2",
   "wave": "0",
@@ -432,12 +432,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil4.1",
   "label": "Minimální cena alkoholu",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 4",
   "tool": "Zákon: Nový zákon o minimální ceně alkoholu (M); test přiměřenosti C-333/14; TRIS k ověření",
   "wave": "4",
@@ -447,12 +447,12 @@
   "termAlt": "—",
   "indicator": "D8, D10",
   "evidence": "silná, přenos na ČR neslibujeme (E18)",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil4.2",
   "label": "Zmocnění obcí omezit noční prodej alkoholu (22–6 h)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 4",
   "tool": "Zákon: Zák. 65/2017 Sb., 128/2000 Sb. (S–M)",
   "wave": "4",
@@ -462,12 +462,12 @@
   "termAlt": "—",
   "indicator": "D8",
   "evidence": "slabá†",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil4.3",
   "label": "Zpřísnění reklamy na alkohol tam, kde ji sledují děti",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 4",
   "tool": "Zákon: Zák. 40/1995 Sb.",
   "wave": "4",
@@ -477,12 +477,12 @@
   "termAlt": "—",
   "indicator": "D8",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil4.4",
   "label": "Zdravotní varování na obalech alkoholu",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 4",
   "tool": "Zákon: Nový zákon; notifikace TRIS (standstill tři měsíce)",
   "wave": "4",
@@ -492,12 +492,12 @@
   "termAlt": "—",
   "indicator": "D8",
   "evidence": "slabá†",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil4.5",
   "label": "Daň podle gramu alkoholu ve všech nápojích (volba pro program 2029)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 4",
   "tool": "Zákon: Sjednocení sazeb v zák. 353/2003 Sb.",
   "wave": "4",
@@ -507,12 +507,12 @@
   "termAlt": "—",
   "indicator": "D8",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil4.6",
   "label": "Zubní prevence do 18 let (fluoridový lak, pečetění fisur, instruktáž)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 4",
   "tool": "Vyhláška: Podnět do SZV (vyhl. 134/1998 Sb.); zákon (zák. 48/1997 Sb., příloha 1) ve vlně 2",
   "wave": "0 → 2",
@@ -522,12 +522,12 @@
   "termAlt": "SZV nejdříve 1. 1. 2028 (cíl podnětu)",
   "indicator": "D11",
   "evidence": "silná† (Marinho 2013, Ahovuo-Saloranta 2017)",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil4.7",
   "label": "Očkování seniorů proti chřipce (pozvání sestrou, očkování v lékárnách)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 4",
   "tool": "Vyhláška: Hrazený výkon v SZV a úhr. vyhlášce",
   "wave": "0",
@@ -537,12 +537,12 @@
   "termAlt": "2029–2030",
   "indicator": "D7",
   "evidence": "slabá† (Spinks 2020)",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil4.8",
   "label": "Navigace po pozitivním screeningu (sestra týmu; pilot ve dvou krajích)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 4",
   "tool": "Vyhláška: Hrazený výkon po pilotu; plátce (pojišťovna, nebo NFP) ověřit",
   "wave": "0",
@@ -552,12 +552,12 @@
   "termAlt": "—",
   "indicator": "D5, D6",
   "evidence": "střední†",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil4.9",
   "label": "Krátká intervence u praktika",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 4",
   "tool": "Vyhláška: SZV; vyhl. 70/2012 Sb. ve znění 403/2025 Sb.",
   "wave": "0",
@@ -567,12 +567,12 @@
   "termAlt": "Nejdříve 1. 1. 2028 (cíl podnětu)",
   "indicator": "D8",
   "evidence": "střední†",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil4.10",
   "label": "Strava a pohyb (školní stravování, reklama dětem, nutriční terapeut s programem pro prediabetes, Škola podporující zdraví po pilotu)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 4",
   "tool": "Vyhláška: Aktualizace vyhl. 107/2005 Sb.; omezení reklamy podle nutričního profilu WHO; pilot v jednom kraji",
   "wave": "0",
@@ -582,12 +582,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "střední†",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil4.11",
   "label": "Daň z tabáku a nikotinu: valorizace a zvyšování o 5 % ročně nad inflaci od roku 2028, dokud daň nedosáhne 75 % ceny; nikotinové výrobky zdaněné podle obsahu nikotinu",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 4",
   "tool": "Zákon: Novela zák. 353/2003 Sb. spolu s J8 (vlna 1)",
   "wave": "1",
@@ -597,12 +597,12 @@
   "termAlt": "Prodloužení dnešního plánu od 2028",
   "indicator": "—",
   "evidence": "střední (WHO best buy)",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil4.12",
   "label": "Zvýhodnění těch, kdo aktivně pečují o své zdraví (Hospodářská strategie PEER): bonus z Fondu prevence za doložitelné zapojení a zlepšení v čase, samotné razítko z prohlídky nestačí (vzor § 65a SGB V; sleva z pojistného podle HSPA Monitoru neobstojí); hrazené odvykání kouření; pilot pro ročníky do 40 let",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 4",
   "tool": "Zákon: Zákon o Fondu prevence (P4) a novela zák. 551/1991 Sb., § 7 (bonus vedle pojistného); vázání přírůstku daně z tabáku v zákoně o Fondu prevence (P4, vlna 1)",
   "wave": "1 → 2",
@@ -612,12 +612,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "střední",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil5.1",
   "label": "Delší a samostatná indikace domácí péče (sestra se specializací)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 5",
   "tool": "Zákon: Zák. 48/1997 Sb. (§ 18, § 22; vlna 2); vyhl. 55/2011 Sb. (vlna 0)",
   "wave": "0 → 2",
@@ -627,12 +627,12 @@
   "termAlt": "Vyhláška 2028 (rozhodne dnešní MZ)",
   "indicator": "H5",
   "evidence": "silná pro bezpečnost, slabá pro úspory (E5)",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil5.2",
   "label": "Mobilní paliativní tým v okrese (jeden na 70–150 tis. obyvatel)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 5",
   "tool": "Smlouva/úhrada: Úhrada pojišťoven a smlouva; podnět do dohodovacího řízení 2028",
   "wave": "0",
@@ -642,12 +642,12 @@
   "termAlt": "Podnět do 31. 1. 2027, platí od 2028",
   "indicator": "H5",
   "evidence": "silná pro místo úmrtí (E20)",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil5.3",
   "label": "Společný plán péče, koordinátor a hrazený výkon plánování péče",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 5",
   "tool": "Vyhláška: Výkon „plánování péče“ (vyhl. 134/1998 Sb.)",
   "wave": "0",
@@ -657,12 +657,12 @@
   "termAlt": "Podnět do 31. 1. 2027, platí od 2028",
   "indicator": "H5",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil5.4",
   "label": "Podpora pečujících rodin (odlehčovací služby, edukace, kontakt na sestru, dlouhodobé ošetřovné)",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 5",
   "tool": "Jiné: Nástroj neurčen (MPSV, kraje, pojišťovny); ověřit",
   "wave": "—",
@@ -672,12 +672,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil5.5",
   "label": "Konziliární paliativní tým v nemocnicích s 200 a více akutními lůžky",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 5",
   "tool": "Smlouva/úhrada: Úhrada jako konzilium (úhr. vyhláška)",
   "wave": "0",
@@ -687,12 +687,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil5.6",
   "label": "Nabídka plánu péče při hospitalizaci křehkého seniora a plán ve sdíleném záznamu",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 5",
   "tool": "Jiné: Sdílený záznam; úhrada v pobytových službách navazuje na P3",
   "wave": "—",
@@ -702,12 +702,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "Pil5.7",
   "label": "Dříve vyslovené přání: jednodušší ověření, centrální registr, povinnost respektovat",
-  "layer": "Pilíř (dopl.)",
+  "layer": "Pilíř",
   "area": "Pilíř 5",
   "tool": "Zákon: Poslanecký návrh; § 36 zák. 372/2011 Sb. (S)",
   "wave": "0",
@@ -717,12 +717,12 @@
   "termAlt": "Stejně",
   "indicator": "—",
   "evidence": "není",
-  "section": "Pilíře: doplňková opatření (Pil1.1–Pil5.7)"
+  "section": "Další opatření pilířů (Pil1.1–Pil5.7)"
  },
  {
   "code": "M1.1",
   "label": "Metodika ÚZIS pro hodnocení organizačních modelů, poprvé použitá v pilotu",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 1",
   "tool": "Metodika/Věstník: Metodika ÚZIS bez zákona",
   "wave": "0",
@@ -732,12 +732,12 @@
   "termAlt": "Stejně",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M1.2",
   "label": "Nezávislá instituce pro hodnocení technologií (léky, výkony, digitální nástroje, organizační modely)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 1",
   "tool": "Zákon: Rozšíření mandátu SÚKL a ÚZIS (M); nový zákon (L) jen při kapacitě; navazuje na zák. 289/2025 Sb.",
   "wave": "4",
@@ -747,12 +747,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M1.3",
   "label": "Standard hrazené péče jako výstup hodnocení; soutěž pojišťoven nad standardem",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 1",
   "tool": "Zákon: Součást zákona nebo mandátu instituce (M1.2)",
   "wave": "4",
@@ -762,12 +762,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M1.4",
   "label": "Napojení na evropské společné klinické hodnocení",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 1",
   "tool": "Jiné: Nařízení (EU) 2021/2282; zák. 289/2025 Sb.",
   "wave": "—",
@@ -777,12 +777,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M2.1",
   "label": "Zákonné vymezení druhů rozšířené péče, doplatku a ochranného limitu",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 2",
   "tool": "Zákon: Novela zák. 48/1997, 551/1991, 280/1992 Sb. a vyhl. 418/2003 Sb. (M); nález Pl. ÚS 36/11",
   "wave": "2",
@@ -792,12 +792,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M2.2",
   "label": "Plně hrazená základní varianta nabízená jako první; volba varianty neovlivní termín",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 2",
   "tool": "Zákon: Součást M2.1",
   "wave": "2",
@@ -807,12 +807,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M2.3",
   "label": "Přeměna fondů prevence pojišťoven na fondy rozšířené péče",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 2",
   "tool": "Zákon: Součást M2.1; fondy upravil zák. 289/2025 Sb.",
   "wave": "2",
@@ -822,12 +822,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M2.4",
   "label": "Transparentní ceník a nezávislé posouzení hranice nadstandardu",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 2",
   "tool": "Zákon: Součást M2.1; posouzení viz oblast 1",
   "wave": "2",
@@ -837,12 +837,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M3.1",
   "label": "Evidence plnění nároku včetně čekacích dob (navazuje na J5)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 3",
   "tool": "Smlouva/úhrada: Smlouva s VZP v pilotu; úhr. vyhláška; novela zák. 325/2021 Sb.",
   "wave": "0",
@@ -852,14 +852,14 @@
   "termAlt": "Pilot stejně",
   "indicator": "H3",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M3.2",
   "label": "Jeden návrh správy pojišťoven (hlas pojištěnců, veřejná jednání, jmenovité hlasování, losovaný panel, přímá volba v zaměstnaneckých pojišťovnách)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 3",
-  "tool": "Zákon: PN k reformě v. z. p. 2030; zák. 551/1991 a 280/1992 Sb. (tisk 479 mimo jádro)",
+  "tool": "Zákon: PN k reformě v. z. p. 2030; zák. 551/1991 a 280/1992 Sb. (tisk 479 mimo výchozí opatření)",
   "wave": "0 → 4",
   "cost": "nevyčísleno (náklady voleb neznámé)",
   "who": "Poslanecký klub; RT",
@@ -867,12 +867,12 @@
   "termAlt": "PN stejně",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M3.3",
   "label": "Pravidla DRG v zákoně (základní sazba, valorizace, přechod, platba za připravenost)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 3",
   "tool": "Zákon: § 41a zák. 48/1997 Sb. (M; číslo § ověřit)",
   "wave": "4",
@@ -882,12 +882,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M3.4",
   "label": "Pružnost v krizi: zmocnění vlády k odchylce a rizikový koridor ±5 %",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 3",
   "tool": "Zákon: Součást M3.3",
   "wave": "4",
@@ -897,12 +897,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M4.1",
   "label": "Otevřená anonymizovaná data na úrovni poskytovatele",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 4",
   "tool": "Metodika/Věstník: Metodika a zveřejňování ÚZIS bez zákona",
   "wave": "0",
@@ -912,12 +912,12 @@
   "termAlt": "Stejně",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M4.2",
   "label": "Informace pro pacienta před zákrokem a volné kapacity v reálném čase",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 4",
   "tool": "Metodika/Věstník: Metodika ÚZIS; navazuje na Pil3.3",
   "wave": "0",
@@ -927,12 +927,12 @@
   "termAlt": "Stejně",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M4.3",
   "label": "HSPA jako oficiální rámec v zákoně (odkaz na P5)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 4",
   "tool": "Odkaz: Viz P5",
   "wave": "4",
@@ -942,12 +942,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M4.4",
   "label": "Reformu nezávisle hodnotí ÚZIS s univerzitou",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 4",
   "tool": "Jiné: Nezávislý hodnotitel (smlouva s MZ)",
   "wave": "—",
@@ -957,12 +957,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M4.5",
   "label": "Střet zájmů v komisích a poradních orgánech ministerstva: veřejná prohlášení o zájmech, vyloučení z hlasování, jmenovitá hlasování a veřejné zápisy",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 4",
   "tool": "Jiné: Příkaz ministra a statuty komisí bez zákona (F0); zákon: nové ustanovení o poradních orgánech v zák. 372/2011 Sb. (vlna 4)",
   "wave": "0 → 4",
@@ -972,12 +972,12 @@
   "termAlt": "Příkaz ministra kdykoli",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M5.1",
   "label": "Seznam základních léků se zajištěnou dostupností a postup při výpadcích",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 5",
   "tool": "Metodika/Věstník: Zavést lze bez zákona; další kroky vyžadují novely zákonů o léčivech (ověřit)",
   "wave": "4",
@@ -987,12 +987,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M5.2",
   "label": "Online srovnávač doplatků",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 5",
   "tool": "Metodika/Věstník: Bez zákona",
   "wave": "0",
@@ -1002,12 +1002,12 @@
   "termAlt": "—",
   "indicator": "H8",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M5.3",
   "label": "Lékárníci: rozvoz léků kurýrem s kontrolou a širší pravomoci v prevenci a očkování",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 5",
   "tool": "Zákon: Novely zákonů o léčivech a o v. z. p. (ověřit ustanovení)",
   "wave": "4",
@@ -1017,12 +1017,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M5.4",
   "label": "Léky na vzácná onemocnění: společný rizikový fond pojišťoven (FRP), podmíněná úhrada, individuální rozhodnutí se lhůtou",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 5",
   "tool": "Zákon: FRP zákonem; smlouvy pojišťoven",
   "wave": "4",
@@ -1032,12 +1032,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M6.1",
   "label": "Program AZV pro akademické klinické studie (audit, monitoring, mikrogranty; ECRIN)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 6",
   "tool": "Rozpočet: Akční plán Národní strategie klinických hodnocení 2035; dotační program",
   "wave": "0",
@@ -1047,12 +1047,12 @@
   "termAlt": "Výzva 2028",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M6.2",
   "label": "Samostatná linka pro výzkum zdravotních služeb a primární péče",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 6",
   "tool": "Rozpočet: Dotační program AZV",
   "wave": "0",
@@ -1062,12 +1062,12 @@
   "termAlt": "Výzva 2028",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M6.3",
   "label": "Každoroční zveřejnění počtu studií v jednotlivých krajích a vyhodnocování dopadů",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 6",
   "tool": "Metodika/Věstník: Neuvedeno (ověřit)",
   "wave": "0",
@@ -1077,12 +1077,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M6.4",
   "label": "Pilotní týmy vyhodnotit jako studii s kontrolní skupinou",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 6",
   "tool": "Metodika/Věstník: Registrace studie před jejím začátkem; protokol hodnotitele (J1)",
   "wave": "0",
@@ -1092,12 +1092,12 @@
   "termAlt": "Stejně",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M7.1",
   "label": "Úhrada ošetření kořenových kanálků i u stoliček (náklad vyčíslit před návrhem)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 7",
   "tool": "Vyhláška: Úhr. vyhláška; SZV",
   "wave": "0",
@@ -1107,12 +1107,12 @@
   "termAlt": "Nejdříve 1. 1. 2028",
   "indicator": "H8",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M7.2",
   "label": "Sazby, které udrží smluvní zubaře i mimo velká města; plně hrazené základní výkony; pružnější regulace",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 7",
   "tool": "Vyhláška: Úhr. vyhláška; SZV",
   "wave": "0",
@@ -1122,12 +1122,12 @@
   "termAlt": "Nejdříve 1. 1. 2028",
   "indicator": "H8",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M7.3",
   "label": "Hrazená dentální prevence do 18 let (odkaz na Pil4.6)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 7",
   "tool": "Odkaz: Viz Pil4.6",
   "wave": "0 → 2",
@@ -1137,12 +1137,12 @@
   "termAlt": "Viz Pil4.6",
   "indicator": "D11",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M7.4",
   "label": "Samostatnější dentální hygienistky a ordinace dentální hygieny (pilot)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 7",
   "tool": "Jiné: Pilot; nástroj neuveden (ověřit)",
   "wave": "—",
@@ -1152,12 +1152,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M7.5",
   "label": "Celostátní šetření orálního zdraví dětí v 5, 12 a 15 letech (WHO), poté každých pět let",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 7",
   "tool": "Rozpočet: Zadání MZ a financování",
   "wave": "0",
@@ -1167,12 +1167,12 @@
   "termAlt": "2028",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M8.1",
   "label": "Rezidenční místa (odkaz na P2)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 8",
   "tool": "Odkaz: Viz P2",
   "wave": "0",
@@ -1182,12 +1182,12 @@
   "termAlt": "Viz P2",
   "indicator": "H1",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M8.2",
   "label": "Lékaři: přehledné akreditace, délka přípravy, placené stáže, přesčasy, centra jako místa výcviku",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 8",
   "tool": "Rozpočet: Dotační titul MZ; akreditace",
   "wave": "0",
@@ -1197,12 +1197,12 @@
   "termAlt": "Podnět 2028",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M8.3",
   "label": "Sestry: akreditované kurzy kompetencí, přesun administrativy na recepci a zapisovatele (odkaz na J2)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 8",
   "tool": "Odkaz: Viz J2",
   "wave": "0",
@@ -1212,12 +1212,12 @@
   "termAlt": "Viz J2",
   "indicator": "H2",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M8.4",
   "label": "Pracovní podmínky sester (bez nočních služeb, předvídatelný rozpis služeb, plat srovnatelný s nemocnicemi, programy pro návrat do profese)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 8",
   "tool": "Vyhláška: Úhr. vyhláška (příplatky za večer a sobotu); plat v sesterské složce J2",
   "wave": "0",
@@ -1227,12 +1227,12 @@
   "termAlt": "—",
   "indicator": "H2",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M8.5",
   "label": "Nábor ze zahraničí a zrychlení aprobací (odkaz na P1)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 8",
   "tool": "Odkaz: Viz P1",
   "wave": "0",
@@ -1242,12 +1242,12 @@
   "termAlt": "—",
   "indicator": "H1, H2",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M9.1",
   "label": "Zdravotnický ombudsman bez poplatků (např. nová působnost veřejného ochránce práv)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 9",
   "tool": "Zákon: Novela části osmé zák. 372/2011 Sb. a zák. 349/1999 Sb. (M)",
   "wave": "2",
@@ -1257,12 +1257,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M9.2",
   "label": "Vymahatelnost doporučení ombudsmana (odpověď do 30 dnů, zveřejnění, podnět k řízení o oprávnění)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 9",
   "tool": "Zákon: Součást M9.1",
   "wave": "2",
@@ -1272,12 +1272,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M9.3",
   "label": "Každoroční zveřejňování počtu a délky šetření stížností; průzkumy zkušeností pacientů; reforma akreditací",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 9",
   "tool": "Metodika/Věstník: Neuvedeno (ověřit)",
   "wave": "0",
@@ -1287,12 +1287,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M9.4",
   "label": "Porodní péče v souladu s právem a doporučeními WHO; přítomnost blízkých jako výchozí pravidlo",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 9",
   "tool": "Jiné: Nástroj neuveden (ověřit)",
   "wave": "—",
@@ -1302,12 +1302,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M9.5",
   "label": "Dříve vyslovené přání (odkaz na Pil5.7)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 9",
   "tool": "Odkaz: Viz Pil5.7",
   "wave": "0",
@@ -1317,12 +1317,12 @@
   "termAlt": "Viz Pil5.7",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M10.1",
   "label": "Psycholog v každém týmu primární péče (odkaz na J1)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 10",
   "tool": "Odkaz: Viz J1",
   "wave": "0 → 2",
@@ -1332,12 +1332,12 @@
   "termAlt": "Viz J1",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M10.2",
   "label": "Krátké hrazené intervence a hrazená psychoterapie podle potřeby",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 10",
   "tool": "Smlouva/úhrada: Smlouvy a úhr. vyhláška",
   "wave": "0",
@@ -1347,12 +1347,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M10.3",
   "label": "Psychoterapie jako zdravotní služba (kvalifikace, služba, úhrada)",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 10",
   "tool": "Zákon: Novela zák. 96/2004 a 48/1997 Sb. (M)",
   "wave": "4",
@@ -1362,12 +1362,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M10.4",
   "label": "Stabilní financování sociální části center duševního zdraví ze sítě sociálních služeb kraje",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 10",
   "tool": "Zákon: Novela § 36 zák. 108/2006 Sb. (M)",
   "wave": "4",
@@ -1377,12 +1377,12 @@
   "termAlt": "—",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  },
  {
   "code": "M10.5",
   "label": "Každoroční mapa center duševního zdraví; rezidenční místa v psychiatrii",
-  "layer": "Doprovod",
+  "layer": "Manifest",
   "area": "Oblast 10",
   "tool": "Metodika/Věstník: Podnět ministerstvu",
   "wave": "0",
@@ -1392,6 +1392,6 @@
   "termAlt": "Stejně",
   "indicator": "—",
   "evidence": "není",
-  "section": "Doprovod: 10 oblastí Manifestu (M1.1–M10.5)"
+  "section": "10 oblastí Manifestu (M1.1–M10.5)"
  }
 ]
