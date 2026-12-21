@@ -177,7 +177,11 @@ export async function confirmPublicComment(_prev: ActionState, fd: FormData): Pr
   if (!row) return { error: "Odkaz neplatí. Připomínka už je potvrzená, nebo odkaz vypršel (platí 7 dní)." };
   const site = siteUrl();
   const notify = process.env.COMMENT_NOTIFY_TO;
-  if (notify) await sendMail({ to: notify, subject: `${row.body.startsWith("Návrh nového opatření:") ? "Nový návrh opatření" : "Nová veřejná připomínka"} č. ${row.id}`, text: `${row.name}${row.organization ? ` (${row.organization})` : ""}\n\n${row.quote ? `K místu: „${row.quote}“\n\n` : ""}${row.body}\n\n${site}/pripominky?channel=verejnost` });
+  if (notify) {
+    const sent = await sendMail({ to: notify, subject: `${row.body.startsWith("Návrh nového opatření:") ? "Nový návrh opatření" : "Nová veřejná připomínka"} č. ${row.id}`, text: `${row.name}${row.organization ? ` (${row.organization})` : ""}\n\n${row.quote ? `K místu: „${row.quote}“\n\n` : ""}${row.body}\n\n${site}/pripominky?channel=verejnost` });
+    // Jen číslo připomínky: jméno, e-mail ani text do logu nepatří.
+    if (!sent) console.error(`připomínky: notifikace týmu o připomínce č. ${row.id} se neodeslala`);
+  }
   revalidatePath("/pripominky");
   revalidatePath("/rt");
   return { ok: true };

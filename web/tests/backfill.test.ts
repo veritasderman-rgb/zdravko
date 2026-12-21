@@ -9,7 +9,7 @@ import { and, eq, isNull } from "drizzle-orm";
 import type { PGlite } from "@electric-sql/pglite";
 import * as schema from "@/db/schema";
 import type { AnyDb } from "@/db/pool";
-import { backfillAnchors, countBlocksWithoutAnchor, importDocumentVersion } from "@/lib/importer";
+import { backfillAnchors, countBlocksWithoutAnchor, describeChanges, importDocumentVersion } from "@/lib/importer";
 import { createComment } from "@/lib/comments-core";
 import { idSeq, testDb } from "./helpers/db";
 
@@ -70,5 +70,11 @@ describe("dosazení kotev do starých dat", () => {
     expect(r.filledVersions).toBe(0);
     expect(await db.select().from(schema.blockLineage)).toHaveLength(before.length);
     expect(await db.select().from(schema.comments).where(and(isNull(schema.comments.anchorId), eq(schema.comments.documentId, documentId)))).toHaveLength(0);
+  });
+});
+
+describe("souhrn změn importu", () => {
+  it("vypíše všechny druhy změn, chybějící jako nulu", () => {
+    expect(describeChanges({ exact: 10, similar: 2, removed: 1 })).toBe("beze změny 10, přesunuté 0, upravené 2, nové 0, odstraněné 1");
   });
 });

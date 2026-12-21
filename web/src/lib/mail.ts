@@ -27,7 +27,7 @@ export async function sendMail(msg: { to: string; subject: string; text: string;
       }),
     });
     if (!res.ok) {
-      console.error("mail: Resend odpověděl", res.status, (await res.text()).slice(0, 300));
+      console.error("mail: Resend odpověděl", res.status, redactEmails(await res.text()).slice(0, 300));
       return false;
     }
     return true;
@@ -35,6 +35,11 @@ export async function sendMail(msg: { to: string; subject: string; text: string;
     console.error("mail: odeslání selhalo", e);
     return false;
   }
+}
+
+/** Chybová odpověď Resend může citovat adresu příjemce; do logu ji nepíšeme. */
+function redactEmails(s: string): string {
+  return s.replace(/[^\s"'<>():,;\\]+@[^\s"'<>():,;\\]+/g, "[e-mail]");
 }
 
 function esc(s: string): string {

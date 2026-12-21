@@ -395,7 +395,7 @@
   "web": [
    {
     "file": "src/components/charts/calculators.tsx",
-    "line": 20
+    "line": 28
    },
    {
     "file": "src/components/study-figures/charts/model.tsx",
@@ -437,7 +437,7 @@
   "web": [
    {
     "file": "src/components/charts/calculators.tsx",
-    "line": 20
+    "line": 28
    },
    {
     "file": "src/components/study-figures/charts/model.tsx",
@@ -483,11 +483,7 @@
   "web": [
    {
     "file": "src/components/charts/calculators.tsx",
-    "line": 13
-   },
-   {
-    "file": "src/components/charts/calculators.tsx",
-    "line": 23
+    "line": 31
    },
    {
     "file": "src/components/study-figures/charts/model.tsx",
@@ -587,6 +583,10 @@
  },
  "insuranceGap2038": {
   "web": [
+   {
+    "file": "src/components/charts/calculators.tsx",
+    "line": 26
+   },
    {
     "file": "src/content/podklady.ts",
     "line": 39
@@ -733,7 +733,7 @@
    },
    {
     "file": "src/components/charts/calculators.tsx",
-    "line": 75
+    "line": 86
    },
    {
     "file": "src/components/study-figures/charts/model.tsx",
@@ -971,7 +971,7 @@
   "web": [
    {
     "file": "src/components/charts/calculators.tsx",
-    "line": 75
+    "line": 86
    },
    {
     "file": "src/content/figures/charts.ts",
@@ -1049,11 +1049,11 @@
   "web": [
    {
     "file": "src/components/charts/calculators.tsx",
-    "line": 63
+    "line": 74
    },
    {
     "file": "src/components/charts/calculators.tsx",
-    "line": 78
+    "line": 89
    },
    {
     "file": "src/components/study-figures/charts/model.tsx",
@@ -1275,11 +1275,7 @@
    },
    {
     "file": "src/components/charts/calculators.tsx",
-    "line": 41
-   },
-   {
-    "file": "src/components/charts/calculators.tsx",
-    "line": 44
+    "line": 40
    },
    {
     "file": "src/components/web/home-wine-calculator.tsx",

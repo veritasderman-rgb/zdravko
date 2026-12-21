@@ -14,7 +14,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { withPoolDb } from "../src/db/pool";
 import { familyOf } from "../src/lib/codes";
-import { importDocumentVersion, parseDocument, upsertCodes, type CodeRow } from "../src/lib/importer";
+import { describeChanges, importDocumentVersion, parseDocument, upsertCodes, type CodeRow } from "../src/lib/importer";
 
 const ROOT = path.resolve(__dirname, "../..");
 
@@ -42,6 +42,7 @@ async function main() {
       const r = await importDocumentVersion(db, { slug: d.slug, title: d.title, kind: d.kind, sourcePath: d.file, sort: i, label: d.label, src, force, actor: "scripts/import.ts" });
       if (r.status === "unchanged") console.log(`= ${d.slug}: beze změny (${r.blocks} bloků)`);
       else console.log(`+ ${d.slug}: ${r.blocks} bloků, ${r.verifications} ověření, verze #${r.versionId}; kotvy ${JSON.stringify(r.methods)}`);
+      if (force && r.status === "imported") console.log(`  souhrn změn bloků proti předchozí verzi: ${describeChanges(r.methods)}`);
     }
     const n = await upsertCodes(db, codeRows, GATES, familyOf);
     console.log(`~ registr kódů: ${n} kódů`);

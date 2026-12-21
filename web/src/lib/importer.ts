@@ -355,6 +355,12 @@ export async function importDocumentVersion(db: AnyDb, input: ImportInput): Prom
   });
 }
 
+/** Čitelný souhrn, co se s bloky stalo proti předchozí verzi (metody z `assignAnchors` a `removed`). */
+export function describeChanges(methods: Record<string, number>): string {
+  const labels: [string, string][] = [["exact", "beze změny"], ["moved", "přesunuté"], ["similar", "upravené"], ["new", "nové"], ["removed", "odstraněné"]];
+  return labels.map(([key, label]) => `${label} ${methods[key] ?? 0}`).join(", ");
+}
+
 /** Kódy z registru opatření: první výskyt v registru vyhrává, ostatní doplní label. */
 export async function upsertCodes(db: AnyDb, codeRows: CodeRow[], gates: Record<string, string>, familyOf: (code: string) => string) {
   const seen = new Map<string, CodeRow>();
