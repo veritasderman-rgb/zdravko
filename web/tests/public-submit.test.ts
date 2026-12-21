@@ -156,6 +156,21 @@ describe("žádost o odkaz pro přihlášení", () => {
     log.mockRestore();
   });
 
+  it("chybu databáze zaloguje bez adresy", async () => {
+    const log = vi.spyOn(console, "error").mockImplementation(() => {});
+    await ask("clen@example.cz");
+    await client.exec("alter table users rename to users_pryc");
+    try {
+      await h.after[0]();
+    } finally {
+      await client.exec("alter table users_pryc rename to users");
+    }
+    expect(log).toHaveBeenCalledTimes(1);
+    expect(log.mock.calls[0].map(String).join(" ")).toMatch(/users/);
+    expect(log.mock.calls[0].map(String).join(" ")).not.toContain("clen@example.cz");
+    log.mockRestore();
+  });
+
   it("přes limit vrátí chybu a nic nenaplánuje", async () => {
     for (let i = 0; i < 5; i++) await ask("nikdo@example.cz");
     expect((await ask("nikdo@example.cz")).error).toMatch(/několikrát/);
