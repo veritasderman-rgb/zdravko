@@ -1,8 +1,11 @@
 "use client";
 
 import { useActionState, useEffect, useRef, useState } from "react";
-import { addPublicComment, type ActionState } from "@/app/actions";
+import type { ActionState } from "@/app/actions";
 import { trackEvent } from "@/lib/analytics";
+import { postForm } from "@/lib/post-form";
+
+const submit = postForm("/odeslat/pripominka");
 
 /** Typy připomínek nabízené veřejnosti (podmnožina interních). */
 const PUBLIC_KINDS: [string, string][] = [
@@ -22,7 +25,7 @@ const LABEL = "mb-1 block text-[15px] font-semibold text-ink";
  * Jméno ani e-mail se nikdy nezveřejňují; připomínka jde do fronty týmu s nízkou prioritou.
  */
 export function PublicCommentForm({ documentId, versionId, blockKey, quote = "", onDone }: { documentId: number; versionId: number; blockKey: string; quote?: string; onDone?: () => void }) {
-  const [state, action, pending] = useActionState<ActionState, FormData>(addPublicComment, {});
+  const [state, action, pending] = useActionState<ActionState, FormData>(submit, {});
   const formRef = useRef<HTMLFormElement>(null);
   // Čas otevření formuláře: odeslání do 2,5 s považuje server za robota.
   const [ts] = useState(() => Date.now());

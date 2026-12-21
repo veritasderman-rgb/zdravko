@@ -3,7 +3,7 @@ import "server-only";
 /**
  * Odesílání e-mailů přes Resend (HTTP API, bez knihovny).
  * Bez RESEND_API_KEY se nic neposílá a funkce vrátí false; volající s tím počítá
- * (připomínka se uloží i bez potvrzení).
+ * (veřejná připomínka se bez odeslaného e-mailu smaže).
  */
 const FROM = process.env.MAIL_FROM ?? "Zdraví blíž lidem <pripominky@josefpavlovic.cz>";
 

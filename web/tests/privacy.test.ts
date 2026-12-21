@@ -2,7 +2,7 @@
  * Ochrana veřejných připomínek a osobních údajů: limity, potvrzení e-mailem,
  * odkaz na vlastní údaje, export, výmaz na žádost a mazání podle lhůt.
  */
-import { beforeAll, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { eq } from "drizzle-orm";
 import type { PGlite } from "@electric-sql/pglite";
 import * as schema from "@/db/schema";
@@ -76,6 +76,8 @@ beforeEach(async () => {
 });
 
 describe("limity a antispam", () => {
+  afterEach(() => vi.unstubAllEnvs());
+
   it("pustí nejvýš max pokusů v okně a každý klíč počítá zvlášť", async () => {
     const limits = [{ windowS: 600, max: 3 }];
     const a = keyHash(SECRET, "203.0.113.5");
@@ -107,11 +109,19 @@ describe("limity a antispam", () => {
     expect(k).not.toBe(keyHash("jine-tajemstvi-0123456789", "203.0.113.5"));
   });
 
-  it("vezme první adresu z x-forwarded-for", () => {
-    const h = (m: Record<string, string>) => ({ get: (n: string) => m[n] ?? null });
-    expect(clientIp(h({ "x-forwarded-for": "203.0.113.5, 10.0.0.1" }))).toBe("203.0.113.5");
-    expect(clientIp(h({ "x-real-ip": "198.51.100.7" }))).toBe("198.51.100.7");
-    expect(clientIp(h({}))).toBe("neznama");
+  it("na Vercelu bere adresu jen z hlavičky platformy", () => {
+    vi.stubEnv("VERCEL", "1");
+    const h = new Headers({ "x-vercel-forwarded-for": "203.0.113.5", "x-forwarded-for": "1.1.1.1, 2.2.2.2" });
+    expect(clientIp(h)).toBe("203.0.113.5");
+    expect(clientIp(new Headers({ "x-real-ip": "198.51.100.7", "x-forwarded-for": "1.1.1.1" }))).toBe("198.51.100.7");
+    expect(clientIp(new Headers({ "x-forwarded-for": "1.1.1.1" }))).toBe("neznama");
+  });
+
+  it("mimo Vercel hlavičce Vercelu nevěří a bere poslední adresu z x-forwarded-for", () => {
+    vi.stubEnv("VERCEL", "");
+    expect(clientIp(new Headers({ "x-vercel-forwarded-for": "9.9.9.9", "x-forwarded-for": "1.1.1.1, 203.0.113.5" }))).toBe("203.0.113.5");
+    expect(clientIp(new Headers({ "x-real-ip": "198.51.100.7" }))).toBe("198.51.100.7");
+    expect(clientIp(new Headers({ "x-vercel-forwarded-for": "9.9.9.9" }))).toBe("neznama");
   });
 
   it("odmítne text s víc než třemi odkazy", () => {
