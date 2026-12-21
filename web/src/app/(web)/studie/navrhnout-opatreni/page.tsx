@@ -5,6 +5,7 @@ import { REGISTRY } from "@/content/registr";
 import { STEPS } from "@/content/navrh-opatreni";
 import { loadStudy } from "@/lib/study-data";
 import { breadcrumbs, pageMeta } from "@/lib/seo";
+import { logError } from "@/lib/log";
 import { ProposalWizard } from "./proposal-wizard";
 
 // Stránka se drží v mezipaměti; z databáze potřebuje jen číslo aktuální verze studie.
@@ -26,7 +27,7 @@ export default async function NavrhnoutOpatreniPage() {
   try {
     study = await loadStudy();
   } catch (e) {
-    console.error("Návrh opatření: databáze není dostupná", e);
+    logError("Návrh opatření: databáze není dostupná", e);
   }
 
   return (

@@ -3,6 +3,7 @@
 import { headers } from "next/headers";
 import { withPoolDb } from "@/db/pool";
 import { LIST_NAME, ORG_LIST_NAME, brevo, roundTableList } from "@/lib/brevo";
+import { logError } from "@/lib/log";
 import { sendMail, signupConfirmMail } from "@/lib/mail";
 import { clientIp, hitLimit, keyHash, openSealed, sealToken } from "@/lib/privacy-core";
 import { privacySecret, siteUrl } from "@/lib/privacy";
@@ -136,7 +137,7 @@ export async function confirmSignup(_prev: SignupState, fd: FormData): Promise<S
       Object.fromEntries(Object.entries(attributes).filter(([, v]) => v)),
     );
   } catch (e) {
-    console.error(e);
+    logError("zapojit: přihlášku se nepodařilo uložit do Brevo", e);
     return { error: "Přihlášku se nepodařilo uložit. Zkuste to prosím za chvíli znovu." };
   }
   const notify = process.env.COMMENT_NOTIFY_TO;

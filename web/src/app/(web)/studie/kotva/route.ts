@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { chapterOfBlock } from "@/lib/study";
 import { loadStudy } from "@/lib/study-data";
+import { logError } from "@/lib/log";
 
 /**
  * Přesměruje odkaz na odstavec studie do jeho kapitoly: /studie/kotva?k=<trvalá kotva nebo klíč
@@ -21,7 +22,7 @@ export async function GET(req: NextRequest) {
     if (!(block?.kind === "heading" && block.sectionKey === chapter.sectionKey)) target.hash = encodeURIComponent(k);
     return NextResponse.redirect(target, 307);
   } catch (e) {
-    console.error("Kotva studie: databáze není dostupná", e);
+    logError("Kotva studie: databáze není dostupná", e);
     return NextResponse.redirect(home, 307);
   }
 }

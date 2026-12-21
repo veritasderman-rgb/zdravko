@@ -6,6 +6,7 @@ import { PLACEHOLDER_RE, captionOf, findFigure } from "@/components/study-figure
 import { DEPENDENCY_FIGURES } from "@/content/figures/zavislosti";
 import { renderInline, stripBlockMarker } from "@/lib/md";
 import { pageMeta } from "@/lib/seo";
+import { logError } from "@/lib/log";
 
 // Místo obrázku ve studii, nadpis a okolní odstavce se berou z aktuální verze v databázi,
 // takže odkazy sedí i po importu nové verze.
@@ -63,7 +64,7 @@ export default async function ZavislostiPage() {
     if (found) places = findPlaces(await getBlocks(found.version.id));
   } catch (e) {
     // Grafy jsou v kódu; bez databáze jen chybí odkazy na přesné místo ve studii.
-    console.error("Grafy závislostí: databáze není dostupná", e);
+    logError("Grafy závislostí: databáze není dostupná", e);
   }
   const figures = DEPENDENCY_FIGURES.map((d) => ({ ...d, fig: STUDY_FIGURES.find((f) => f.id === d.id)!, place: places.get(d.id) ?? null }));
 

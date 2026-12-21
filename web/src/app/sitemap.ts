@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/lib/site";
 import { loadStudy } from "@/lib/study-data";
+import { logError } from "@/lib/log";
 
 /** Veřejné stránky pro vyhledávače; interní část (čtečka týmu, připomínky, registry) sem nepatří. */
 const PAGES: [path: string, priority: number][] = [
@@ -34,7 +35,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     for (const c of study?.chapters ?? []) pages.push({ url: `${SITE}/studie/${c.slug}`, changeFrequency: "weekly", priority: 0.7, lastModified });
   } catch (e) {
     // Bez databáze zůstanou v sitemap aspoň stálé stránky.
-    console.error("Sitemap: kapitoly studie nejsou dostupné", e);
+    logError("Sitemap: kapitoly studie nejsou dostupné", e);
   }
   return pages;
 }
