@@ -1,9 +1,12 @@
 "use client";
 
 import { useActionState, useEffect, useId, useMemo, useRef, useState } from "react";
-import { addProposal, type ActionState } from "@/app/actions";
+import type { ActionState } from "@/app/actions";
 import { trackEvent } from "@/lib/analytics";
+import { postForm } from "@/lib/post-form";
 import { STEPS, answerText, isVisible, stepErrors, type Answers, type Field } from "@/content/navrh-opatreni";
+
+const submit = postForm("/odeslat/navrh");
 
 type Measure = { code: string; label: string; area: string };
 
@@ -243,7 +246,7 @@ export function ProposalWizard({ documentId, versionId, measures }: { documentId
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [restored, setRestored] = useState(false);
   const [ts] = useState(() => Date.now());
-  const [state, action, pending] = useActionState<ActionState, FormData>(addProposal, {});
+  const [state, action, pending] = useActionState<ActionState, FormData>(submit, {});
   const headingRef = useRef<HTMLHeadingElement>(null);
   const firstRender = useRef(true);
   const codes = useMemo(() => new Set(measures.map((m) => m.code)), [measures]);

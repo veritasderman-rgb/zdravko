@@ -33,9 +33,17 @@ export function keyHash(secret: string, value: string): string {
   return createHmac("sha256", secret).update(value.trim().toLowerCase()).digest("hex");
 }
 
-/** První adresa z hlavičky x-forwarded-for (Vercel ji nastavuje), jinak x-real-ip. */
+/**
+ * Adresa IP klienta pro limity, jen z hlavičky, kterou klient nemůže podvrhnout.
+ * Na Vercelu (proměnná VERCEL) ji nastavuje platforma v x-vercel-forwarded-for. Jinde se
+ * téhle hlavičce věřit nedá: bereme poslední adresu z x-forwarded-for, tu připsala nejbližší
+ * proxy (předchozí hodnoty může poslat klient), a až bez ní x-real-ip.
+ */
 export function clientIp(h: { get(name: string): string | null }): string {
-  return (h.get("x-forwarded-for")?.split(",")[0] ?? h.get("x-real-ip") ?? "").trim() || "neznama";
+  const ip = process.env.VERCEL
+    ? (h.get("x-vercel-forwarded-for")?.split(",")[0] ?? h.get("x-real-ip"))
+    : (h.get("x-forwarded-for")?.split(",").at(-1) ?? h.get("x-real-ip"));
+  return ip?.trim() || "neznama";
 }
 
 export type Limit = { windowS: number; max: number };

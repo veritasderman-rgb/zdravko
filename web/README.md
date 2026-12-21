@@ -109,8 +109,8 @@ pnpm db:anchors    # doplní kotvy do všech verzí a naváže na ně existujíc
   Potvrzuje se tlačítkem na stránce `/potvrdit`, ne samotným otevřením odkazu, aby ji nepotvrdila kontrola pošty.
   Do fronty týmu, počtů ve čtečce a exportu se dostane až po potvrzení; čekající ukáže `/pripominky?overeni=ceka`.
   Když se potvrzovací e-mail nepodaří odeslat, připomínka se smaže a autor dostane chybu.
-- Omezení: z jedné adresy IP 5 připomínek za 10 minut a 20 za den, z jednoho e-mailu 5 za 10 minut, celkem 30 za
-  minutu; nejvýš tři odkazy v textu; stejný text ze stejného e-mailu za 24 hodin se neuloží podruhé. Tabulka
+- Omezení: z jedné adresy IP 5 připomínek za 10 minut a 20 za den, z jednoho e-mailu 5 za 10 minut
+  (překročení vrátí 429); text nejvýš 5 000 znaků a tři odkazy; stejný text ze stejného e-mailu za 24 hodin se neuloží podruhé. Tabulka
   `rate_hits` drží jen HMAC adresy IP nebo e-mailu (klíč `PRIVACY_SECRET`, jinak `SESSION_SECRET`).
 - Lhůty: nepotvrzená připomínka 7 dní, záznamy limitů 30 dní, jméno a e-mail veřejné připomínky 24 měsíců.
   Maže je denně `/cron/retence` (`vercel.json`, potřebuje `CRON_SECRET`), ručně `pnpm gdpr:retence`.
@@ -162,7 +162,8 @@ lint, typecheck, testy a build.
 | `src/app/(rt)/d/[slug]` | čtečka studie |
 | `src/app/(rt)/pripominky`, `src/app/api/export/pripominky` | seznam a CSV export |
 | `src/app/(rt)/overit`, `src/app/(rt)/kody` | registry |
-| `src/app/actions.ts` | server actions: vstup, připomínka, odpověď, stav, ověření |
+| `src/app/actions.ts` | server actions: vstup, interní připomínka, odpověď, stav, ověření |
+| `src/app/odeslat`, `src/lib/public-submit.ts` | veřejné odeslání připomínky a návrhu opatření (route handlery, limit vrací 429) |
 
 ## Co je další krok (podle návrhu)
 
