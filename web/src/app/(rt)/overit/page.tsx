@@ -6,16 +6,21 @@ import { VERIFICATION_LABEL } from "@/lib/labels";
 import { updateVerification } from "@/app/actions";
 import { HspaEvidence } from "@/components/hspa-evidence";
 import { OVERENI, forVerification } from "@/content/overeni-hspa";
+import { LoadError, tryLoad } from "@/components/load-error";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Ověřit" };
 
 export default async function VerifyPage({ searchParams }: PageProps<"/overit">) {
-  const session = await requireSession();
-  const editable = can(session.role, "verify");
   const sp = await searchParams;
   const status = typeof sp.status === "string" && sp.status ? sp.status : undefined;
-  const rows = await listVerifications(status);
+  const data = await tryLoad("ověření: stránku se nepodařilo načíst", async () => {
+    const session = await requireSession();
+    return { session, rows: await listVerifications(status) };
+  });
+  if (!data) return <LoadError />;
+  const { session, rows } = data;
+  const editable = can(session.role, "verify");
 
   // seskupit podle dokumentu a části
   const groups = new Map<string, typeof rows>();
