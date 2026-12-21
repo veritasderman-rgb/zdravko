@@ -29,18 +29,23 @@ export async function subscribeNewsletter(_prev: ActionState, fd: FormData): Pro
   if (str(fd, "website", 200)) return { ok: true };
   const email = str(fd, "email", 200).toLowerCase();
   if (!EMAIL_RE.test(email)) return { error: "Zadejte platný e-mail." };
-  const secret = privacySecret();
-  const ip = clientIp(await headers());
-  const allowed = await withPoolDb(
-    async (pdb) =>
-      (await hitLimit(pdb, "novinky-ip", keyHash(secret, ip), [{ windowS: 3600, max: 10 }])) &&
-      (await hitLimit(pdb, "novinky-email", keyHash(secret, email), [{ windowS: 86400, max: 3 }])),
-  );
-  if (!allowed) return { error: "Přihlášek přišlo v poslední době hodně. Zkuste to prosím později." };
-  const site = siteUrl();
-  const url = `${site}/novinky/potvrdit?t=${encodeURIComponent(signToken(secret, PURPOSE, email, LINK_HOURS))}`;
-  const sent = await sendMail({ to: email, ...newsletterConfirmMail({ url, hours: LINK_HOURS, privacyUrl: `${site}/ochrana-udaju#novinky` }) });
-  if (!sent) return { error: "Potvrzovací e-mail se nepodařilo odeslat. Zkuste to prosím za chvíli." };
+  try {
+    const secret = privacySecret();
+    const ip = clientIp(await headers());
+    const allowed = await withPoolDb(
+      async (pdb) =>
+        (await hitLimit(pdb, "novinky-ip", keyHash(secret, ip), [{ windowS: 3600, max: 10 }])) &&
+        (await hitLimit(pdb, "novinky-email", keyHash(secret, email), [{ windowS: 86400, max: 3 }])),
+    );
+    if (!allowed) return { error: "Přihlášek přišlo v poslední době hodně. Zkuste to prosím později." };
+    const site = siteUrl();
+    const url = `${site}/novinky/potvrdit?t=${encodeURIComponent(signToken(secret, PURPOSE, email, LINK_HOURS))}`;
+    const sent = await sendMail({ to: email, ...newsletterConfirmMail({ url, hours: LINK_HOURS, privacyUrl: `${site}/ochrana-udaju#novinky` }) });
+    if (!sent) return { error: "Potvrzovací e-mail se nepodařilo odeslat. Zkuste to prosím za chvíli." };
+  } catch (e) {
+    logError("novinky: potvrzovací odkaz se nepodařilo připravit", e);
+    return { error: "Potvrzovací e-mail se nepodařilo odeslat. Zkuste to prosím za chvíli." };
+  }
   return { ok: true };
 }
 

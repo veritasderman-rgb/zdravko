@@ -52,19 +52,24 @@ function summary(s: Signup): string[] {
 
 /** Omezení počtu, zapečetěný odkaz a e-mail k potvrzení. V našem webu se nic neukládá. */
 async function requestConfirm(s: Signup): Promise<SignupState> {
-  const secret = privacySecret();
-  const ip = clientIp(await headers());
-  const allowed = await withPoolDb(
-    async (pdb) =>
-      (await hitLimit(pdb, "zapojit-ip", keyHash(secret, ip), [{ windowS: 3600, max: 10 }])) &&
-      (await hitLimit(pdb, "zapojit-email", keyHash(secret, s.email), [{ windowS: 86400, max: 5 }])),
-  );
-  if (!allowed) return { error: "Přihlášek přišlo v poslední době hodně. Zkuste to prosím později." };
-  const site = siteUrl();
-  const url = `${site}/zapojte-se/potvrdit?t=${encodeURIComponent(sealToken(secret, PURPOSE, s, LINK_HOURS))}`;
-  const sent = await sendMail({ to: s.email, ...signupConfirmMail({ kind: s.kind, url, hours: LINK_HOURS, privacyUrl: `${site}/ochrana-udaju#zapojeni`, summary: summary(s) }) });
-  if (!sent) return { error: "Potvrzovací e-mail se nepodařilo odeslat. Zkuste to prosím za chvíli." };
-  return { ok: true, kind: s.kind };
+  try {
+    const secret = privacySecret();
+    const ip = clientIp(await headers());
+    const allowed = await withPoolDb(
+      async (pdb) =>
+        (await hitLimit(pdb, "zapojit-ip", keyHash(secret, ip), [{ windowS: 3600, max: 10 }])) &&
+        (await hitLimit(pdb, "zapojit-email", keyHash(secret, s.email), [{ windowS: 86400, max: 5 }])),
+    );
+    if (!allowed) return { error: "Přihlášek přišlo v poslední době hodně. Zkuste to prosím později." };
+    const site = siteUrl();
+    const url = `${site}/zapojte-se/potvrdit?t=${encodeURIComponent(sealToken(secret, PURPOSE, s, LINK_HOURS))}`;
+    const sent = await sendMail({ to: s.email, ...signupConfirmMail({ kind: s.kind, url, hours: LINK_HOURS, privacyUrl: `${site}/ochrana-udaju#zapojeni`, summary: summary(s) }) });
+    if (!sent) return { error: "Potvrzovací e-mail se nepodařilo odeslat. Zkuste to prosím za chvíli." };
+    return { ok: true, kind: s.kind };
+  } catch (e) {
+    logError("zapojit: potvrzovací odkaz se nepodařilo připravit", e);
+    return { error: "Potvrzovací e-mail se nepodařilo odeslat. Zkuste to prosím za chvíli." };
+  }
 }
 
 /** Zájem o kulaté stoly: zatím bez termínů, takže „dejte mi vědět“ nebo „chci se zúčastnit“. */

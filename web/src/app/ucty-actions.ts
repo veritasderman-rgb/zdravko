@@ -20,9 +20,9 @@ async function coordinator() {
 
 /** Založení člověka nebo úprava podle e-mailu (jen koordinátor). */
 export async function saveUser(_prev: ActionState, fd: FormData): Promise<ActionState> {
-  const s = await coordinator();
-  if (!s) return { error: "Lidi spravuje jen koordinátor." };
   try {
+    const s = await coordinator();
+    if (!s) return { error: "Lidi spravuje jen koordinátor." };
     await withPoolDb((db) => upsertUser(db, { email: str(fd, "email", 200), name: str(fd, "name", 120), organization: str(fd, "organization", 200), role: str(fd, "role", 20) }, s.name));
   } catch (e) {
     if (e instanceof AccountError) return { error: e.message };
@@ -35,11 +35,11 @@ export async function saveUser(_prev: ActionState, fd: FormData): Promise<Action
 
 /** Změna role nebo deaktivace (jen koordinátor). */
 export async function changeUser(_prev: ActionState, fd: FormData): Promise<ActionState> {
-  const s = await coordinator();
-  if (!s) return { error: "Lidi spravuje jen koordinátor." };
-  const id = Number(fd.get("id"));
-  if (!Number.isInteger(id) || id <= 0) return { error: "Člověk nenalezen." };
   try {
+    const s = await coordinator();
+    if (!s) return { error: "Lidi spravuje jen koordinátor." };
+    const id = Number(fd.get("id"));
+    if (!Number.isInteger(id) || id <= 0) return { error: "Člověk nenalezen." };
     await withPoolDb((db) => updateUser(db, id, { role: str(fd, "role", 20), active: fd.get("active") === "on" }, s.name));
   } catch (e) {
     if (e instanceof AccountError) return { error: e.message };
