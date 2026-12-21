@@ -1,5 +1,6 @@
 import { loadStudy } from "@/lib/study-data";
 import { studyEntries, webEntries, type SearchEntry } from "@/lib/search-index";
+import { logError } from "@/lib/log";
 
 // Data pro hledání na webu (/hledat). Odpověď se drží v mezipaměti a obnovuje se nejvýš
 // jednou za pět minut, takže hledání nezatěžuje databázi.
@@ -16,7 +17,7 @@ export async function GET() {
       study = true;
     }
   } catch (e) {
-    console.error("Hledání: studie není dostupná", e);
+    logError("Hledání: studie není dostupná", e);
   }
   return Response.json({ study, entries });
 }

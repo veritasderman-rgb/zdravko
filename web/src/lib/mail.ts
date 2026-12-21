@@ -1,4 +1,5 @@
 import "server-only";
+import { logError, redactEmails } from "@/lib/log";
 
 /**
  * Odesílání e-mailů přes Resend (HTTP API, bez knihovny).
@@ -32,14 +33,9 @@ export async function sendMail(msg: { to: string; subject: string; text: string;
     }
     return true;
   } catch (e) {
-    console.error("mail: odeslání selhalo", e);
+    logError("mail: odeslání selhalo", e);
     return false;
   }
-}
-
-/** Chybová odpověď Resend může citovat adresu příjemce; do logu ji nepíšeme. */
-function redactEmails(s: string): string {
-  return s.replace(/[^\s"'<>():,;\\]+@[^\s"'<>():,;\\]+/g, "[e-mail]");
 }
 
 function esc(s: string): string {

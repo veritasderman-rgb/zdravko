@@ -3,6 +3,7 @@
 import { headers } from "next/headers";
 import { withPoolDb } from "@/db/pool";
 import { brevo } from "@/lib/brevo";
+import { logError } from "@/lib/log";
 import { newsletterConfirmMail, sendMail } from "@/lib/mail";
 import { clientIp, hitLimit, keyHash, openToken, signToken } from "@/lib/privacy-core";
 import { privacySecret, siteUrl } from "@/lib/privacy";
@@ -57,7 +58,7 @@ export async function confirmNewsletter(_prev: ActionState, fd: FormData): Promi
     listId ??= await api.ensureList();
     await api.subscribe(email, listId);
   } catch (e) {
-    console.error(e);
+    logError("novinky: odběr se nepodařilo uložit", e);
     return { error: "Odběr se nepodařilo uložit. Zkuste to prosím za chvíli znovu." };
   }
   return { ok: true };

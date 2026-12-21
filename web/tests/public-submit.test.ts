@@ -4,6 +4,7 @@
  * posílá až po odpovědi. Databáze je PGlite, e-mail a after() jsou podvržené.
  */
 import { createHash } from "node:crypto";
+import { format } from "node:util";
 import { beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import type { PGlite } from "@electric-sql/pglite";
 import * as schema from "@/db/schema";
@@ -175,6 +176,27 @@ describe("notifikace týmu o potvrzené připomínce", () => {
     expect(await confirmPublicComment({}, fd)).toEqual({ ok: true });
     expect(log.mock.calls).toEqual([[`připomínky: notifikace týmu o připomínce č. ${id} se neodeslala`]]);
     log.mockRestore();
+  });
+});
+
+describe("log chyby databáze u veřejné připomínky", () => {
+  it("neobsahuje adresu ani text připomínky, kód a příčinu ano", async () => {
+    const log = vi.spyOn(console, "error").mockImplementation(() => {});
+    await client.exec("alter table comments add constraint nic_neprojde check (false) not valid");
+    let status: number;
+    try {
+      status = (await send({ email: "test@example.com", body: "Tajný text připomínky ke studii." })).status;
+    } finally {
+      await client.exec("alter table comments drop constraint nic_neprojde");
+    }
+    expect(status).toBe(500);
+    expect(log).toHaveBeenCalledTimes(1);
+    const out = format(...log.mock.calls[0]);
+    log.mockRestore();
+    expect(out).not.toContain("test@example.com");
+    expect(out).not.toContain("Tajný text");
+    expect(out).toContain("23514");
+    expect(out).toContain("nic_neprojde");
   });
 });
 

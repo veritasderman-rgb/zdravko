@@ -9,6 +9,7 @@ import { loadStudy } from "@/lib/study-data";
 import { AUTHOR, PUBLISHER, absUrl, pageMeta } from "@/lib/seo";
 import { LegacyStudyLinks } from "./legacy-links";
 import { STRANKY } from "@/content/stranky";
+import { logError } from "@/lib/log";
 
 // Úvod studie a přehled kapitol. Text kapitol je na /studie/[kapitola]; stránka se drží
 // v mezipaměti a obnovuje se nejvýš jednou za pět minut.
@@ -46,7 +47,7 @@ export default async function StudiePage() {
   try {
     study = await loadStudy();
   } catch (e) {
-    console.error("Studie: databáze není dostupná", e);
+    logError("Studie: databáze není dostupná", e);
   }
   if (!study) return <Unavailable />;
 

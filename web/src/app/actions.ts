@@ -8,6 +8,7 @@ import { getSession } from "@/lib/auth";
 import { sealSession, SESSION_COOKIE, sessionCookieOptions } from "@/lib/session";
 import { withPoolDb } from "@/db/pool";
 import { CommentError, createComment, createReply, setCommentStatus, setVerificationStatus } from "@/lib/comments-core";
+import { logError } from "@/lib/log";
 import { loginMail, sendMail } from "@/lib/mail";
 import { LOGIN_LINK_MINUTES, consumeLoginToken, createLoginToken } from "@/lib/accounts-core";
 import { clientIp, confirmComment, hitLimit, keyHash } from "@/lib/privacy-core";
@@ -60,8 +61,7 @@ async function sendLoginLink(email: string, next: string): Promise<void> {
     const sent = await sendMail({ to: email, ...loginMail({ name: link.user.name, url, minutes: LOGIN_LINK_MINUTES }) });
     if (!sent) console.error("přihlášení: e-mail s odkazem se nepodařilo odeslat");
   } catch (e) {
-    // Chyba z Drizzle má v textu i parametry dotazu (e-mail), proto jen její příčina.
-    console.error("přihlášení: odkaz se nepodařilo připravit", e instanceof Error && e.cause ? e.cause : e);
+    logError("přihlášení: odkaz se nepodařilo připravit", e);
   }
 }
 
@@ -89,7 +89,7 @@ export async function logout() {
 /** Chyby z jádra (validace) ukážeme uživateli, ostatní zalogujeme a vrátíme obecnou zprávu. */
 function failure(e: unknown, fallback: string): ActionState {
   if (e instanceof CommentError) return { error: e.message };
-  console.error(e);
+  logError(`akce: ${fallback}`, e);
   return { error: fallback };
 }
 
@@ -157,7 +157,7 @@ export async function updateCommentStatus(fd: FormData): Promise<void> {
       }),
     );
   } catch (e) {
-    if (!(e instanceof CommentError)) console.error(e);
+    if (!(e instanceof CommentError)) logError("připomínky: změna stavu se nepodařila", e);
     return;
   }
   revalidatePath("/pripominky");
@@ -193,7 +193,7 @@ export async function updateVerification(fd: FormData): Promise<void> {
   try {
     await withPoolDb((db) => setVerificationStatus(db, { id: Number(fd.get("id")), status: str(fd, "status", 30), assignee: str(fd, "assignee", 120), note: str(fd, "note", 4000), role: session.role, actor: session.name }));
   } catch (e) {
-    if (!(e instanceof CommentError)) console.error(e);
+    if (!(e instanceof CommentError)) logError("ověřování: změna stavu se nepodařila", e);
     return;
   }
   revalidatePath("/overit");

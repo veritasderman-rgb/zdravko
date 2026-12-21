@@ -7,6 +7,7 @@ import { count, eq } from "drizzle-orm";
 import { db, schema } from "@/db";
 import { withPoolDb } from "@/db/pool";
 import { dataAccessMail, sendMail } from "@/lib/mail";
+import { logError } from "@/lib/log";
 import { DATA_LINK_HOURS, clientIp, erasePersonalData, hitLimit, keyHash, openDataToken, signDataToken } from "@/lib/privacy-core";
 import { privacySecret, siteUrl } from "@/lib/privacy";
 import type { ActionState } from "@/app/actions";
@@ -53,7 +54,7 @@ export async function eraseMyData(_prev: ActionState, fd: FormData): Promise<Act
   try {
     await withPoolDb((pdb) => erasePersonalData(pdb, email));
   } catch (e) {
-    console.error(e);
+    logError("osobní údaje: výmaz se nepodařil", e);
     return { error: "Údaje se nepodařilo smazat. Zkuste to prosím znovu, případně nám napište." };
   }
   revalidatePath("/pripominky");

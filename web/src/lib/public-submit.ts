@@ -9,6 +9,7 @@ import { withPoolDb } from "@/db/pool";
 import { STEPS, cleanAnswers, proposalCodes, proposalMarkdown, stepErrors } from "@/content/navrh-opatreni";
 import { REGISTRY_CODES, REGISTRY_LABEL } from "@/content/registr";
 import { CommentError, PROPOSAL, createComment, type NewComment } from "@/lib/comments-core";
+import { logError } from "@/lib/log";
 import { commentVerification, proposalVerification, sendMail } from "@/lib/mail";
 import { RETENTION, clientIp, dropUnverified, hitLimit, isDuplicate, keyHash, newVerifyToken, spamReason } from "@/lib/privacy-core";
 import { privacySecret, siteUrl } from "@/lib/privacy";
@@ -80,7 +81,7 @@ export async function handleSubmit(req: Request, submit: (fd: FormData, headers:
   try {
     return reply(await submit(fd, req.headers));
   } catch (e) {
-    console.error(e);
+    logError("veřejné odeslání: požadavek se nepodařilo zpracovat", e);
     return reply(fail(500, "Odeslání se nepodařilo. Zkuste to prosím znovu."));
   }
 }
@@ -130,7 +131,7 @@ async function storePublic(headers: HeaderSource, input: PublicInput, mail: (c: 
     token = result.token;
   } catch (e) {
     if (e instanceof CommentError) return fail(400, e.message);
-    console.error(e);
+    logError("veřejné odeslání: záznam se nepodařilo uložit", e);
     return fail(500, "Odeslání se nepodařilo uložit. Zkuste to prosím znovu.");
   }
 
