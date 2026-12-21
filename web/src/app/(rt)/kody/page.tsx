@@ -2,6 +2,7 @@ import Link from "next/link";
 import { requireSession } from "@/lib/auth";
 import { listCodesWithCounts } from "@/lib/queries";
 import { compareCodes, FAMILY_CLASS, FAMILY_LABEL, familyOf, type CodeFamily } from "@/lib/codes";
+import { LoadError, tryLoad } from "@/components/load-error";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Kódy opatření" };
@@ -9,8 +10,12 @@ export const metadata = { title: "Kódy opatření" };
 const ORDER: CodeFamily[] = ["J", "P", "Pil", "M", "H", "D", "R", "B"];
 
 export default async function CodesPage() {
-  await requireSession();
-  const codes = (await listCodesWithCounts()).sort((a, b) => compareCodes(a.code, b.code));
+  const loaded = await tryLoad("kódy: stránku se nepodařilo načíst", async () => {
+    await requireSession();
+    return listCodesWithCounts();
+  });
+  if (!loaded) return <LoadError />;
+  const codes = loaded.sort((a, b) => compareCodes(a.code, b.code));
   return (
     <main className="mx-auto max-w-[1100px] px-4 py-6">
       <h1 className="text-2xl font-semibold tracking-tight">Registr kódů</h1>

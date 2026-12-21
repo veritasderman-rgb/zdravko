@@ -5,6 +5,7 @@ import { EraseForm } from "@/components/web/privacy-forms";
 import { exportPersonalData, openDataToken } from "@/lib/privacy-core";
 import { privacySecret } from "@/lib/privacy";
 import { KIND_LABEL, STATUS_LABEL, fmtDate } from "@/lib/labels";
+import { LoadError, tryLoad } from "@/components/load-error";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Moje údaje", robots: { index: false } };
@@ -28,7 +29,8 @@ export default async function MyDataPage({ searchParams }: PageProps<"/ochrana-u
     );
   }
 
-  const data = await withPoolDb((db) => exportPersonalData(db, email));
+  const data = await tryLoad("osobní údaje: stránku s údaji se nepodařilo načíst", () => withPoolDb((db) => exportPersonalData(db, email)));
+  if (!data) return <LoadError />;
   return (
     <>
       <PageHero eyebrow="Moje údaje" title="Co o vás evidujeme" lead={`Připomínky odeslané z adresy ${email}. Můžete si je stáhnout, nebo údaje smazat.`} />

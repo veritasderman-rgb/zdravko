@@ -6,22 +6,19 @@ import { Outline } from "@/components/outline";
 import { BlockView } from "@/components/block-view";
 import { CommentPanel } from "@/components/comment-panel";
 import { isCode } from "@/lib/codes";
+import { LoadError, tryLoad } from "@/components/load-error";
 
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: PageProps<"/d/[slug]">) {
   const { slug } = await params;
-  const d = await getDocumentBySlug(slug);
+  const d = await tryLoad("dokument: název se nepodařilo načíst", () => getDocumentBySlug(slug));
   return { title: d?.doc.title ?? "Dokument" };
 }
 
-export default async function DocumentPage({ params, searchParams }: PageProps<"/d/[slug]">) {
+/** Všechny dotazy stránky na jednom místě, aby je šlo zachytit najednou. */
+async function loadDocumentPage(slug: string, selected: string | null) {
   const session = await requireSession();
-  const { slug } = await params;
-  const sp = await searchParams;
-  const selected = typeof sp.b === "string" ? sp.b : null;
-  const codeFilter = isCode(sp.kod) ? sp.kod : null;
-  const sectionFilter = typeof sp.s === "string" ? sp.s : null;
 
   const found = await getDocumentBySlug(slug);
   if (!found) notFound();
@@ -42,6 +39,20 @@ export default async function DocumentPage({ params, searchParams }: PageProps<"
   const sectionHeading = selectedBlock ? blocks.find((b) => b.kind === "heading" && b.sectionKey === selectedBlock.sectionKey) : null;
   const defaultCodes = selectedBlock?.codes.length ? selectedBlock.codes : sectionHeading?.codes ?? [];
   const codeLabels = await getCodesMap([...new Set([...(selectedBlock?.codes ?? []), ...defaultCodes])]);
+
+  return { session, doc, version, blocks, orphans, selectedBlock, selectedComments, counts, defaultCodes, codeLabels };
+}
+
+export default async function DocumentPage({ params, searchParams }: PageProps<"/d/[slug]">) {
+  const { slug } = await params;
+  const sp = await searchParams;
+  const selected = typeof sp.b === "string" ? sp.b : null;
+  const codeFilter = isCode(sp.kod) ? sp.kod : null;
+  const sectionFilter = typeof sp.s === "string" ? sp.s : null;
+
+  const data = await tryLoad("dokument: stránku se nepodařilo načíst", () => loadDocumentPage(slug, selected));
+  if (!data) return <LoadError />;
+  const { session, doc, version, blocks, orphans, selectedBlock, selectedComments, counts, defaultCodes, codeLabels } = data;
 
   const headings = blocks.filter((b) => b.kind === "heading" && (b.level ?? 1) <= 3);
   const visible = blocks.filter((b) => {

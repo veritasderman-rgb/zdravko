@@ -5,6 +5,7 @@ import { countPendingVerification, listComments, listDocumentsWithStats } from "
 import { CHANNEL_LABEL, KIND_LABEL, PRIORITY_CLASS, PRIORITY_LABEL, SEVERITY_CLASS, SEVERITY_LABEL, STATUS_CLASS, STATUS_LABEL, fmtDate } from "@/lib/labels";
 import { updateCommentStatus } from "@/app/actions";
 import { PROPOSAL } from "@/lib/comments-core";
+import { LoadError, tryLoad } from "@/components/load-error";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Připomínky" };
@@ -14,12 +15,17 @@ function one(v: string | string[] | undefined) {
 }
 
 export default async function CommentsPage({ searchParams }: PageProps<"/pripominky">) {
-  const session = await requireSession();
-  const triage = can(session.role, "triage");
-  const targets = statusTargets(session.role);
   const sp = await searchParams;
   const filter = { doc: one(sp.doc), status: one(sp.status), severity: one(sp.severity), kind: one(sp.kind), code: one(sp.code), q: one(sp.q), channel: one(sp.channel), overeni: one(sp.overeni), navrh: one(sp.navrh) };
-  const [rows, docs, pending] = await Promise.all([listComments(filter), listDocumentsWithStats(), countPendingVerification()]);
+  const data = await tryLoad("připomínky: stránku se nepodařilo načíst", async () => {
+    const session = await requireSession();
+    const [rows, docs, pending] = await Promise.all([listComments(filter), listDocumentsWithStats(), countPendingVerification()]);
+    return { session, rows, docs, pending };
+  });
+  if (!data) return <LoadError />;
+  const { session, rows, docs, pending } = data;
+  const triage = can(session.role, "triage");
+  const targets = statusTargets(session.role);
 
   const exportHref = `/api/export/pripominky?${new URLSearchParams(Object.entries(filter).filter(([, v]) => v) as [string, string][]).toString()}`;
 

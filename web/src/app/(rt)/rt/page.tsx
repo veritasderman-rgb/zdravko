@@ -2,13 +2,18 @@ import Link from "next/link";
 import { requireSession } from "@/lib/auth";
 import { commentStats, listDocumentsWithStats } from "@/lib/queries";
 import { DOC_KIND_LABEL, STATUS_LABEL } from "@/lib/labels";
+import { LoadError, tryLoad } from "@/components/load-error";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Připomínky RT" };
 
 export default async function Home() {
-  await requireSession();
-  const [docs, stats] = await Promise.all([listDocumentsWithStats(), commentStats()]);
+  const data = await tryLoad("přehled: stránku se nepodařilo načíst", async () => {
+    await requireSession();
+    return Promise.all([listDocumentsWithStats(), commentStats()]);
+  });
+  if (!data) return <LoadError />;
+  const [docs, stats] = data;
   const total = stats.byStatus.reduce((a, b) => a + b.n, 0);
   const open = stats.byStatus.filter((s) => !["vyporadana", "zverejnena"].includes(s.status)).reduce((a, b) => a + b.n, 0);
   const zasadni = stats.bySeverity.find((s) => s.severity === "zasadni")?.n ?? 0;

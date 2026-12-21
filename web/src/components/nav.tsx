@@ -2,13 +2,15 @@ import Link from "next/link";
 import { getSession } from "@/lib/auth";
 import { logout } from "@/app/actions";
 import { ROLE_LABEL, can } from "@/lib/roles";
+import { tryLoad } from "@/components/load-error";
 
 /**
  * Navigace interní části pro resortní tým.
  * Řádek se smí zalomit: bez toho na telefonu vytlačil jméno a odhlášení mimo obrazovku.
  */
 export async function Nav() {
-  const session = await getSession();
+  // Bez databáze se navigace vykreslí jako nepřihlášená; hlášku ukáže stránka.
+  const session = await tryLoad("navigace: účet se nepodařilo načíst", getSession);
   return (
     <header className="border-b border-line bg-paper">
       <div className="mx-auto flex max-w-[1400px] flex-wrap items-center gap-x-5 gap-y-2 px-4 py-2 text-sm">

@@ -4,13 +4,17 @@ import { requirePermission } from "@/lib/auth";
 import { ROLES, ROLE_LABEL, ROLE_NOTE } from "@/lib/roles";
 import { fmtDate } from "@/lib/labels";
 import { NewUserForm, UserRowForm } from "./forms";
+import { LoadError, tryLoad } from "@/components/load-error";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Lidé a role" };
 
 export default async function PeoplePage() {
-  await requirePermission("manageUsers");
-  const users = await db.select().from(schema.users).orderBy(asc(schema.users.name));
+  const users = await tryLoad("lidé: stránku se nepodařilo načíst", async () => {
+    await requirePermission("manageUsers");
+    return db.select().from(schema.users).orderBy(asc(schema.users.name));
+  });
+  if (!users) return <LoadError />;
   return (
     <main className="mx-auto max-w-[1100px] px-4 py-6">
       <h1 className="text-2xl font-semibold tracking-tight">Lidé a role</h1>
