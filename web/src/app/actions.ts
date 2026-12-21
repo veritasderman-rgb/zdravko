@@ -60,7 +60,8 @@ async function sendLoginLink(email: string, next: string): Promise<void> {
     const sent = await sendMail({ to: email, ...loginMail({ name: link.user.name, url, minutes: LOGIN_LINK_MINUTES }) });
     if (!sent) console.error("přihlášení: e-mail s odkazem se nepodařilo odeslat");
   } catch (e) {
-    console.error("přihlášení: odkaz se nepodařilo připravit", e);
+    // Chyba z Drizzle má v textu i parametry dotazu (e-mail), proto jen její příčina.
+    console.error("přihlášení: odkaz se nepodařilo připravit", e instanceof Error && e.cause ? e.cause : e);
   }
 }
 

@@ -112,6 +112,43 @@ describe("veřejná připomínka", () => {
     expect((await send({}, { "content-length": "600000" })).status).toBe(413);
   });
 
+  it("tělo bez Content-Length nad limit přestane číst a vrátí 413, do limitu projde k validaci", async () => {
+    const LIMIT = 512 * 1024;
+    const chunked = (total: number) => {
+      const head = new TextEncoder().encode("website=&name=Jana&body=");
+      let sent = 0;
+      const cancel = vi.fn();
+      const body = new ReadableStream<Uint8Array>({
+        pull(c) {
+          if (sent >= total) return c.close();
+          const chunk = sent === 0 ? head : new Uint8Array(Math.min(16 * 1024, total - sent)).fill(97);
+          sent += chunk.byteLength;
+          c.enqueue(chunk);
+        },
+        cancel,
+      });
+      const init = { method: "POST", body, duplex: "half", headers: { "content-type": "application/x-www-form-urlencoded" } };
+      const req = new Request("http://localhost/odeslat/pripominka", init as RequestInit);
+      expect(req.headers.get("content-length")).toBeNull();
+      return { res: postPripominka(req), cancel, sent: () => sent };
+    };
+    const over = chunked(LIMIT * 4);
+    expect((await over.res).status).toBe(413);
+    expect(over.cancel).toHaveBeenCalled();
+    expect(over.sent()).toBeLessThan(LIMIT * 2);
+    expect((await chunked(LIMIT + 1).res).status).toBe(413);
+
+    const under = await chunked(LIMIT).res;
+    expect(under.status).toBe(400);
+    expect((await under.json()).error).toMatch(/příliš rychle/);
+  });
+
+  it("nečitelné tělo vrátí 400", async () => {
+    const res = await postPripominka(new Request("http://localhost/odeslat/pripominka", { method: "POST", body: "{}", headers: { "content-type": "application/json" } }));
+    expect(res.status).toBe(400);
+    expect((await res.json()).error).toMatch(/nepodařilo přečíst/);
+  });
+
   it("bez odeslaného e-mailu záznam smaže", async () => {
     h.sendMail.mockResolvedValue(false);
     expect((await send()).status).toBe(502);
@@ -153,6 +190,21 @@ describe("žádost o odkaz pro přihlášení", () => {
     await h.after[0]();
     expect(log).toHaveBeenCalledTimes(1);
     expect(JSON.stringify(log.mock.calls)).not.toContain("clen@example.cz");
+    log.mockRestore();
+  });
+
+  it("chybu databáze zaloguje bez adresy", async () => {
+    const log = vi.spyOn(console, "error").mockImplementation(() => {});
+    await ask("clen@example.cz");
+    await client.exec("alter table users rename to users_pryc");
+    try {
+      await h.after[0]();
+    } finally {
+      await client.exec("alter table users_pryc rename to users");
+    }
+    expect(log).toHaveBeenCalledTimes(1);
+    expect(log.mock.calls[0].map(String).join(" ")).toMatch(/users/);
+    expect(log.mock.calls[0].map(String).join(" ")).not.toContain("clen@example.cz");
     log.mockRestore();
   });
 
