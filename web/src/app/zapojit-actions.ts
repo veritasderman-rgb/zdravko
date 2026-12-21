@@ -141,7 +141,8 @@ export async function confirmSignup(_prev: SignupState, fd: FormData): Promise<S
   }
   const notify = process.env.COMMENT_NOTIFY_TO;
   if (s.kind === "org" && notify) {
-    await sendMail({ to: notify, replyTo: s.email, subject: `Organizace se ozvala: ${s.org}`, text: `${summary(s).join("\n")}\nE-mail: ${s.email}\n\nKontakt je v Brevo v seznamu „${ORG_LIST_NAME}“.` });
+    const sent = await sendMail({ to: notify, replyTo: s.email, subject: `Organizace se ozvala: ${s.org}`, text: `${summary(s).join("\n")}\nE-mail: ${s.email}\n\nKontakt je v Brevo v seznamu „${ORG_LIST_NAME}“.` });
+    if (!sent) console.error("zapojit: notifikace týmu o zprávě za organizaci se neodeslala");
   }
   return { ok: true, kind: s.kind };
 }

@@ -3,6 +3,7 @@
  * délka textu, původ požadavku. A žádost o odkaz pro přihlášení: účet se hledá a e-mail
  * posílá až po odpovědi. Databáze je PGlite, e-mail a after() jsou podvržené.
  */
+import { createHash } from "node:crypto";
 import { beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import type { PGlite } from "@electric-sql/pglite";
 import * as schema from "@/db/schema";
@@ -26,7 +27,7 @@ vi.mock("next/cache", () => ({ revalidatePath: vi.fn() }));
 vi.mock("next/server", async (orig) => ({ ...(await orig<object>()), after: (fn: () => Promise<void>) => h.after.push(fn) }));
 vi.mock("@/lib/auth", () => ({ getSession: async () => null }));
 
-import { requestLogin } from "@/app/actions";
+import { confirmPublicComment, requestLogin } from "@/app/actions";
 import { POST as postNavrh } from "@/app/odeslat/navrh/route";
 import { POST as postPripominka } from "@/app/odeslat/pripominka/route";
 
@@ -157,6 +158,23 @@ describe("veřejná připomínka", () => {
 
   it("návrh opatření s neúplnými odpověďmi vrátí 400", async () => {
     expect((await send({ answers: "{}" }, {}, postNavrh)).status).toBe(400);
+  });
+});
+
+describe("notifikace týmu o potvrzené připomínce", () => {
+  it("neodeslanou zaloguje jen číslem, bez jména, e-mailu a textu", async () => {
+    await send({ name: "Jana Testovací", email: "jana.testovaci@example.cz", body: "Tajný text připomínky." });
+    const token = "t".repeat(43);
+    await db.update(schema.comments).set({ verifyTokenHash: createHash("sha256").update(token).digest("hex") });
+    const [{ id }] = await comments();
+    vi.stubEnv("COMMENT_NOTIFY_TO", "tym@example.cz");
+    h.sendMail.mockResolvedValue(false);
+    const log = vi.spyOn(console, "error").mockImplementation(() => {});
+    const fd = new FormData();
+    fd.set("t", token);
+    expect(await confirmPublicComment({}, fd)).toEqual({ ok: true });
+    expect(log.mock.calls).toEqual([[`připomínky: notifikace týmu o připomínce č. ${id} se neodeslala`]]);
+    log.mockRestore();
   });
 });
 

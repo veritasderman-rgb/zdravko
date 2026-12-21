@@ -38,7 +38,9 @@ export async function requestMyData(_prev: ActionState, fd: FormData): Promise<A
   const [{ n }] = await db.select({ n: count() }).from(schema.comments).where(eq(schema.comments.email, email));
   if (n > 0) {
     const url = `${siteUrl()}/ochrana-udaju/sprava?t=${encodeURIComponent(signDataToken(secret, email))}`;
-    await sendMail({ to: email, ...dataAccessMail({ url, hours: DATA_LINK_HOURS, count: n }) });
+    const sent = await sendMail({ to: email, ...dataAccessMail({ url, hours: DATA_LINK_HOURS, count: n }) });
+    // Odpověď zůstává stejná (neprozrazuje, koho evidujeme); selhání je vidět jen v logu.
+    if (!sent) console.error("osobní údaje: e-mail s odkazem se nepodařilo odeslat");
   }
   return { ok: true };
 }

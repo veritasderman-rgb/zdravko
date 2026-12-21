@@ -55,6 +55,9 @@ for (const v of findVerifications(parsed.blocks.map((b) => b.text).join("\n"))) 
 
 const anchored = OVERENI.records.filter((r) => r.type !== "cislo").length;
 console.log(`Registr ověření: ${OVERENI.records.length} záznamů, ${anchored} na bloky studie, ${matched.size} spárováno; „Ověřit“ ve studii ${verifs}, bez záznamu ${missing}.`);
+// Informativní počet, výsledek kontroly nemění. V GitHub Actions se ukáže i v přehledu běhu.
+const rozpory = `Záznamů s verdiktem „rozpor“: ${(OVERENI.records as OvereniRecord[]).filter((r) => r.verdict === "rozpor").length}`;
+console.log(process.env.GITHUB_ACTIONS ? `::notice::${rozpory}` : rozpory);
 if (errors.length) {
   for (const e of errors.slice(0, list ? errors.length : 40)) console.error("  " + e);
   if (!list && errors.length > 40) console.error(`  … a dalších ${errors.length - 40} (pnpm check:overeni --list)`);
