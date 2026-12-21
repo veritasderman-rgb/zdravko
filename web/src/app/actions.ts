@@ -94,7 +94,12 @@ function failure(e: unknown, fallback: string): ActionState {
 }
 
 export async function addComment(_prev: ActionState, fd: FormData): Promise<ActionState> {
-  const session = await getSession();
+  let session: Awaited<ReturnType<typeof getSession>>;
+  try {
+    session = await getSession();
+  } catch (e) {
+    return failure(e, "Připomínku se nepodařilo uložit. Zkuste to prosím znovu.");
+  }
   if (!session) return { error: "Přihlášení vypršelo." };
   const slug = str(fd, "slug", 100);
   try {
@@ -129,7 +134,12 @@ export async function addComment(_prev: ActionState, fd: FormData): Promise<Acti
 }
 
 export async function addReply(_prev: ActionState, fd: FormData): Promise<ActionState> {
-  const session = await getSession();
+  let session: Awaited<ReturnType<typeof getSession>>;
+  try {
+    session = await getSession();
+  } catch (e) {
+    return failure(e, "Odpověď se nepodařilo uložit.");
+  }
   if (!session) return { error: "Přihlášení vypršelo." };
   const slug = str(fd, "slug", 100);
   try {
@@ -142,9 +152,9 @@ export async function addReply(_prev: ActionState, fd: FormData): Promise<Action
 }
 
 export async function updateCommentStatus(fd: FormData): Promise<void> {
-  const session = await getSession();
-  if (!session) return;
   try {
+    const session = await getSession();
+    if (!session) return;
     await withPoolDb((db) =>
       setCommentStatus(db, {
         id: Number(fd.get("id")),
@@ -188,9 +198,9 @@ export async function confirmPublicComment(_prev: ActionState, fd: FormData): Pr
 }
 
 export async function updateVerification(fd: FormData): Promise<void> {
-  const session = await getSession();
-  if (!session) return;
   try {
+    const session = await getSession();
+    if (!session) return;
     await withPoolDb((db) => setVerificationStatus(db, { id: Number(fd.get("id")), status: str(fd, "status", 30), assignee: str(fd, "assignee", 120), note: str(fd, "note", 4000), role: session.role, actor: session.name }));
   } catch (e) {
     if (!(e instanceof CommentError)) logError("ověřování: změna stavu se nepodařila", e);
