@@ -30,7 +30,7 @@ Texty jsou psané v první osobě množného čísla bez odborných výrazů; kd
 
 ## Interní část: připomínky k odborné studii (osobní účty a role)
 
-Připomínkuje se jen odborná studie (`01-studie-zdravi-bliz-lidem-v3.md`); ostatní dokumenty slouží jako zdroj pro veřejný web.
+Připomínkuje se jen odborná studie (`01-studie-zdravi-bliz-lidem-v3.3.md`); ostatní dokumenty slouží jako zdroj pro veřejný web.
 Cesty `/rt`, `/d/studie`, `/pripominky`, `/overit`, `/kody`, `/lide` a export chrání `src/proxy.ts`.
 
 **Účty a role** (`src/lib/roles.ts`, `src/lib/accounts-core.ts`). Každý člen týmu má účet s e-mailem a rolí; přihlašuje
