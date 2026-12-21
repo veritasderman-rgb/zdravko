@@ -41,14 +41,39 @@ function sameOrigin(h: HeaderSource): boolean {
   }
 }
 
+const TOO_LARGE = fail(413, "Odeslaný text je příliš dlouhý.");
+
+/**
+ * Tělo požadavku nejvýš do MAX_REQUEST_BYTES, jinak null. Bajty počítá při čtení, protože
+ * požadavek po částech (chunked) hlavičku Content-Length nemá.
+ */
+async function readLimited(req: Request): Promise<Blob | null> {
+  const parts: Uint8Array<ArrayBuffer>[] = [];
+  let size = 0;
+  const reader = req.body?.getReader();
+  while (reader) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > MAX_REQUEST_BYTES) {
+      await reader.cancel().catch(() => {});
+      return null;
+    }
+    parts.push(value);
+  }
+  return new Blob(parts);
+}
+
 /** Společný obal route handlerů: původ, velikost, čtení formuláře a převod výsledku na odpověď. */
 export async function handleSubmit(req: Request, submit: (fd: FormData, headers: HeaderSource) => Promise<SubmitResult>): Promise<Response> {
   const reply = (r: SubmitResult) => Response.json(r.state, { status: r.status, headers: { "Cache-Control": "no-store" } });
   if (!sameOrigin(req.headers)) return reply(fail(403, "Formulář jde odeslat jen z tohoto webu."));
-  if (Number(req.headers.get("content-length") ?? 0) > MAX_REQUEST_BYTES) return reply(fail(413, "Odeslaný text je příliš dlouhý."));
+  if (Number(req.headers.get("content-length") ?? 0) > MAX_REQUEST_BYTES) return reply(TOO_LARGE);
   let fd: FormData;
   try {
-    fd = await req.formData();
+    const body = await readLimited(req);
+    if (!body) return reply(TOO_LARGE);
+    fd = await new Response(body, { headers: { "content-type": req.headers.get("content-type") ?? "" } }).formData();
   } catch {
     return reply(fail(400, "Formulář se nepodařilo přečíst. Obnovte prosím stránku a zkuste to znovu."));
   }
