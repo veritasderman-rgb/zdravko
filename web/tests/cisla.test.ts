@@ -39,6 +39,8 @@ describe("registr čísel", () => {
     expect(ACUTE_BEDS.actual[0].beds).toBe(n("acuteBeds"));
     expect(HEALTH_TAX_SPLIT.scenarios[0].total).toBe(n("healthTaxPlan"));
     expect(TAXES.wineRatePerLitre).toBe(n("wineTax"));
+    // kalkulačka platby státu: text „100 Kč = … mld. Kč“ bere z registru, výsledek počítá z počtu pojištěnců
+    expect((100 * TAXES.statePayees * 12) / 1000).toBeCloseTo(n("per100Kc"), 6);
   });
 
   it("součty sedí na čistý náklad s tolerancí zaokrouhlení", () => {
