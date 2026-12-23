@@ -5,7 +5,9 @@ import { ImageResponse } from "next/og";
 /**
  * Náhled stránky pro sdílení (Facebook, X, LinkedIn, e-mail): značka, eyebrow, titulek
  * a patička. Generuje se při buildu ze stejných textů jako stránka, takže se při změně
- * textu obnoví sám. Písma jsou statické řezy Fontsource (woff); znaky s háčky jsou v sadě
+ * textu obnoví sám. Kapitoly studie se obnovují i za provozu, proto písma leží v src/assets/og:
+ * z node_modules je čte pnpm přes symlink, který se do funkce na Vercelu nedostane (ENOENT).
+ * Jsou to statické řezy Fontsource (woff); znaky s háčky jsou v sadě
  * latin-ext, která musí mít vlastní jméno a stát v `fontFamily` jako záložní, jinak je
  * Satori nahradí výchozím písmem.
  */
@@ -17,16 +19,16 @@ const C = { sand: "#f3eee4", paper: "#fbf8f2", ink: "#1c2321", muted: "#52594f",
 const SERIF = "Serif, SerifExt";
 const SANS = "Sans, SansExt";
 
-const font = (pkg: string, file: string) => readFile(join(process.cwd(), "node_modules/@fontsource", pkg, "files", file));
+const font = (file: string) => readFile(join(process.cwd(), "src/assets/og", file));
 
 async function fonts() {
   const [s6, s6x, a4, a4x, a7, a7x] = await Promise.all([
-    font("source-serif-4", "source-serif-4-latin-600-normal.woff"),
-    font("source-serif-4", "source-serif-4-latin-ext-600-normal.woff"),
-    font("source-sans-3", "source-sans-3-latin-400-normal.woff"),
-    font("source-sans-3", "source-sans-3-latin-ext-400-normal.woff"),
-    font("source-sans-3", "source-sans-3-latin-700-normal.woff"),
-    font("source-sans-3", "source-sans-3-latin-ext-700-normal.woff"),
+    font("source-serif-4-latin-600-normal.woff"),
+    font("source-serif-4-latin-ext-600-normal.woff"),
+    font("source-sans-3-latin-400-normal.woff"),
+    font("source-sans-3-latin-ext-400-normal.woff"),
+    font("source-sans-3-latin-700-normal.woff"),
+    font("source-sans-3-latin-ext-700-normal.woff"),
   ]);
   return [
     { name: "Serif", data: s6, weight: 600 as const, style: "normal" as const },
