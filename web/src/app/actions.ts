@@ -23,8 +23,8 @@ function str(fd: FormData, key: string, max = 20000): string {
   return typeof v === "string" ? v.trim().slice(0, max) : "";
 }
 
-/** Jen lokální absolutní cesta; "//host" nebo "/\\host" by byl otevřený redirect. */
-const safeNext = (next: string) => (/^\/(?![\/\\])/.test(next) ? next : "/rt");
+/** Jen lokální absolutní cesta; "//host", "/\\host" nebo cesta s řídicími znaky by byl otevřený redirect. */
+const safeNext = (next: string) => (/^\/(?![\/\\])[^\x00-\x1f\x7f]*$/.test(next) ? next : "/rt");
 
 /**
  * Žádost o odkaz pro přihlášení. Odpověď je vždy stejná, ať účet existuje, nebo ne;
